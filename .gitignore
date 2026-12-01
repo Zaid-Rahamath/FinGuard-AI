@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+*.key
+secrets*
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/uploads/
+*.log
+.vscode/
+Thumbs.db

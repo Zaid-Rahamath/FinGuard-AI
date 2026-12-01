@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>FinGuard AI</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0a0a0c;overflow:hidden;color:#e9e7e1;font-family:"Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,textarea{font:inherit;color:inherit;outline:0;border:0;background:none}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}
+.stage{position:absolute;width:1388px;height:868px;transform-origin:0 0;background:#0a0a0c}
+.a{position:absolute}
+.shell{left:27px;top:17px;width:1334px;height:808px;border-radius:22px;border:1px solid rgba(255,255,255,.09);background:radial-gradient(120% 90% at 25% 0%,#171614 0%,#0e0e10 65%)}
+.shell:before{content:"";position:absolute;left:52%;bottom:-2px;width:46%;height:2px;background:linear-gradient(90deg,transparent,rgba(245,150,40,.65),transparent);filter:blur(1.5px)}
+.shell:after{content:"";position:absolute;right:-2px;top:48%;height:46%;width:2px;background:linear-gradient(180deg,transparent,rgba(245,150,40,.55),transparent);filter:blur(1.5px)}
+.rail{left:27px;top:17px;width:67px;height:808px;border-right:1px solid rgba(255,255,255,.07);background:#0d0c0f;border-radius:22px 0 0 22px}
+.ri{left:48px;width:24px;height:24px;color:#d8d6d0}
+.panel{border:1px solid rgba(255,255,255,.075);border-radius:16px}
+.eb{font-size:11px;letter-spacing:.05em;color:#bdbab2;text-transform:uppercase;font-weight:500}
+.sq{width:28px;height:26px;border:1px solid rgba(255,255,255,.12);border-radius:7px;display:flex;align-items:center;justify-content:center;color:#d8d6d0;background:rgba(255,255,255,.015)}
+.sq svg.i{width:16px;height:16px}
+.sk{height:8px;border-radius:4px;background:#5b564b}
+.skd{background:#3b3b3c;height:7px}
+.row{display:flex;align-items:center;position:absolute;left:120px;width:223px;height:46px;border-radius:10px;padding:0 10px 0 20px;font-size:13px;color:#e4e2dc;cursor:pointer}
+.row .nm{flex:1;margin-left:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:20px}
+.row .ct{white-space:nowrap;min-width:44px;text-align:right;font-size:12.5px;color:#d9d7d1}
+.row .dt{width:24px;margin-left:6px;text-align:right;color:#cfcdc7}
+.row.on{background:rgba(255,255,255,.045)}
+.row.act .nm{color:#F5DDB0;font-weight:600}.row.act .ct{color:#F5B84B}
+.fl{position:absolute;left:127px;width:209px;height:36px;display:flex;align-items:center;font-size:13px;color:#e4e2dc;cursor:pointer}
+.fl svg.i{width:17px;height:17px;margin-right:13px;color:#d0cec8}
+.fl .r{margin-left:auto;color:#cfcdc7}.fl .r svg.i{width:15px;height:15px;margin:0}
+.badge{width:27px;height:24px;border:1px solid rgba(255,255,255,.13);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:12px}
+.hl{height:10px;border-radius:5px;background:#f4dcae}
+.ans{left:390px;top:146px;width:603px;height:326px;overflow:auto;scrollbar-width:thin;scrollbar-color:#3a3833 transparent;padding-right:6px}
+.hd1{font-size:16px;font-weight:600;color:#F5DDB0;line-height:1.3;margin-top:2px}
+.bd{font-size:13px;line-height:1.55;color:#b5b2a9;margin-top:10px}
+.bl{position:relative;padding-left:23px;margin-top:15px;font-size:13.5px;line-height:1.45;color:#ebe9e3}
+.bl:before{content:"";position:absolute;left:5px;top:8px;width:6px;height:6px;border-radius:50%;background:#8b867a}
+.sb{position:relative;padding-left:19px;margin-top:5px;font-size:12px;line-height:1.5;color:#a8a59c;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sb:before{content:"";position:absolute;left:-2px;top:7px;width:4px;height:4px;border-radius:50%;background:#77736a}
+.sb b{font-weight:700;letter-spacing:.05em;font-size:11px}
+.ch{display:inline-block;min-width:30px;height:18px;padding:0 7px;margin-left:9px;border:1px solid rgba(245,184,75,.55);border-radius:5px;color:#F5B84B;font:600 10.5px/16px Consolas,"Cascadia Mono",monospace;text-align:center;background:rgba(245,184,75,.05);vertical-align:1px}
+.pul{animation:p 1.2s ease-in-out infinite}@keyframes p{50%{opacity:.45}}
+.cards{left:389px;top:536px;width:604px;height:116px;display:flex;gap:12px;overflow-x:auto;scrollbar-width:none}
+.card{flex:1 0 141px;height:116px;border:1px solid rgba(255,255,255,.085);border-radius:12px;background:rgba(255,255,255,.012);padding:11px 12px;position:relative;cursor:pointer}
+.card .n{position:absolute;left:36px;top:10px;font-size:17px;color:#efede7}
+.card .t1{margin-top:31px;font-size:10.5px;line-height:12px;color:#8e8b82;height:25px;overflow:hidden;word-break:break-word}
+.tag{position:absolute;left:12px;top:70px;height:18px;padding:0 7px;border:1px solid rgba(255,255,255,.14);border-radius:5px;font-size:10px;line-height:16px;color:#a9a69d;background:rgba(255,255,255,.02)}
+.pb{position:absolute;left:12px;right:12px;top:98px;height:3px;border-radius:2px;background:#33322f}.pb i{display:block;height:3px;border-radius:2px;background:#E2A94F}
+.chip{flex:none;height:32px;border:1px solid rgba(255,255,255,.1);border-radius:9px;display:flex;align-items:center;gap:8px;padding:0 13px;font-size:12.5px;color:#e4e2dc;background:rgba(255,255,255,.015);white-space:nowrap}
+.chip svg.i{width:16px;height:16px;color:#cfcdc7}
+.tg{display:flex;border:1px solid rgba(255,255,255,.12);border-radius:7px;overflow:hidden;font-size:12.5px}
+.tg span{padding:0 13px;height:24px;line-height:23px;color:#d6d4ce;cursor:pointer}.tg .on{color:#F5B84B;background:rgba(0,0,0,.35);box-shadow:inset 0 0 0 1px rgba(245,184,75,.5);border-radius:6px}
+.ev{position:absolute;left:1052px;width:276px;height:35px;border-radius:8px;background:rgba(255,255,255,.035);display:flex;align-items:center;font-size:12px;cursor:pointer;padding-right:10px}
+.ev.on{background:rgba(255,255,255,.07);box-shadow:inset 3px 0 0 #F5B84B}
+.ev .no{width:38px;text-align:center;font-size:17px;font-weight:500}
+.ev .tx{flex:1;margin-left:9px;color:#8f8c83;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px}
+.ev .pg{color:#e4e2dc;font-size:12px;margin-left:8px}
+.th{position:absolute;width:133px;height:160px;border-radius:9px;border:1px solid rgba(255,255,255,.085);background:#161719;overflow:hidden;cursor:pointer;padding:10px 11px}
+.th.on{border:1.5px solid #E7B15A;background:#17171a}
+.th .px{font-size:7px;line-height:1.5;color:#85827a;overflow:hidden;height:118px;word-break:break-word}
+.th mark{background:rgba(245,184,75,.38);color:#e8e5dd;border-radius:1px}
+.th .bg{position:absolute;left:9px;bottom:9px;width:26px;height:20px;border:1px solid rgba(255,255,255,.17);border-radius:5px;background:#131314;color:#F5B84B;font:600 11px/18px Consolas,monospace;text-align:center}
+.ln{height:3px;border-radius:2px;background:#3a3a3b;margin-top:6px}
+input.q{left:372px;top:33px;width:595px;height:44px;font-size:14px;color:#efede7}
+input.q::placeholder,textarea.in::placeholder{color:#76736b}
+textarea.in{left:442px;top:752px;width:490px;height:44px;font-size:13px;line-height:1.4;color:#efede7;resize:none;padding-top:6px;scrollbar-width:thin;scrollbar-color:#3a3833 transparent}
+.dim{opacity:.35;pointer-events:none}
+.disabled{pointer-events:none}
+.ri{left:38px;width:44px;height:40px;display:flex;align-items:center;justify-content:center;color:#d8d6d0;border-radius:8px}
+.ri:hover,.hv:hover{color:#fff;background:rgba(255,255,255,.05)}
+.ib{display:flex;align-items:center;justify-content:center;color:#d6d4ce;border-radius:8px}.ib:hover{color:#fff;background:rgba(255,255,255,.06)}
+.ib.on{color:#F5B84B}.ib.on svg.i{fill:rgba(245,184,75,.25)}.ib.act{background:rgba(255,255,255,.075);color:#F5B84B}
+.chip:hover,.sq:hover,.tg span:hover{border-color:rgba(245,184,75,.45)}.chip.dim{opacity:.35;pointer-events:none}
+.row:hover{background:rgba(255,255,255,.035)}.fl:hover{color:#fff}
+.row.rel{position:relative;left:auto;flex:none;width:100%;margin-bottom:2px}
+#files{left:120px;top:194px;width:223px;height:322px;overflow:auto;scrollbar-width:none}
+#pop{display:none;z-index:20;min-width:190px;background:#1d1e20;border:1px solid rgba(255,255,255,.12);border-radius:11px;padding:6px;box-shadow:0 14px 40px rgba(0,0,0,.6);font-size:12.5px}
+.pi{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:7px;cursor:pointer;color:#e4e2dc;white-space:nowrap}.pi:hover{background:rgba(255,255,255,.07)}
+.pi.off{opacity:.38;pointer-events:none}.pi .ck{width:14px;color:#F5B84B;display:inline-flex}.pi em{margin-left:auto;padding-left:14px;font-style:normal;color:#8e8b82;font-size:11.5px}
+.pi.hd{cursor:default;color:#8e8b82;font-size:11px;letter-spacing:.06em;text-transform:uppercase}.pi.hd:hover{background:none}
+#toast{display:none;position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:30;background:#26231d;border:1px solid rgba(245,184,75,.45);color:#F5DDB0;padding:9px 16px;border-radius:10px;font-size:13px}
+#view{display:none;z-index:5;background:linear-gradient(155deg,#1a1917,#131314)}
+.vh{position:absolute;left:24px;right:24px;top:22px;display:flex;justify-content:space-between;align-items:center}
+.vb{position:absolute;left:24px;right:24px;top:64px;bottom:20px;overflow:auto;scrollbar-width:thin;scrollbar-color:#3a3833 transparent;font-size:13.5px;line-height:1.55;color:#b5b2a9;padding-right:6px}
+.vc{background:#1b1c1e;border:1px solid #2a2c2f;border-radius:12px;padding:16px 18px;margin-bottom:12px}
+.vc h4{font-size:14.5px;color:#F5DDB0;font-weight:600;margin-bottom:6px}
+.vc small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#F5B84B;margin-bottom:6px}
+.btn{height:32px;padding:0 14px;border:1px solid rgba(255,255,255,.14);border-radius:9px;font-size:12.5px;color:#e4e2dc;background:rgba(255,255,255,.02)}.btn:hover{border-color:rgba(245,184,75,.5)}
+.btn.pri{background:#F5B84B;color:#15130f;border:0;font-weight:600}.btn.red{color:#E0877D}
+.inp{height:34px;padding:0 12px;border:1px solid #2a2c2f;border-radius:9px;background:#141415;color:#efede7;font-size:13px}.inp:focus{border-color:rgba(245,184,75,.5)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}.tile{background:#141415;border:1px solid #2a2c2f;border-radius:10px;padding:10px 12px}.tile b{display:block;font-size:20px;color:#efede7;font-weight:600}.tile span{font-size:11.5px;color:#8e8b82}
+.hb{height:10px;border-radius:5px;background:#2a2c2f;overflow:hidden}.hb i{display:block;height:10px;background:#E2A94F}
+.lr{display:flex;align-items:center;gap:12px;margin:7px 0;font-size:12.5px}.lr span:first-child{width:150px;color:#d6d4ce}.lr .hb{flex:1}.lr span:last-child{width:96px;text-align:right;color:#efede7}
+.gc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.gc .bl{margin:0;padding:12px 14px;background:#1b1c1e;border-radius:10px;border-left:3px solid #4a4a4c}.gc .bl:before{display:none}.gc .sb{padding-left:0}.gc .sb:before{display:none}
+.th.single{width:281px;height:335px;padding:12px 14px}.th.single .px{font-size:12px;line-height:1.6;height:262px;overflow:auto;color:#a8a59c}.th.single .bg{width:auto;padding:0 8px}
+mark{background:rgba(245,184,75,.35);color:#f1efe8;border-radius:2px}
+.hint{font-size:12.5px;line-height:1.55;color:#8e8b82}</style></head><body>
+<div class="stage" id="stage">
+<div data-s class="a shell"></div>
+<div class="a rail"></div>
+<!-- rail -->
+<button class="a" style="left:44px;top:38px" id="logo" title="FinGuard AI: start a new check" data-act="new"></button>
+<div class="a" id="rh" style="left:27px;top:168px;width:66px;height:45px;background:rgba(255,255,255,.04)"></div>
+<div class="a" id="rb" style="left:27px;top:168px;width:3px;height:45px;background:#F5B84B;border-radius:0 2px 2px 0"></div>
+<button class="a ri" id="r-home" title="New check" style="top:117px" data-act="new" data-i="home"></button>
+<button class="a ri" id="r-check" title="Check an answer" style="top:170px" data-act="view" data-a="check" data-i="chat"></button>
+<button class="a ri" id="r-doc" title="Read and search the filing" style="top:232px" data-act="view" data-a="doc" data-i="file"></button>
+<button class="a ri" id="r-sources" title="Manage filings" style="top:287px" data-act="view" data-a="sources" data-i="db"></button>
+<div class="a" style="left:40px;top:342px;width:41px;height:1px;background:rgba(255,255,255,.12)"></div>
+<button class="a ri" id="r-saved" title="Saved checks" style="top:365px" data-act="view" data-a="saved" data-i="bookmark"></button>
+<button class="a ri" id="r-stats" title="Evaluation results" style="top:416px" data-act="view" data-a="stats" data-i="chart"></button>
+<button class="a ri" id="r-settings" title="Settings" style="top:665px" data-act="view" data-a="settings" data-i="gear"></button>
+<button class="a" id="r-about" title="About FinGuard AI" data-act="view" data-a="about" style="left:41px;top:753px;width:38px;height:38px;border-radius:50%;background:#26262a;overflow:hidden"><svg viewBox="0 0 38 38" width="38" height="38"><circle cx="19" cy="15" r="6" fill="#4a4a50"/><ellipse cx="19" cy="34" rx="11" ry="9" fill="#4a4a50"/></svg></button>
+<div class="a" style="left:70px;top:755px;width:9px;height:9px;border-radius:50%;background:#F5B84B;border:2px solid #0d0c0f;box-sizing:content-box;margin:-2px;pointer-events:none"></div>
+<!-- top bar -->
+<button class="a hv" id="back" title="Previous check" data-act="jump" data-a="-1" style="left:117px;top:42px;width:20px;height:24px;color:#cfcdc7" data-i="cl"></button>
+<button class="a hv" id="fwd" title="Next check" data-act="jump" data-a="1" style="left:161px;top:42px;width:20px;height:24px;color:#cfcdc7" data-i="cr"></button>
+<div data-s class="a" style="left:329px;top:33px;width:692px;height:44px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.025)"></div>
+<div class="a" style="left:341px;top:43px;color:#e4e2dc" data-i="search"></div>
+<input data-s class="a q" id="q" placeholder="Question the answer was responding to (optional)" style="left:372px">
+<button data-r class="a" id="go1" title="Check the answer" data-act="check" style="left:985px;top:40px;width:28px;height:28px;border-radius:50%;background:#F5B84B;color:#15130f;display:flex;align-items:center;justify-content:center" data-i="arrow"></button>
+<button data-r class="a ib" id="t-filter" title="Filter claims by verdict" data-act="pfilter" style="left:1118px;top:40px;width:32px;height:28px" data-i="filter"></button>
+<button data-r class="a ib" id="t-save" title="Save this check" data-act="save" style="left:1164px;top:40px;width:32px;height:28px" data-i="bookmark"></button>
+<button data-r class="a ib" id="t-hist" title="Recent checks" data-act="phist" style="left:1209px;top:40px;width:32px;height:28px" data-i="clock"></button>
+<div data-r class="a" style="left:1262px;top:37px;width:81px;height:36px;border:1px solid rgba(255,255,255,.1);border-radius:10px"></div>
+<button data-r class="a ib" id="t-list" title="Show claims as a list" data-act="lay" data-a="list" style="left:1266px;top:41px;width:36px;height:28px" data-i="list"></button>
+<button data-r class="a ib" id="t-grid" title="Show claims as cards" data-act="lay" data-a="grid" style="left:1302px;top:41px;width:36px;height:28px" data-i="grid"></button>
+<!-- left panel -->
+<div class="a panel" style="left:107px;top:92px;width:249px;height:716px;background:linear-gradient(160deg,#121415,#0f1112)"></div>
+<div class="a eb" style="left:127px;top:116px">Sources</div>
+<button class="a sq" title="Add a filing (.htm, .txt, .pdf)" data-act="add" style="left:308px;top:110px;width:28px;height:26px" data-i="plus"></button><input type="file" id="up" accept=".htm,.html,.txt,.pdf" style="display:none">
+<div class="a row on" title="Overview of all filings" data-act="view" data-a="sources" style="top:148px;height:46px"><span class="a" style="left:19px;top:14px;color:#d8d6d0" data-i="db"></span><div class="nm" style="position:absolute;left:46px;top:8px;padding:0;color:#efede7">All Sources</div><div class="a" style="left:40px;top:33px;width:98px;height:3px;border-radius:2px;background:#33322f"><i id="allbar" style="display:block;height:3px;border-radius:2px;background:#C99A4B;width:80%"></i></div><span class="ct" id="allct" style="position:absolute;right:42px;top:14px">0</span><span class="dt" style="position:absolute;right:8px;top:12px" data-i="dots"></span></div>
+<div class="a" id="files"></div>
+<div class="a" id="fdiv" style="left:127px;top:526px;width:209px;height:1px;background:rgba(255,255,255,.08)"></div>
+<div class="a eb" id="fh" style="left:127px;top:547px">Filters</div>
+<button class="a hv" id="fcol" title="Show or hide filters" data-act="fcol" style="left:312px;top:544px;width:24px;height:24px;color:#cfcdc7;border-radius:6px" data-i="cu"></button>
+<div id="fbox">
+<div class="fl" title="Show only some file types" data-act="pftype" style="top:579px"><span data-i="sliders"></span>File Type<span class="r"><div class="badge" id="ftc">1</div></span></div>
+<div class="fl" title="Filter filings by date added" data-act="pfdate" style="top:619px"><span data-i="cal"></span>Date<span class="r"><span id="fdv" style="font-size:12px;margin-right:6px"></span><span data-i="cr" style="display:inline-block;vertical-align:middle"></span></span></div>
+<div class="fl" id="company" title="Company name used when extracting claims" data-act="pco" style="top:660px"><span data-i="user"></span><b style="font-weight:400">Company</b><span class="r"><span id="coR" style="font-size:12.5px;color:#cfcdc7;margin-right:6px"></span><span data-i="cr" style="display:inline-block;vertical-align:middle"></span></span></div>
+<div class="fl" title="Built-in or uploaded filings" data-act="pfsrc" style="top:701px"><span data-i="db"></span>Source Type<span class="r"><span id="fsv" style="font-size:12px;margin-right:6px"></span><span data-i="cr" style="display:inline-block;vertical-align:middle"></span></span></div>
+<div class="fl" title="Choose the AI model" data-act="pfmodel" style="top:741px"><span data-i="cpu"></span>Model<span class="r"><span id="fmv" style="font-size:12.5px;color:#cfcdc7;margin-right:6px"></span><span data-i="cr" style="display:inline-block;vertical-align:middle"></span></span></div>
+</div>
+
+<!-- center panel -->
+<div data-s class="a panel" style="left:369px;top:93px;width:646px;height:715px;background:linear-gradient(155deg,#1a1917,#141414 55%,#131314)"></div>
+<div class="a eb" style="left:390px;top:119px">Answer</div>
+<div data-r class="a eb" style="left:825px;top:119px">Confidence</div>
+<div data-r class="a" id="dots" title="Reliability of the answer (6 dots)" style="left:906px;top:121px;display:flex;gap:5px"></div>
+<div data-s class="a ans" id="ans"></div>
+<div data-s class="a" style="left:390px;top:481px;width:603px;height:1px;background:rgba(255,255,255,.08)"></div>
+<div class="a eb" style="left:390px;top:507px">Cited sources</div>
+<div data-r title="Show the top 4 or all cited sources" class="a tg" style="left:871px;top:501px;width:122px;height:26px" id="tg"><span class="on" data-v="top" style="flex:1;text-align:center;padding:0">Top</span><span data-v="all" style="flex:1;text-align:center;padding:0">All</span></div>
+<div data-s class="a cards" id="cards"></div>
+<div class="a eb" style="left:390px;top:670px">Follow up</div>
+<div class="a" style="left:389px;top:695px;display:flex;gap:11px"><button class="chip" id="c1" title="Fill in an answer that contains wrong facts" data-act="ex" data-a="bad"><span data-i="scale"></span>Load a wrong example</button>
+<button class="chip" id="c2" title="Fill in an answer that is correct" data-act="ex" data-a="good"><span data-i="bars"></span>Load a correct example</button>
+<button class="chip" id="c3" title="Download this check as a Markdown report" data-act="export"><span data-i="download"></span>Export report</button>
+<button class="chip" id="c4" data-act="check" title="Check again" style="width:32px;padding:0;justify-content:center" title="Check again"><span data-i="refresh"></span></button></div>
+<div data-s class="a" style="left:385px;top:746px;width:612px;height:55px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:rgba(255,255,255,.015)"></div>
+<button class="a sq" id="spark" title="Ask the AI to answer the question above (without the filing), then check it" data-act="gen" style="left:398px;top:758px;width:34px;height:32px" data-i="sparkle"></button>
+<textarea data-s class="a in" id="ans_in" placeholder="Paste the AI answer to check..."></textarea>
+<button data-r class="a" id="go2" title="Check the answer" data-act="check" style="left:948px;top:757px;width:34px;height:34px;border-radius:9px;background:#F5B84B;color:#15130f;display:flex;align-items:center;justify-content:center" data-i="arrow"></button>
+<!-- right panel -->
+<div data-r class="a panel" style="left:1032px;top:94px;width:313px;height:714px;background:linear-gradient(160deg,#16171a,#121315)"></div>
+<div data-r class="a eb" style="left:1052px;top:119px">Evidence</div>
+<button data-r class="a sq" id="exp1" title="Read all evidence passages in full" data-act="view" data-a="evidence" style="left:1303px;top:114px;width:25px;height:25px" data-i="expand"></button>
+<div data-r id="evs" class="a" style="left:0;top:0"></div>
+<div data-r class="a" style="left:1052px;top:333px;width:276px;height:1px;background:rgba(255,255,255,.08)"></div>
+<div data-r class="a eb" style="left:1048px;top:361px">Document preview</div>
+<button data-r class="a sq" id="exp2" title="Read all evidence passages in full" data-act="view" data-a="evidence" style="left:1303px;top:356px;width:26px;height:25px" data-i="expand"></button>
+<div data-r id="ths" class="a" style="left:0;top:0"></div>
+<button data-r class="a" id="pp" title="Previous" data-act="pp" style="left:1055px;top:763px;width:20px;height:22px;color:#d6d4ce" data-i="cl"></button>
+<div data-r class="a" id="pl" style="left:1085px;top:765px;width:60px;text-align:center;font-size:13px;color:#e4e2dc">1 / 1</div>
+<button data-r class="a" id="pn" title="Next" data-act="pn" style="left:1142px;top:763px;width:20px;height:22px;color:#d6d4ce" data-i="cr"></button>
+<div data-r class="a" style="left:1200px;top:753px;width:128px;height:42px;border:1px solid rgba(255,255,255,.1);border-radius:10px"></div>
+<button data-r class="a ib" id="pv-grid" title="Show four passages at a time" data-act="pv" data-a="grid" style="left:1205px;top:758px;width:56px;height:32px" data-i="grid"></button>
+<button data-r class="a ib" id="pv-single" title="Show one passage large" data-act="pv" data-a="single" style="left:1268px;top:758px;width:56px;height:32px" data-i="overlap"></button>
+<div data-s data-w="976" class="a panel" id="view" style="left:369px;top:93px;width:976px;height:715px"></div>
+<div class="a" id="pop"></div><div id="toast"></div>
+</div>
+<script>const P={home:'<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',chat:'<path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 20.5l1.6-5A8.4 8.4 0 1 1 21 11.5z"/>',file:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',db:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',bookmark:'<path d="M6 3h12v18l-6-4-6 4z"/>',chart:'<path d="M3 21h18M5 15l4-4 3 3 6-7"/><path d="M5 21v-3M9 21v-6M13 21v-4M17 21v-9"/>',gear:'<circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',cl:'<path d="m15 6-6 6 6 6"/>',cr:'<path d="m9 6 6 6-6 6"/>',cu:'<path d="m6 15 6-6 6 6"/>',plus:'<path d="M12 5v14M5 12h14"/>',filter:'<path d="M4 6h16M7 12h10M10 18h4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',list:'<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',grid:'<rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/>',expand:'<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>',sliders:'<path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/>',cal:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/>',tag:'<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1"/>',scale:'<path d="M12 4v16M6 20h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',bars:'<path d="M5 20V12M10 20V5M15 20v-9M20 20V8"/>',table:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9 10v9"/>',refresh:'<path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/>',sparkle:'<path d="M11 3l1.9 5.6L18.5 10.5l-5.6 1.9L11 18l-1.9-5.6L3.5 10.5l5.6-1.9zM19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',overlap:'<rect x="4" y="9" width="11" height="11" rx="2.5"/><path d="M9 9V6.5A2.5 2.5 0 0 1 11.5 4H17.5A2.5 2.5 0 0 1 20 6.5V12.5A2.5 2.5 0 0 1 17.5 15H15"/>',dots:'<circle cx="5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="19" cy="12" r="1.4" fill="currentColor"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',check:'<path d="m5 12 5 5 9-10"/>',download:'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',cpu:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/>'};
+const ic=(n,s)=>`<svg class="i" viewBox="0 0 24 24"${s?` style="width:${s}px;height:${s}px"`:''}>${P[n]}</svg>`;
+function paint(root){root.querySelectorAll('[data-i]').forEach(e=>{if(!e.innerHTML.trim())e.innerHTML=ic(e.dataset.i)})}
+const fileIcon=(c,s=22)=>`<svg viewBox="0 0 24 28" width="${s}" height="${s*28/24}" style="display:block"><path d="M3 1.5h12l6 6v19H3z" fill="${c}" rx="2"/><path d="M15 1.5v6h6z" fill="rgba(255,255,255,.4)"/><path d="M7 14h10M7 18h10M7 22h6" stroke="rgba(255,255,255,.85)" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+document.getElementById('logo').innerHTML='<svg viewBox="0 0 34 34" width="34" height="34"><g stroke="#F5B84B" stroke-width="1.4" stroke-linecap="round"><path d="M17 8v-4M17 26v4M8 17H4M26 17h4M10.6 10.6 7.8 7.8M23.4 23.4l2.8 2.8M10.6 23.4l-2.8 2.8M23.4 10.6l2.8-2.8"/></g><circle cx="17" cy="17" r="4.2" fill="#F5B84B"/><g fill="#F5B84B"><circle cx="17" cy="3" r="1.6"/><circle cx="17" cy="31" r="1.6"/><circle cx="3" cy="17" r="1.6"/><circle cx="31" cy="17" r="1.6"/><circle cx="7" cy="7" r="1.4"/><circle cx="27" cy="27" r="1.4"/><circle cx="7" cy="27" r="1.4"/><circle cx="27" cy="7" r="1.4"/></g></svg>';
+paint(document.body);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const V={supported:{c:'#6FA77E',t:'SUPPORTED',i:'#4F9A66',n:'Supported'},contradicted:{c:'#D0655A',t:'CONTRADICTED',i:'#C0554C',n:'Contradicted'},not_found:{c:'#F5B84B',t:'NOT FOUND',i:'#D79A3E',n:'Not found'}};
+const NC={supported:'#6FA77E',contradicted:'#D0655A',not_found:'#8A94B0'};
+const COL=['#8FA86B','#6C8FC7','#E39B54','#C98C94','#A9A9A4'];
+const MODELS={ultra:['Ultra','Most accurate. Slower (about 1 to 2 minutes per answer).'],fast:['Fast','Laguna: 4 to 5 times faster, but misses some wrong claims.']};
+const EXAMPLES={bad:["What was NVIDIA's Data Center revenue, and what did NVIDIA do with share buybacks?","NVIDIA's Data Center revenue was $79.0 billion in the second quarter of fiscal year 2027, up 71% from a year ago. NVIDIA repurchased 49 million shares for $19.7 billion. NVIDIA also announced a 10-for-1 stock split."],good:["What was NVIDIA's gross margin in the second quarter?","NVIDIA's gross margin increased to 75.0% in the second quarter of fiscal year 2027, compared with 72.4% a year earlier, due to improved mix from Blackwell Ultra."]};
+const S={files:[],filing:'',company:ls.get('fg_company','NVIDIA'),model:ls.get('fg_model','ultra'),result:null,running:false,prog:0,msg:'',hist:[],hi:-1,sel:0,all:false,err:'',view:'check',filter:'all',lay:'list',pv:'grid',fcol:false,ftypes:[],fdate:'any',fsrc:'all',saved:ls.get('fg_saved',[]),doc:null,docq:'',docp:0,stats:null,t0:0,gen:false};
+let K=1,XW=0;
+function fit(){const vw=innerWidth,vh=innerHeight,st=$('stage');let k,ex=0;if(vw/vh>=1388/868){k=vh/868;ex=Math.max(0,vw/k-1388)}else k=vw/1388;K=k;XW=ex;
+ st.style.width=(1388+ex)+'px';st.style.transform=`scale(${k})`;st.style.left=(vw-(1388+ex)*k)/2+'px';st.style.top=(vh-868*k)/2+'px';
+ document.querySelectorAll('[data-r]').forEach(e=>e.style.transform=`translateX(${ex}px)`);
+ document.querySelectorAll('[data-s]').forEach(e=>{if(e.dataset.w==null)e.dataset.w=e.offsetWidth||e.getBoundingClientRect().width/k;e.style.width=(+e.dataset.w+ex)+'px'});drawPop()}
+addEventListener('resize',fit);
+// ---------- helpers
+async function api(u,o){try{o=o||{};if(o.method==='POST')o.headers=Object.assign({'X-FG':'1'},o.headers||{});const r=await fetch(u,o);return await r.json()}catch(e){return{error:'Cannot reach the server. Is server.py still running?'}}}
+let TT;function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(TT);TT=setTimeout(()=>t.style.display='none',3200)}
+let POP=null;
+function openPop(anchor,build,o={}){POP={anchor,build,o};drawPop()}
+function drawPop(){if(!POP)return;const p=$('pop'),a=POP.anchor.getBoundingClientRect(),sr=$('stage').getBoundingClientRect();p.innerHTML=POP.build();p.style.display='block';paint(p);const w=p.offsetWidth;let x=(a.left-sr.left)/K,y=(a.bottom-sr.top)/K+6;if(POP.o.right)x=(a.right-sr.left)/K-w;if(POP.o.up)y=(a.top-sr.top)/K-p.offsetHeight-6;x=Math.max(8,Math.min(x,1388+XW-w-8));y=Math.max(8,y);p.style.left=x+'px';p.style.top=y+'px'}
+function closePop(){POP=null;$('pop').style.display='none'}
+const pi=(label,act,a,o={})=>`<div class="pi${o.off?' off':''}" data-act="${act}" data-a="${esc(a)}"><span class="ck">${o.check?ic('check',14):''}</span><span>${esc(label)}</span>${o.sub?`<em>${esc(o.sub)}</em>`:''}</div>`;
+const ph=t=>`<div class="pi hd">${esc(t)}</div>`;
+const hi=(t,q)=>{q=(q||'').trim();const i=q?t.indexOf(q):-1;return i<0?esc(t):esc(t.slice(0,i))+'<mark>'+esc(q)+'</mark>'+esc(t.slice(i+q.length))};
+const ago=t=>{const s=Math.round((Date.now()-t)/1000);return s<60?'just now':s<3600?Math.round(s/60)+' min ago':Math.round(s/3600)+' h ago'};
+function vis(){const now=Date.now()/1000,lim={today:86400,week:7*86400,month:30*86400}[S.fdate];return S.files.filter(f=>(!S.ftypes.length||S.ftypes.includes(f.type))&&(S.fsrc==='all'||(S.fsrc==='up')===f.uploaded)&&(!lim||now-f.mtime<=lim))}
+function buildEv(r){const ev=[],refs={};r.claims.forEach((c,ci)=>{if(!c.retrieved||!c.retrieved.length)return;const q=c.evidence||'';let k=c.retrieved.findIndex(p=>q&&p.text.includes(q));if(k<0)k=0;const p=c.retrieved[k];let n=ev.findIndex(e=>e.text===p.text);if(n<0){ev.push({text:p.text,score:p.score,conf:Number(c.confidence)||0,verdict:c.verdict,quote:q,claims:[]});n=ev.length-1}else if(q&&!ev[n].quote)ev[n].quote=q;ev[n].claims.push({t:c.claim,v:c.verdict});refs[ci]=n+1});return{ev,refs}}
+const cur=()=>S.hist[S.hi]||null,isSaved=()=>{const c=cur();return !!c&&S.saved.some(s=>s.id===c.id)};
+function skeleton(){return `<div class="hl" style="width:328px;margin-top:4px"></div><div class="sk" style="width:514px;margin-top:20px"></div><div class="sk" style="width:334px;margin-top:11px"></div>`+[0,1,2].map(()=>`<div style="position:relative;margin-top:28px;padding-left:23px"><i style="position:absolute;left:5px;top:2px;width:6px;height:6px;border-radius:50%;background:#8b867a"></i><div class="sk" style="width:239px;background:#5f5a4f"></div><div style="position:absolute;left:275px;top:-9px"><span class="ch" style="margin:0">·</span></div><i style="position:absolute;left:23px;top:30px;width:4px;height:4px;border-radius:50%;background:#77736a"></i><i style="position:absolute;left:23px;top:48px;width:4px;height:4px;border-radius:50%;background:#77736a"></i><div class="sk" style="width:474px;margin:19px 0 0 19px;height:7px"></div><div class="sk" style="width:408px;margin:11px 0 0 19px;height:7px"></div></div>`).join('')}
+// ---------- main answer area
+function claimHtml(c,ci,refs){const v=V[c.verdict]||V.not_found,d=c.evidence||c.reason||'',tip=esc([c.claim,v.t,d].filter(Boolean).join(' - '));
+ return `<div class="bl" title="${tip}" style="${S.lay==='grid'?'border-left-color:'+v.c:''}">${esc(c.claim)}${refs[ci]?`<span class="ch" data-act="sel" data-a="${refs[ci]-1}" style="cursor:pointer" title="Show evidence ${refs[ci]}">${refs[ci]}</span>`:''}<div class="sb"><b style="color:${v.c}">${v.t}</b> · ${Number(c.confidence).toFixed(2)}${c.flags&&c.flags.length?' · flag: '+esc(c.flags.join(', ')):''}${d?' · '+esc((c.evidence?'Filing: ':'')+d):''}</div></div>`}
+function renderAns(){const a=$('ans'),r=S.result;
+ if(S.running){const pct=Math.round(S.prog*100),el=Math.round((Date.now()-S.t0)/1000);a.innerHTML=`<div class="hd1">Checking the answer…</div><div class="bd" style="color:#8e8b82">${pct}% · ${el} s · ${esc(S.msg||'Starting…')}</div><div style="margin-top:16px;height:6px;border-radius:3px;background:#33322f"><i style="display:block;height:6px;border-radius:3px;background:#F5B84B;width:${Math.max(3,pct)}%;transition:width .4s"></i></div><div class="sk pul" style="width:514px;margin-top:30px"></div><div class="sk pul" style="width:334px;margin-top:11px"></div>`;return}
+ if(S.err){a.innerHTML=`<div class="hd1" style="color:#E0877D">${esc(S.err)}</div>`;return}
+ if(!r){a.innerHTML=`<div class="hd1">Check an AI answer against a filing</div><div class="bd" style="margin-top:14px">1. Pick a filing on the left.<br>2. Type the question in the top bar.<br>3. Paste an AI answer in the box below, or press the sparkle button to let the AI write one.<br>4. Press the arrow. Each fact in the answer is checked against the filing.</div><div class="bd" style="color:#8e8b82">New here? Press “Load a wrong example” below, then the arrow.</div>`;return}
+ const n=r.claims.length,cnt=k=>r.claims.filter(c=>c.verdict===k).length;let h;
+ if(r.label==='SUPPORTED')h=`All ${n} claims are supported by the filing`;else if(r.label==='UNRELIABLE')h=`${cnt('contradicted')} of ${n} claims contradicted by the filing`;else if(r.label==='PARTLY UNSUPPORTED')h=`${cnt('not_found')} of ${n} claims not found in the filing`;else h=r.label;
+ const sc=r.score==null?'n/a':r.score.toFixed(2),{refs}=buildEv(r);
+ let o=`<div class="hd1">${esc(h)}</div><div class="bd" style="margin-top:8px;color:#8e8b82">${esc(r.label)} · reliability ${sc} · checked in ${esc(r.seconds)} s</div>`;
+ if(r.corrected_answer)o+=`<div class="bd"><b style="color:#d9d6cc;font-weight:600">Corrected answer.</b> ${esc(r.corrected_answer)}<div style="color:#77746b;font-size:11.5px;margin-top:3px">${esc(r.correction_status||'')}. Built only from statements the filing supports.</div></div>`;
+ else if(r.label==='SUPPORTED')o+=`<div class="bd">Nothing to correct: every claim is supported by the filing.</div>`;
+ else if(r.label==='NO CHECKABLE CLAIMS')o+=`<div class="bd">No checkable factual claims were found in this answer.</div>`;
+ else o+=`<div class="bd">Nothing in this answer could be verified, so there is no corrected version.${r.correction_status?' Status: '+esc(r.correction_status)+'.':''}</div>`;
+ let L=r.claims.map((c,i)=>({c,i}));if(S.filter!=='all'){L=L.filter(x=>x.c.verdict===S.filter);o+=`<div class="bd" style="color:#8e8b82">Showing ${L.length} of ${n} claims (${V[S.filter].n}). Change this with the filter button at the top right.</div>`}
+ const rows=L.map(x=>claimHtml(x.c,x.i,refs)).join('');o+=S.lay==='grid'?`<div class="gc">${rows}</div>`:rows;
+ if(r.dropped&&r.dropped.length)o+=`<div class="bd" style="margin-top:18px;color:#77746b">${r.dropped.length} statement(s) ignored (about the model's own knowledge, not the filing).</div>`;
+ a.innerHTML=o}
+// ---------- whole screen
+function render(){
+ const r=S.result,ok=r&&!r.error,{ev}=ok?buildEv(r):{ev:[]},ext=(S.filing.split('.').pop()||'').toUpperCase(),L=vis();
+ $('allct').textContent=S.files.length;$('allbar').style.width=S.running?Math.max(4,S.prog*100)+'%':'80%';
+ $('files').innerHTML=L.length?L.map((f,i)=>`<div class="row rel${f.name===S.filing?' act':''}" data-act="pick" data-a="${esc(f.name)}" title="Use ${esc(f.name)} for checking"><span class="a" style="left:19px;top:12px">${fileIcon(COL[i%5],17)}</span><span class="nm">${esc(f.name)}</span><span class="ct">${f.kb} KB</span><button class="dt hv" data-act="fmenu" data-a="${esc(f.name)}" title="More actions" style="border-radius:6px;height:26px">${ic('dots',16)}</button></div>`).join(''):'<div class="sub" style="padding:10px 6px;line-height:1.5">No filings match the filters.</div>';
+ const types=[...new Set(S.files.map(f=>f.type))];$('ftc').textContent=S.ftypes.length||types.length||0;
+ $('fdv').textContent={any:'',today:'Today',week:'7 days',month:'30 days'}[S.fdate];$('fsv').textContent={all:'',built:'Built-in',up:'Uploaded'}[S.fsrc];$('fmv').textContent=MODELS[S.model][0];$('coR').textContent=S.company;
+ const fc=S.fcol;$('fbox').style.display=fc?'none':'block';$('fdiv').style.top=(fc?758:526)+'px';$('fh').style.top=(fc?779:547)+'px';$('fcol').style.top=(fc?776:544)+'px';$('fcol').style.transform=fc?'rotate(180deg)':'';$('files').style.height=(fc?550:322)+'px';
+ const on=ok&&r.score!=null?Math.round(r.score*6):0;$('dots').innerHTML=[0,1,2,3,4,5].map(i=>`<i style="width:10px;height:10px;border-radius:50%;display:block;${i<on?'background:#F5B84B':'border:1.3px solid #5d5a52'}"></i>`).join('');
+ renderAns();
+ const list=ok?(S.all?ev:ev.slice(0,4)):[0,1,2,3];
+ $('cards').innerHTML=list.map((e,i)=>ok?`<div class="card" data-act="sel" data-a="${i}" title="Show this passage"><span style="position:absolute;left:12px;top:11px">${fileIcon(V[e.verdict].i,20)}</span><span class="n">${i+1}</span><div class="t1">${esc(e.text)}</div><div class="tag">${esc(ext||'DOC')}</div><div class="pb"><i style="width:${Math.max(6,Math.min(100,Math.round(e.conf*100)))}%"></i></div></div>`:`<div class="card" style="cursor:default"><span style="position:absolute;left:12px;top:11px">${fileIcon(['#C0554C','#5B7FC4','#4F9A66','#C0554C'][i],20)}</span><span class="n">${i+1}</span><div class="a sk skd" style="left:12px;top:46px;width:95px"></div><div class="a sk skd" style="left:12px;top:59px;width:62px"></div><div class="tag">—</div><div class="pb"><i style="width:70%"></i></div></div>`).join('');
+ const single=S.pv==='single',pages=Math.max(1,Math.ceil(ev.length/4)),pg=Math.min(pages-1,Math.floor(S.sel/4)),slice=ev.slice(pg*4,pg*4+4);
+ $('evs').innerHTML=ok&&ev.length?slice.map((e,i)=>{const g=pg*4+i;return `<div class="ev${g===S.sel?' on':''}" data-act="sel" data-a="${g}" style="top:${150+i*44}px" title="Show this passage"><span class="no" style="color:${g===S.sel?'#F5B84B':NC[e.verdict]}">${g+1}</span>${fileIcon(V[e.verdict].i,15)}<span class="tx">${esc(e.text)}</span><span class="pg" title="Confidence in the verdict">${e.conf.toFixed(2)}</span></div>`}).join(''):[1,2,3,4].map((n,i)=>`<div class="ev${i?'':' on'}" style="top:${150+i*44}px;cursor:default"><span class="no" style="color:${['#F5B84B','#8A94B0','#6FA77E','#D0655A'][i]}">${n}</span>${fileIcon(['#C0554C','#5B7FC4','#4F9A66','#C0554C'][i],15)}<span class="tx"><i class="a sk skd" style="position:relative;display:block;width:128px;margin-top:0"></i></span><span class="pg">—</span></div>`).join('');
+ const pos=[[1048,390],[1195,390],[1048,563],[1195,563]];
+ if(ok&&ev.length&&single){const e=ev[Math.min(S.sel,ev.length-1)];$('ths').innerHTML=`<div class="th single on" style="left:1048px;top:390px;cursor:default"><div style="font-size:11px;color:#F5B84B;margin-bottom:8px;letter-spacing:.04em">PASSAGE ${S.sel+1} · ${esc(V[e.verdict].n.toUpperCase())}</div><div class="px">${hi(e.text,e.quote)}</div><div class="bg">${S.sel+1} / ${ev.length}</div></div>`}
+ else $('ths').innerHTML=ok&&ev.length?slice.map((e,i)=>{const g=pg*4+i;return `<div class="th${g===S.sel?' on':''}" data-act="sel" data-a="${g}" title="Show this passage" style="left:${pos[i][0]}px;top:${pos[i][1]}px"><div class="px">${hi(e.text,e.quote)}</div><div class="bg">${g+1}</div></div>`}).join(''):pos.map((p,i)=>`<div class="th${i?'':' on'}" style="left:${p[0]}px;top:${p[1]}px;cursor:default">${[0,1,2,3].map(k=>`<div class="ln" style="width:${[96,80,88,60][(k+i)%4]}%;${i===0&&k>0&&k<4?'background:#7a6a47':''}"></div>`).join('')}${i===1?'<div style="position:absolute;left:14px;right:12px;bottom:34px;height:56px;display:flex;align-items:flex-end;gap:7px">'+[22,34,26,44,52,30,58].map(h=>`<i style="flex:1;height:${h}px;background:#3c3b3c;display:block"></i>`).join('')+'</div>':''}${i===2?'<div style="position:absolute;left:14px;bottom:44px;width:38px;height:38px;border-radius:50%;background:#46453f"></div>':''}${i===3?'<div style="position:absolute;left:12px;right:12px;bottom:40px;height:54px;border-radius:5px;background:#2a2a2c"></div>':''}<div class="bg">${i+1}</div></div>`).join('');
+ const total=single?ev.length:pages,at=single?S.sel:pg;$('pl').textContent=ok&&ev.length?`${at+1} / ${total}`:'0 / 0';$('pp').classList.toggle('dim',!ok||at<=0);$('pn').classList.toggle('dim',!ok||at>=total-1);
+ $('back').classList.toggle('dim',S.hi<=0);$('fwd').classList.toggle('dim',S.hi>=S.hist.length-1);
+ $('tg').querySelectorAll('span').forEach(s=>s.classList.toggle('on',(s.dataset.v==='all')===S.all));
+ $('t-save').classList.toggle('on',isSaved());$('t-save').title=isSaved()?'Remove from saved checks':'Save this check';$('t-filter').classList.toggle('on',S.filter!=='all');
+ $('t-list').classList.toggle('act',S.lay==='list');$('t-grid').classList.toggle('act',S.lay==='grid');$('pv-grid').classList.toggle('act',!single);$('pv-single').classList.toggle('act',single);
+ $('c3').classList.toggle('dim',!ok);$('spark').classList.toggle('pul',S.gen);
+ if(!ok){$('cards').innerHTML='<div class="hint" style="padding:22px 4px">The passages used as evidence for each claim appear here after a check.</div>';$('evs').innerHTML='<div class="hint a" style="left:1052px;top:152px;width:276px">The passages from the filing that support or contradict each claim are listed here.</div>';$('ths').innerHTML='<div class="hint a" style="left:1048px;top:392px;width:281px">A preview of each passage appears here, with the matching text highlighted.</div>'}
+ paint(document.body);railUI();renderView()}
+// ---------- side views
+const RY={check:190,evidence:190,doc:252,sources:307,saved:385,stats:436,settings:685,about:772},RB={check:'r-check',evidence:'r-check',doc:'r-doc',sources:'r-sources',saved:'r-saved',stats:'r-stats',settings:'r-settings'};
+function railUI(){const y=RY[S.view]-22;$('rh').style.top=y+'px';$('rb').style.top=y+'px';document.querySelectorAll('.ri').forEach(b=>b.style.color=b.id===RB[S.view]?'#F5B84B':'')}
+const frame=(t,inner)=>`<div class="vh"><div class="eb">${t}</div><button class="sq" data-act="view" data-a="check" title="Close and go back to the check" style="width:28px;height:26px">${ic('x',16)}</button></div><div class="vb">${inner}</div>`;
+function setView(v){S.view=v;closePop();if(v==='doc')loadDoc();if(v==='stats'&&!S.stats)loadStats();renderView();railUI()}
+function renderView(){const v=$('view');if(S.view==='check'){v.style.display='none';return}v.style.display='block';const f={doc:vDoc,sources:vSources,saved:vSaved,stats:vStats,settings:vSettings,about:vAbout,evidence:vEvidence}[S.view];v.innerHTML=f();paint(v)}
+async function loadDoc(){S.doc=null;renderView();if(!S.filing)return;const j=await api(`/api/doc?filing=${encodeURIComponent(S.filing)}&q=${encodeURIComponent(S.docq)}&page=${S.docp}`);S.doc=j;if(S.view==='doc')renderView()}
+async function loadStats(){const j=await api('/api/stats');S.stats=j;if(S.view==='stats')renderView()}
+async function loadSources(){const s=await api('/api/sources');S.files=s.files||[];if(!S.files.some(f=>f.name===S.filing))S.filing=(vis()[0]||S.files[0]||{}).name||''}
+function vDoc(){const d=S.doc;let h=`<div style="display:flex;gap:8px;margin-bottom:14px"><input class="inp" id="dq" style="flex:1" placeholder="Search this filing by meaning, e.g. share repurchases" value="${esc(S.docq)}"><button class="btn pri" data-act="dsearch">Search</button>${S.docq?'<button class="btn" data-act="dclear">Clear</button>':''}</div>`;
+ if(!S.filing)return frame('Document',h+'<div class="vc">Add or select a filing first.</div>');
+ if(!d)return frame('Document',h+'<div class="vc">Reading and indexing the filing. The first time can take a minute…</div>');
+ if(d.error)return frame('Document',h+`<div class="vc" style="color:#E0877D">${esc(d.error)}</div>`);
+ h+=`<div style="margin-bottom:10px;color:#8e8b82">${esc(S.filing)} · ${d.total} passages${d.query?` · ${d.items.length} best matches for “${esc(d.query)}”`:` · page ${d.page+1} of ${d.pages}`}</div>`;
+ h+=d.items.map(c=>`<div class="vc"><small>${esc(c.section||'Passage '+c.id)}${c.score!=null?' · match '+c.score:''}</small>${esc(c.text)}</div>`).join('');
+ if(!d.query&&d.pages>1)h+=`<div style="display:flex;gap:8px;justify-content:center"><button class="btn" data-act="dpage" data-a="-1">Previous</button><button class="btn" data-act="dpage" data-a="1">Next</button></div>`;
+ return frame('Document',h)}
+function vSources(){const rows=S.files.map(f=>`<tr><td>${esc(f.name)}</td><td>${f.type.toUpperCase()}</td><td>${f.kb} KB</td><td>${new Date(f.mtime*1000).toLocaleDateString()}</td><td>${f.uploaded?'Uploaded':'Built-in'}</td><td style="text-align:right;white-space:nowrap"><button class="btn${f.name===S.filing?' pri':''}" data-act="pick" data-a="${esc(f.name)}">${f.name===S.filing?'In use':'Use'}</button> <button class="btn" data-act="opendoc" data-a="${esc(f.name)}">Read</button> ${f.uploaded?`<button class="btn red" data-act="rm" data-a="${esc(f.name)}">Remove</button>`:''}</td></tr>`).join('');
+ return frame('Filings',`<div class="vc"><small>Trusted documents</small>Answers are checked against the filing marked “In use”. Add your own 10-Q, annual report or any .htm, .txt or .pdf file.<div style="margin-top:12px"><button class="btn pri" data-act="add">Add a filing</button></div></div><div class="vc"><table style="width:100%;border-collapse:collapse;font-size:13px"><tr style="text-align:left;color:#8e8b82"><th style="padding:6px">Name</th><th>Type</th><th>Size</th><th>Added</th><th>Source</th><th></th></tr>${rows}</table></div>`)}
+function vSaved(){const L=S.saved.slice().reverse();return frame('Saved checks',L.length?L.map(s=>`<div class="vc"><small>${esc(s.r.label)} · reliability ${s.r.score==null?'n/a':s.r.score.toFixed(2)} · ${esc(s.filing||'')}</small><h4>${esc(s.q||'(no question)')}</h4>${esc(s.a.slice(0,220))}${s.a.length>220?'…':''}<div style="margin-top:10px"><button class="btn pri" data-act="loadsaved" data-a="${s.id}">Open</button> <button class="btn red" data-act="delsaved" data-a="${s.id}">Delete</button></div></div>`).join(''):'<div class="vc">Nothing saved yet. After a check, press the bookmark button at the top right to keep it here.</div>')}
+const pc=(a,b)=>b?Math.round(a/b*1000)/10:0;
+function vStats(){const d=S.stats;if(!d)return frame('Evaluation results','<div class="vc">Loading…</div>');if(d.error)return frame('Evaluation results',`<div class="vc" style="color:#E0877D">${esc(d.error)}</div>`);
+ let h=`<div class="vc"><small>How well does it work?</small>Results of the saved test runs in the data folder. Each test set has claims whose correct label is known, so the system's verdict can be scored. These are prepared test sets, not a guarantee for every real answer.</div>`;
+ if(!d.evals.length)h+='<div class="vc">No evaluation files found. Run evaluate.py first.</div>';
+ d.evals.forEach(e=>{h+=`<div class="vc"><h4>${esc(e.label)}</h4><div class="tiles"><div class="tile"><b>${pc(e.exact,e.n)}%</b><span>Exact label · ${e.exact}/${e.n}</span></div><div class="tile"><b>${pc(e.caught,e.bad)}%</b><span>Wrong claims caught · ${e.caught}/${e.bad}</span></div><div class="tile"><b>${e.false_alarms}</b><span>False alarms · of ${e.good} true claims</span></div><div class="tile"><b>${pc(e.flagged_bad,e.flagged)}%</b><span>Flags that were right · ${e.flagged_bad}/${e.flagged}</span></div></div>`+Object.entries(e.categories).map(([k,c])=>`<div class="lr"><span>${esc(k.replace(/_/g,' '))}</span><div class="hb"><i style="width:${pc(c.right,c.n)}%"></i></div><span>${c.right}/${c.n} right</span></div>`).join('')+'</div>'});
+ if(d.evals.length>1)h+=`<div class="vc"><h4>Exact-label accuracy by test</h4>${d.evals.map(e=>`<div class="lr"><span>${esc(e.label)}</span><div class="hb"><i style="width:${pc(e.exact,e.n)}%"></i></div><span>${pc(e.exact,e.n)}%</span></div>`).join('')}</div>`;
+ if(d.real)h+=`<div class="vc"><h4>Real filing run (questions answered with and without the filing)</h4>`+Object.entries(d.real).map(([m,x])=>`<div class="lr"><span>${m==='rag'?'With the filing':m==='closed_book'?'Without the filing':esc(m)}</span><div class="hb"><i style="width:${pc(x.labels.SUPPORTED||0,x.n)}%"></i></div><span>${x.labels.SUPPORTED||0}/${x.n} supported</span></div>`).join('')+`<div style="margin-top:6px;color:#8e8b82">Answers that use the filing should come out supported. Answers written from memory should be flagged.</div></div>`;
+ return frame('Evaluation results',h)}
+function vSettings(){return frame('Settings',`<div class="vc"><small>AI model</small>`+Object.entries(MODELS).map(([k,m])=>`<div class="pi" data-act="setmodel" data-a="${k}" style="padding:10px 6px"><span class="ck">${S.model===k?ic('check',14):''}</span><span><b style="color:#efede7">${m[0]}</b><br><span style="color:#8e8b82">${m[1]}</span></span></div>`).join('')+`</div><div class="vc"><small>Company name</small>Used so each extracted claim names the company.<div style="margin-top:10px"><input class="inp" id="setco" value="${esc(S.company)}" style="width:260px"> <button class="btn pri" data-act="setco">Save</button></div></div><div class="vc"><small>Saved data</small>Saved checks and settings are kept in this browser only.<div style="margin-top:10px"><button class="btn red" data-act="clearsaved">Clear saved checks and history</button></div></div>`)}
+function vAbout(){return frame('About FinGuard AI',`<div class="vc"><h4>FinGuard AI</h4>It checks whether an AI’s answer about a company is supported by the company’s own filing. The answer is split into single facts. Each fact is matched to passages in the filing and labelled supported, contradicted or not found. Wrong facts are rewritten from the evidence and checked again.</div><div class="vc"><small>How to use it</small>1. Pick a filing on the left. 2. Type the question at the top. 3. Paste an AI answer at the bottom, or press the sparkle button to let the AI write one. 4. Press the arrow. Read the verdicts and the evidence on the right.</div><div class="vc"><small>Limits</small>Tables in a filing are not read yet. The checking model can make mistakes, so use the evidence to confirm. A reliability score is an estimate, not a probability.</div><div class="vc"><small>Privacy and safety</small>Everything runs on your computer, but the text of your answer, question and the filing passages are sent to NVIDIA’s API to be checked. Do not use confidential documents. A filing or answer can contain text that tries to steer the AI’s verdicts (prompt injection), so confirm important results with the evidence shown. The server accepts requests from this page only.</div><div class="vc"><small>Author</small><b style="color:#efede7">Zaid Rahamath</b><br>GitHub: Zaid Rahamath<br>LinkedIn: Zaid Rahamath</div>`)}
+function vEvidence(){const r=S.result,{ev}=r&&!r.error?buildEv(r):{ev:[]};return frame('All evidence',ev.length?ev.map((e,i)=>`<div class="vc" id="evc${i}" style="${i===S.sel?'border-color:#E7B15A':''}"><small style="color:${NC[e.verdict]}">Passage ${i+1} · ${V[e.verdict].n} · confidence ${e.conf.toFixed(2)}</small><div style="color:#8e8b82;margin-bottom:8px">Used for: ${e.claims.map(c=>esc(c.t)).join(' | ')}</div>${hi(e.text,e.quote)}</div>`).join(''):'<div class="vc">Run a check first.</div>')}
+// ---------- actions
+function newCheck(){S.result=null;S.err='';S.sel=0;S.filter='all';$('q').value='';$('ans_in').value='';setView('check');render()}
+function jumpTo(n){if(n<0||n>=S.hist.length)return;S.hi=n;const h=S.hist[n];S.result=h.r;$('q').value=h.q;$('ans_in').value=h.a;S.err='';S.sel=0;setView('check');render()}
+function report(){const r=S.result;let m=`# FinGuard AI report\n\n- Filing: ${S.filing}\n- Question: ${$('q').value||'(none)'}\n- Result: ${r.label}, reliability ${r.score==null?'n/a':r.score.toFixed(2)}, checked in ${r.seconds} s\n\n## Answer checked\n\n${$('ans_in').value}\n\n## Claims\n\n`;r.claims.forEach((c,i)=>{m+=`${i+1}. ${c.claim}\n   - ${(V[c.verdict]||V.not_found).t}, confidence ${Number(c.confidence).toFixed(2)}\n   - ${c.evidence?'Filing: '+c.evidence:(c.reason||'')}\n`});if(r.corrected_answer)m+=`\n## Corrected answer\n\n${r.corrected_answer}\n`;return m}
+function download(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/markdown'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+async function check(){const ans=$('ans_in').value.trim();if(S.running)return;if(!ans){toast('Paste an answer first, or press the sparkle button to let the AI write one.');return}if(!S.filing){toast('Add or select a filing first.');return}
+ if(S.view!=='check')setView('check');S.running=true;S.t0=Date.now();S.err='';S.prog=0;S.msg='Starting…';render();
+ const j=await api('/api/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({filing:S.filing,question:$('q').value,answer:ans,company:S.company,model:S.model})});
+ try{if(j.error)throw new Error(j.error);
+  while(true){await new Promise(r=>setTimeout(r,700));const s=await api('/api/job?id='+j.id);if(s.error&&!s.status)throw new Error(s.error);
+   if(s.status==='running'){S.prog=s.done/Math.max(s.total,1);S.msg=s.message||'';render();continue}
+   if(s.status==='error')throw new Error(s.error);
+   if(s.result&&s.result.error)throw new Error(s.result.error);
+   S.result=s.result;S.hist=S.hist.slice(0,S.hi+1);S.hist.push({id:Date.now(),r:s.result,q:$('q').value,a:ans,filing:S.filing});S.hi=S.hist.length-1;S.sel=0;break}
+ }catch(e){S.err=String(e.message||e);S.result=null}
+ S.running=false;render()}
+async function gen(){const q=$('q').value.trim();if(!q){toast('Type a question in the top bar first.');return}if(S.gen)return;S.gen=true;render();toast('Asking the AI to answer without the filing…');
+ const j=await api('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q,model:S.model})});S.gen=false;
+ if(j.error)toast(j.error);else{$('ans_in').value=j.answer;toast('AI answer added. Press the arrow to check it against the filing.')}render()}
+const ACT={
+ new(){newCheck()},
+ view(a){if(a==='evidence'&&!(S.result&&!S.result.error)){toast('Run a check first to see its evidence.');return}setView(a);if(a==='evidence')setTimeout(()=>{const e=$('evc'+S.sel);if(e)e.scrollIntoView({block:'nearest'})},50)},
+ pick(a){S.filing=a;S.docq='';S.docp=0;S.doc=null;render();if(S.view==='doc')loadDoc()},
+ opendoc(a){S.filing=a;S.docq='';S.docp=0;render();setView('doc')},
+ fmenu(a,t){const f=S.files.find(x=>x.name===a);openPop(t,()=>pi('Read this filing','opendoc',a)+pi('Use for checking','pick',a,{check:a===S.filing})+pi(f&&f.uploaded?'Remove this file':'Built-in file, cannot be removed','rm',a,{off:!(f&&f.uploaded)}),{right:true})},
+ async rm(a){if(!confirm('Remove '+a+' from the app?'))return;const j=await api('/api/remove',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:a})});if(j.error){toast(j.error);return}await loadSources();toast(a+' removed');render()},
+ add(){$('up').click()},
+ fcol(){S.fcol=!S.fcol;render()},
+ pftype(a,t){openPop(t,()=>{const ty=[...new Set(S.files.map(f=>f.type))];return ph('File types')+ty.map(x=>pi('.'+x,'stype',x,{check:!S.ftypes.length||S.ftypes.includes(x)})).join('')})},
+ stype(a){const ty=[...new Set(S.files.map(f=>f.type))];let c=S.ftypes.length?S.ftypes.slice():ty.slice();c=c.includes(a)?c.filter(x=>x!==a):c.concat(a);if(!c.length)return;S.ftypes=c.length===ty.length?[]:c;render();drawPop()},
+ pfdate(a,t){openPop(t,()=>ph('Added')+[['any','Any time'],['today','Today'],['week','Last 7 days'],['month','Last 30 days']].map(([k,l])=>pi(l,'sdate',k,{check:S.fdate===k})).join(''))},
+ sdate(a){S.fdate=a;closePop();render()},
+ pfsrc(a,t){openPop(t,()=>ph('Source')+[['all','All filings'],['built','Built-in'],['up','Uploaded by you']].map(([k,l])=>pi(l,'ssrc',k,{check:S.fsrc===k})).join(''))},
+ ssrc(a){S.fsrc=a;closePop();render()},
+ pfmodel(a,t){openPop(t,()=>ph('AI model')+Object.entries(MODELS).map(([k,m])=>pi(m[0],'setmodel',k,{check:S.model===k,sub:k==='fast'?'4-5x faster':'most accurate'})).join(''))},
+ setmodel(a){S.model=a;ls.set('fg_model',a);closePop();render();toast('Model: '+MODELS[a][0])},
+ pco(a,t){openPop(t,()=>`<div style="padding:6px;width:220px"><div class="pi hd" style="padding-left:4px">Company name</div><input class="inp" id="coin" value="${esc(S.company)}" style="width:100%"><button class="btn pri" data-act="cosave" style="margin-top:8px;width:100%">Save</button></div>`);setTimeout(()=>{const i=$('coin');if(i){i.focus();i.select()}},30)},
+ cosave(){const v=($('coin')||$('setco')||{}).value;if(v&&v.trim()){S.company=v.trim();ls.set('fg_company',S.company);closePop();render();toast('Company: '+S.company)}},
+ setco(){ACT.cosave()},
+ pfilter(a,t){openPop(t,()=>ph('Show claims')+[['all','All claims'],['supported','Supported only'],['contradicted','Contradicted only'],['not_found','Not found only']].map(([k,l])=>pi(l,'sfilter',k,{check:S.filter===k})).join(''),{right:true})},
+ sfilter(a){S.filter=a;closePop();render()},
+ phist(a,t){openPop(t,()=>ph('Recent checks')+(S.hist.length?S.hist.map((h,i)=>({h,i})).reverse().slice(0,8).map(x=>pi((x.h.q||x.h.a).slice(0,34)+((x.h.q||x.h.a).length>34?'…':''),'jumpto',x.i,{check:x.i===S.hi,sub:x.h.r.label.toLowerCase()+' · '+ago(x.h.id)})).join(''):pi('No checks yet','x','',{off:true})),{right:true})},
+ jumpto(a){closePop();jumpTo(+a)},
+ jump(a){jumpTo(S.hi+ +a)},
+ lay(a){S.lay=a;render()},
+ pv(a){S.pv=a;render()},
+ save(){const c=cur();if(!c){toast('Run a check first, then save it.');return}if(isSaved())S.saved=S.saved.filter(s=>s.id!==c.id);else S.saved.push(c);if(!ls.set('fg_saved',S.saved))toast('Could not save in this browser (storage full).');else toast(isSaved()?'Saved. Find it under the bookmark icon on the left.':'Removed from saved checks');render()},
+ loadsaved(a){const s=S.saved.find(x=>String(x.id)===String(a));if(!s)return;if(!S.hist.some(h=>h.id===s.id))S.hist.push(s);S.hi=S.hist.findIndex(h=>h.id===s.id);jumpTo(S.hi)},
+ delsaved(a){S.saved=S.saved.filter(x=>String(x.id)!==String(a));ls.set('fg_saved',S.saved);render()},
+ clearsaved(){if(!confirm('Delete all saved checks and the history of this session?'))return;S.saved=[];S.hist=[];S.hi=-1;ls.set('fg_saved',[]);render();toast('Cleared')},
+ ex(a){$('q').value=EXAMPLES[a][0];$('ans_in').value=EXAMPLES[a][1];toast('Example loaded. Press the arrow to check it.')},
+ gen(){gen()},check(){check()},
+ export(){if(!(S.result&&!S.result.error)){toast('Run a check first.');return}download('finguard-report.md',report());toast('Report downloaded')},
+ tgl(a){S.all=a==='all';render()},
+ sel(a){S.sel=+a;S.pv==='single'||0;render()},
+ pp(){const ev=S.result&&!S.result.error?buildEv(S.result).ev.length:0;S.sel=S.pv==='single'?Math.max(0,S.sel-1):Math.max(0,Math.floor(S.sel/4)*4-4);render()},
+ pn(){const n=S.result&&!S.result.error?buildEv(S.result).ev.length:0;S.sel=S.pv==='single'?Math.min(n-1,S.sel+1):Math.min(n-1,Math.floor(S.sel/4)*4+4);render()},
+ dsearch(){S.docq=($('dq')||{}).value||'';S.docp=0;loadDoc()},dclear(){S.docq='';S.docp=0;loadDoc()},dpage(a){S.docp=Math.max(0,S.docp+ +a);loadDoc()}
+};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-act]'),inPop=!!e.target.closest('#pop');
+ if(!t){if(!inPop)closePop();return}const act=t.dataset.act;if(!(inPop&&act==='stype'))closePop();const f=ACT[act];if(f)f(t.dataset.a,t,e)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(POP)closePop();else if(S.view!=='check')setView('check')}
+ if(e.key==='Enter'){if(e.target.id==='dq')ACT.dsearch();else if(e.target.id==='coin'||e.target.id==='setco')ACT.cosave();else if(e.target.id==='q')check()}});
+$('ans_in').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();check()}});
+$('tg').querySelectorAll('span').forEach(s=>{s.dataset.act='tgl';s.dataset.a=s.dataset.v});
+$('up').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;if(!confirm('Uploaded files are sent to NVIDIA\'s API for checking and saved in the data/uploads folder. Do not upload confidential documents. Continue?'))return;toast('Uploading '+f.name+'…');const j=await api('/api/upload?name='+encodeURIComponent(f.name),{method:'POST',body:f});if(j.error){toast(j.error);return}await loadSources();S.filing=j.name;S.docq='';S.doc=null;render();toast(j.name+' added and selected')});
+setInterval(()=>{if(S.running)renderAns()},1000);
+fit();
+(async()=>{await loadSources();if(location.search.includes('demo'))demo();render();fit()})();
+function demo(){ACT.ex('bad');const p=(t,s)=>({score:s,text:t});
+ const R=[p("Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of Blackwell Ultra infrastructure across hyperscalers and sovereign customers.",.91),p("We repurchased 94 million shares of our common stock for $19.7 billion during the second quarter of fiscal year 2027.",.87),p("Our Board of Directors approved an additional $80.0 billion in share repurchase authorization on May 18, 2026.",.62)];
+ S.result={label:'UNRELIABLE',score:.45,seconds:111.6,claims:[{claim:"NVIDIA's Data Center revenue was $79.0 billion in the second quarter of fiscal year 2027.",verdict:'contradicted',confidence:.86,evidence:'Data Center revenue was $89.0 billion, up 117% from a year ago',reason:'',flags:[],retrieved:[R[0]]},{claim:'NVIDIA repurchased 49 million shares for $19.7 billion.',verdict:'contradicted',confidence:.82,evidence:'repurchased 94 million shares of our common stock for $19.7 billion',reason:'',flags:[],retrieved:[R[1]]},{claim:'NVIDIA announced a 10-for-1 stock split.',verdict:'not_found',confidence:.74,evidence:'',reason:'The passages do not mention a stock split.',flags:[],retrieved:[R[2]]}],dropped:[],corrected_answer:"NVIDIA's Data Center revenue was $89.0 billion in the second quarter of fiscal year 2027, up 117% from a year ago. NVIDIA repurchased 94 million shares for $19.7 billion.",correction_status:'corrected'};
+ S.hist=[{id:Date.now(),r:S.result,q:$('q').value,a:$('ans_in').value,filing:S.filing}];S.hi=0}
+</script></body></html>

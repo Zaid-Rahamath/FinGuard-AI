@@ -1,0 +1,17 @@
+[
+  {"question": "What was total revenue in the third quarter?", "answer_contains": "$4.8 billion, an increase of 9%"},
+  {"question": "How much did cloud services revenue grow?", "answer_contains": "Cloud services revenue was $2.9 billion"},
+  {"question": "Why did hardware sales fall?", "answer_contains": "delayed refresh cycles"},
+  {"question": "What was Acme's net income this quarter?", "answer_contains": "Net profit for the quarter was $620 million"},
+  {"question": "What was diluted EPS?", "answer_contains": "Diluted earnings per share were $1.24"},
+  {"question": "How did the Asia Pacific region perform?", "answer_contains": "Asia Pacific revenue grew 12%"},
+  {"question": "How much money did the company spend on buying back stock?", "answer_contains": "repurchased 4.1 million shares"},
+  {"question": "How many employees does the company have?", "answer_contains": "approximately 28,500 people"},
+  {"question": "What is the revenue outlook for next quarter?", "answer_contains": "fourth quarter revenue between $5.0 billion and $5.2 billion"},
+  {"question": "Who is the CFO?", "answer_contains": "named Ravi Menon as Chief Financial Officer"},
+  {"question": "What did the company spend on capital expenditures?", "answer_contains": "Capital expenditures were $520 million"},
+  {"question": "Are there any regulatory investigations?", "answer_contains": "request for information from a regulator"},
+  {"question": "How much cash does Acme have?", "answer_contains": "$7.3 billion in cash"},
+  {"question": "What share of revenue comes from the biggest customers?", "answer_contains": "five largest customers accounted for 22%"},
+  {"question": "What was the gross margin?", "answer_contains": "Gross margin was 61.5%"}
+]

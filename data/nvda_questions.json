@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What was NVIDIA's Data Center revenue in the second quarter of fiscal year 2027?",
+    "must_contain": "Data Center revenue was $89.0 billion"
+  },
+  {
+    "question": "How much did Edge Computing revenue grow compared with a year ago?",
+    "must_contain": "Edge Computing revenue was $7.2 billion"
+  },
+  {
+    "question": "What was NVIDIA's gross margin in the second quarter of fiscal year 2027?",
+    "must_contain": "Gross margin increased to 75.0%"
+  },
+  {
+    "question": "What drove the improvement in NVIDIA's gross margin?",
+    "must_contain": "improved mix from Blackwell Ultra"
+  },
+  {
+    "question": "How much did operating expenses grow compared with a year ago?",
+    "must_contain": "Operating expenses were up 55%"
+  },
+  {
+    "question": "What drove the increase in research and development expenses?",
+    "must_contain": "127% and 120% increase in compute infrastructure"
+  },
+  {
+    "question": "What was NVIDIA's income tax expense for the second quarter?",
+    "must_contain": "Income tax expense was $11.8 billion"
+  },
+  {
+    "question": "What was NVIDIA's effective tax rate for the second quarter?",
+    "must_contain": "16.5% and 15.3% for the second quarter"
+  },
+  {
+    "question": "How much cash and marketable securities does NVIDIA have?",
+    "must_contain": "$56.6 billion in cash, cash equivalents, and marketable debt securities"
+  },
+  {
+    "question": "What share of revenue came from NVIDIA's largest direct customer in the second quarter?",
+    "must_contain": "one direct customer represented 16% of total revenue"
+  },
+  {
+    "question": "What portion of revenue came from customers headquartered outside the United States?",
+    "must_contain": "outside of the United States accounted for 38%"
+  },
+  {
+    "question": "What is the revenue related to remaining performance obligations on contracts longer than one year?",
+    "must_contain": "remaining performance obligations from contracts greater than one year in length was $3.2 billion"
+  },
+  {
+    "question": "How much did NVIDIA provision for inventory and excess purchase obligations in the second quarter?",
+    "must_contain": "$985 million"
+  },
+  {
+    "question": "Why did cash provided by operating activities increase?",
+    "must_contain": "extended payment terms on large multi-quarter agreements"
+  },
+  {
+    "question": "What drove the increase in sales, general and administrative expenses?",
+    "must_contain": "reflecting employee growth and compensation increases"
+  },
+  {
+    "question": "How much of NVIDIA's foreign cash would trigger taxes if repatriated?",
+    "must_contain": "approximately $1.7 billion"
+  },
+  {
+    "question": "How did Hyperscale revenue change from a year ago and from the prior quarter?",
+    "must_contain": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially"
+  },
+  {
+    "question": "How fast did ACIE revenue grow?",
+    "must_contain": "ACIE revenue increased 138% from a year ago and 25% sequentially"
+  },
+  {
+    "question": "What drove the growth in Edge Computing revenue?",
+    "must_contain": "strong sales of Blackwell workstations"
+  },
+  {
+    "question": "What was the charge for H20 excess inventory that affected the prior-year period?",
+    "must_contain": "$4.5 billion charge associated with H20 excess"
+  }
+]

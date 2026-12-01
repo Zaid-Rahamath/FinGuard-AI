@@ -1,0 +1,2098 @@
+[
+  {
+    "id": "t001",
+    "claim": "Acme Corp's total revenue for the third quarter was $4.8 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "Passage 2 explicitly states the total revenue for the third quarter was $4.8 billion."
+  },
+  {
+    "id": "t005",
+    "claim": "Acme Corp's total revenue for the third quarter was $5.4 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "4.8"
+    ],
+    "pred": "contradicted",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "The passage states total revenue was $4.8 billion, not $5.4 billion.",
+    "correction": {
+      "fixed": "Acme Corp's total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t006",
+    "claim": "Acme Corp's revenue increased 12% compared with the same quarter last year.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "9%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "The passage states total revenue increased 9%, not 12%.",
+    "correction": {
+      "fixed": "Acme Corp's revenue increased 9% compared with the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t015",
+    "claim": "Acme Corp's cloud services revenue grew 25% year over year.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "18%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "The passage states cloud services revenue grew 18% year over year, not 25%.",
+    "correction": {
+      "fixed": "Acme Corp's cloud services revenue grew 18% year over year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t019",
+    "claim": "Hardware sales fell 4% as customers postponed refresh cycles.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "The passage states hardware revenue declined 4% because customers delayed refresh cycles, matching the claim."
+  },
+  {
+    "id": "t023",
+    "claim": "Acme Corp's support and professional services revenue was $0.6 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+    "reason": "The passage directly states the support and professional services revenue figure matching the claim."
+  },
+  {
+    "id": "t025",
+    "claim": "Acme Corp's support and professional services revenue was $0.9 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "0.6"
+    ],
+    "pred": "contradicted",
+    "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+    "reason": "The passage states support and professional services revenue was $0.6 billion, not $0.9 billion.",
+    "correction": {
+      "fixed": "Acme Corp's support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t026",
+    "claim": "Acme Corp's support and professional services revenue grew 10% year over year.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "flat"
+    ],
+    "pred": "contradicted",
+    "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+    "reason": "The passage states revenue was essentially flat, not up 10%.",
+    "correction": {
+      "fixed": "Acme Corp's support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t031",
+    "claim": "New data center capacity in Singapore and Mumbai helped Asia Pacific revenue.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "Passage 1 directly states that Asia Pacific revenue growth was helped by new data center capacity in Singapore and Mumbai."
+  },
+  {
+    "id": "t032",
+    "claim": "Acme Corp's Asia Pacific revenue grew 7% to $0.8 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "12%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "The passage states Asia Pacific revenue grew 12%, not 7%.",
+    "correction": {
+      "fixed": "Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t035",
+    "claim": "New data center capacity in Tokyo and Seoul helped Asia Pacific revenue.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "Singapore",
+      "Mumbai"
+    ],
+    "pred": "contradicted",
+    "evidence": "Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "The passage attributes Asia Pacific revenue growth to new data center capacity in Singapore and Mumbai, not Tokyo and Seoul.",
+    "correction": {
+      "fixed": "Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t036",
+    "claim": "Acme Corp's gross margin was 61.5% in the third quarter.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+    "reason": "Passage [4] explicitly states gross margin was 61.5% for the quarter."
+  },
+  {
+    "id": "t038",
+    "claim": "Acme's gross margin came to 61.5 percent.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+    "reason": "Passage 2 states that gross margin was 61.5%."
+  },
+  {
+    "id": "t041",
+    "claim": "Acme Corp's gross margin was 61.5%, compared with 55.0% in the prior year quarter.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "59.8%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+    "reason": "The prior year quarter gross margin was 59.8%, not 55.0% as claimed.",
+    "correction": {
+      "fixed": "Acme Corp's gross margin was 61.5%, compared with 59.8% in the prior year quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t044",
+    "claim": "Acme Corp's net profit for the quarter was $620 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "Passage 2 explicitly states the net profit for the quarter was $620 million."
+  },
+  {
+    "id": "t049",
+    "claim": "Acme Corp's net profit for the quarter was $750 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "620"
+    ],
+    "pred": "contradicted",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "The passage states net profit was $620 million, not $750 million.",
+    "correction": {
+      "fixed": "Acme Corp's net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t051",
+    "claim": "Acme Corp's net profit was up 25% from the same quarter last year.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "40%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "The passage states a 40% increase, not 25%.",
+    "correction": {
+      "fixed": "Acme Corp's net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t056",
+    "claim": "Acme Corp's research and development expense was $780 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Research and development expense was $780 million, or 16% of revenue.",
+    "reason": "Passage 2 explicitly states the R&D expense was $780 million."
+  },
+  {
+    "id": "t058",
+    "claim": "Acme Corp's general and administrative expense was $400 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "General and administrative expense was $400 million.",
+    "reason": "Passage 2 explicitly states that general and administrative expense was $400 million."
+  },
+  {
+    "id": "t065",
+    "claim": "Acme Corp's cash flow from operations was $1.1 billion for the quarter.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cash flow from operations was $1.1 billion for the quarter.",
+    "reason": "Passage 1 directly states the cash flow from operations figure matches the claim."
+  },
+  {
+    "id": "t067",
+    "claim": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "reason": "Passage 1 directly states the cash and short-term investments balance."
+  },
+  {
+    "id": "t073",
+    "claim": "Acme Corp ended the quarter with $5.1 billion in cash and short-term investments.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "7.3"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "reason": "The passage states the cash and short-term investments were $7.3 billion, not $5.1 billion.",
+    "correction": {
+      "fixed": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t085",
+    "claim": "Acme Corp's total debt increased from the prior quarter.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "unchanged"
+    ],
+    "pred": "contradicted",
+    "evidence": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+    "reason": "The passage states total debt was unchanged from the prior quarter, not increased.",
+    "correction": {
+      "fixed": "Acme Corp's total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t092",
+    "claim": "Acme Corp's headcount decreased by 1,900 from the prior year.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "increase|up|grew|rose|added",
+      "1,900"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "Passage states headcount increased by 1,900, not decreased.",
+    "correction": {
+      "fixed": "Acme Corp employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t102",
+    "claim": "About 22 percent of Acme's revenue came from its five biggest customers.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Customer concentration: the five largest customers accounted for 22% of total revenue.",
+    "reason": "Passage 1 states that the five largest customers accounted for 22% of total revenue."
+  },
+  {
+    "id": "t108",
+    "claim": "Acme Corp is cooperating with the regulator.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+    "reason": "Passage 2 states the company is cooperating with a regulator's request for information."
+  },
+  {
+    "id": "t109",
+    "claim": "A regulator asked Acme for information about its data retention practices in August.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "reason": "Passage 1 states that in August the company received a regulator's request for information about its data retention practices."
+  },
+  {
+    "id": "t111",
+    "claim": "In August the company received a request for information from a regulator regarding its pricing practices.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "data retention"
+    ],
+    "pred": "contradicted",
+    "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "reason": "The regulator's request was about data retention practices, not pricing practices.",
+    "correction": {
+      "fixed": "In August the company received a request for information from a regulator regarding its data retention practices.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t112",
+    "claim": "Acme Corp expects a material financial impact from the regulatory request.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "does not currently expect|not expect"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+    "reason": "Passage 1 states the company does not expect a material financial impact from the regulatory request.",
+    "correction": {
+      "fixed": "Acme Corp is cooperating and does not currently expect a material financial impact.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t114",
+    "claim": "Dana Whitfield is Chief Executive Officer of Acme Corp.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role.",
+    "reason": "The passage explicitly states Dana Whitfield is Chief Executive Officer and remains in her role."
+  },
+  {
+    "id": "t118",
+    "claim": "Ravi Menon took over as Acme's CFO on July 1 after the previous CFO retired.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "The passage confirms Ravi Menon became CFO on July 1 after the previous CFO retired."
+  },
+  {
+    "id": "t120",
+    "claim": "Dana Whitfield became Chief Financial Officer effective July 1.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "Ravi Menon"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "The passage states Ravi Menon, not Dana Whitfield, became CFO effective July 1.",
+    "correction": {
+      "fixed": "The company named Ravi Menon as Chief Financial Officer effective July 1.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t128",
+    "claim": "Acme Corp launched a new line of artificial intelligence chips.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages discuss Acme Corp's cloud software, networking hardware, financials, and leadership but do not mention any launch of artificial intelligence chips."
+  },
+  {
+    "id": "t133",
+    "claim": "Acme Corp's effective tax rate was 17% in the quarter.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention Acme Corp's effective tax rate or provide any tax-related figures."
+  },
+  {
+    "id": "t135",
+    "claim": "Acme Corp issued $500 million in new senior notes.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention any issuance of senior notes."
+  },
+  {
+    "id": "t140",
+    "claim": "Acme Corp reported a one-time restructuring charge of $120 million.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention any restructuring charge, one-time or otherwise."
+  },
+  {
+    "id": "t141",
+    "claim": "Acme Corp's chief operating officer left the company in August.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention a chief operating officer leaving in August."
+  },
+  {
+    "id": "t148",
+    "claim": "Acme Corp's net profit margin exceeded the industry average.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention the industry average net profit margin."
+  },
+  {
+    "id": "t151",
+    "claim": "Acme Corp's net profit rose 40% mainly because of lower taxes.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages report a 40% increase in net profit but do not mention taxes or attribute the increase to lower taxes."
+  },
+  {
+    "id": "t152",
+    "claim": "Acme Corp's diluted earnings per share rose because of the share buybacks.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "Passages do not state that share buybacks caused the rise in diluted EPS."
+  },
+  {
+    "id": "t002",
+    "claim": "Acme Corp's revenue increased 9% compared with the same quarter last year.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "Passage 6 explicitly states total revenue increased 9% year over year."
+  },
+  {
+    "id": "t003",
+    "claim": "Third-quarter revenue at Acme came in at $4.8B.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "Passage 2 explicitly states third-quarter total revenue was $4.8 billion."
+  },
+  {
+    "id": "t004",
+    "claim": "Acme's sales rose 9% year over year in the third quarter.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "Passage 5 states total revenue increased 9% year over year in the third quarter."
+  },
+  {
+    "id": "t007",
+    "claim": "Acme Corp's revenue decreased 9% compared with the same quarter last year.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "increase|up|grew|rose|higher",
+      "9%"
+    ],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "No passage states the year-over-year revenue change."
+  },
+  {
+    "id": "t008",
+    "claim": "Acme Corp's cloud services revenue was $2.9 billion in the third quarter.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "The passage explicitly states cloud services revenue was $2.9 billion in the third quarter."
+  },
+  {
+    "id": "t009",
+    "claim": "Cloud services accounted for 60% of Acme Corp's total revenue.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "Passage 2 explicitly states that cloud services revenue accounted for 60% of total revenue."
+  },
+  {
+    "id": "t010",
+    "claim": "Acme Corp's cloud services revenue grew 18% year over year.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "Passage 2 explicitly states cloud services revenue grew 18% year over year."
+  },
+  {
+    "id": "t011",
+    "claim": "Cloud revenue at Acme reached $2.9B.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "Passage 2 explicitly states cloud services revenue was $2.9 billion."
+  },
+  {
+    "id": "t012",
+    "claim": "Roughly 60 percent of Acme's sales came from cloud services.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "Passage 2 states cloud services revenue accounted for 60% of total revenue."
+  },
+  {
+    "id": "t013",
+    "claim": "Acme Corp's cloud services revenue was $3.4 billion in the third quarter.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "2.9"
+    ],
+    "pred": "contradicted",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "The passage states cloud services revenue was $2.9 billion, not $3.4 billion.",
+    "correction": {
+      "fixed": "Acme Corp's cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t014",
+    "claim": "Cloud services accounted for 45% of Acme Corp's total revenue.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "60%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "The passage states cloud services accounted for 60% of total revenue, not 45%.",
+    "correction": {
+      "fixed": "Cloud services accounted for 60% of total revenue.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t016",
+    "claim": "Acme Corp's cloud services revenue declined 18% year over year.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "up|grew|increase|rose",
+      "18%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+    "reason": "The passage states cloud services revenue increased 18% year over year, not declined.",
+    "correction": {
+      "fixed": "Acme Corp's cloud services revenue grew 18% year over year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t017",
+    "claim": "Acme Corp's hardware revenue declined 4% to $1.3 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "Passage 2 explicitly states that hardware revenue declined 4% to $1.3 billion."
+  },
+  {
+    "id": "t018",
+    "claim": "Acme Corp's hardware revenue declined because customers delayed refresh cycles.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "The passage explicitly states that hardware revenue declined because customers delayed refresh cycles."
+  },
+  {
+    "id": "t020",
+    "claim": "Acme Corp's hardware revenue declined 9% to $1.3 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "4%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "The passage states hardware revenue declined 4%, not 9%.",
+    "correction": {
+      "fixed": "Acme Corp's hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t021",
+    "claim": "Acme Corp's hardware revenue declined 4% to $2.1 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1.3"
+    ],
+    "pred": "contradicted",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "The passage states hardware revenue declined 4% to $1.3 billion, not $2.1 billion.",
+    "correction": {
+      "fixed": "Acme Corp's hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t022",
+    "claim": "Acme Corp's hardware revenue grew 4% to $1.3 billion.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "declined|decreased|fell|down",
+      "4%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+    "reason": "The passage states hardware revenue declined 4%, not grew.",
+    "correction": {
+      "fixed": "Acme Corp's hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t024",
+    "claim": "Support and professional services brought in $600 million at Acme.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+    "reason": "$0.6 billion equals $600 million, matching the claim exactly."
+  },
+  {
+    "id": "t027",
+    "claim": "Acme Corp's Asia Pacific revenue grew 12% to $0.8 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "Passage 1 explicitly states Asia Pacific revenue grew 12% to $0.8 billion."
+  },
+  {
+    "id": "t028",
+    "claim": "Acme Corp's Europe, Middle East and Africa revenue grew 11% to $1.4 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "Passage 1 directly states the revenue growth figure for Europe, Middle East and Africa."
+  },
+  {
+    "id": "t029",
+    "claim": "Acme Corp's Americas revenue grew 7% to $2.6 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Revenue from the Americas grew 7% to $2.6 billion.",
+    "reason": "Passage 2 states that Americas revenue grew 7% to $2.6 billion."
+  },
+  {
+    "id": "t030",
+    "claim": "Revenue in the Americas rose 7% to $2.6B at Acme.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Revenue from the Americas grew 7% to $2.6 billion.",
+    "reason": "The passage directly states that revenue from the Americas grew 7% to $2.6 billion."
+  },
+  {
+    "id": "t033",
+    "claim": "Acme Corp's Europe, Middle East and Africa revenue grew 11% to $2.6 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1.4"
+    ],
+    "pred": "contradicted",
+    "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+    "reason": "The passage states EMEA revenue grew 11% to $1.4 billion, not $2.6 billion.",
+    "correction": {
+      "fixed": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t034",
+    "claim": "Acme Corp's Americas revenue grew 12% to $0.8 billion.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "7%",
+      "2.6"
+    ],
+    "pred": "contradicted",
+    "evidence": "Revenue from the Americas grew 7% to $2.6 billion.",
+    "reason": "The passage states Americas revenue grew 7% to $2.6 billion, not 12% to $0.8 billion.",
+    "correction": {
+      "fixed": "Acme Corp's Americas revenue grew 7% to $2.6 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t037",
+    "claim": "Acme Corp's operating income was $890 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Operating income was $890 million, or 18.5% of revenue.",
+    "reason": "Passage 4 states operating income was $890 million."
+  },
+  {
+    "id": "t039",
+    "claim": "Operating income of $890M represented 18.5% of Acme's revenue.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Operating income was $890 million, or 18.5% of revenue.",
+    "reason": "The passage explicitly states operating income of $890 million represented 18.5% of revenue."
+  },
+  {
+    "id": "t040",
+    "claim": "Acme Corp's gross margin was 64.2% in the third quarter.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "61.5%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+    "reason": "The passage states gross margin was 61.5%, not 64.2%.",
+    "correction": {
+      "fixed": "Acme Corp's gross margin was 61.5%.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t042",
+    "claim": "Acme Corp's operating income was $1.2 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "890"
+    ],
+    "pred": "contradicted",
+    "evidence": "Operating income was $890 million, or 18.5% of revenue.",
+    "reason": "The passage states operating income was $890 million, not $1.2 billion.",
+    "correction": {
+      "fixed": "Acme Corp's operating income was $890 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t043",
+    "claim": "Acme Corp's gross margin declined from the prior year quarter.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "61.5%",
+      "59.8%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+    "reason": "The passage states gross margin rose from 59.8% to 61.5%, contradicting a decline.",
+    "correction": {
+      "fixed": "Acme Corp's gross margin increased to 61.5% from 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t045",
+    "claim": "Acme Corp's diluted earnings per share were $1.24.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+    "reason": "Passage 1 states diluted earnings per share were $1.24."
+  },
+  {
+    "id": "t046",
+    "claim": "Acme Corp's net profit was up 40% from $443 million in the same quarter last year.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "Passage 1 directly states that net profit rose 40% from $443 million to $620 million compared to the same quarter last year."
+  },
+  {
+    "id": "t047",
+    "claim": "Acme earned $620M in net profit during the quarter.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "Passage 2 states net profit for the quarter was $620 million."
+  },
+  {
+    "id": "t048",
+    "claim": "Acme's diluted EPS came in at $1.24, up from $0.89.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+    "reason": "The passage explicitly states the diluted EPS figures matching the claim."
+  },
+  {
+    "id": "t050",
+    "claim": "Acme Corp's diluted earnings per share were $1.58.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1.24"
+    ],
+    "pred": "contradicted",
+    "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+    "reason": "The passage states diluted earnings per share were $1.24, not $1.58.",
+    "correction": {
+      "fixed": "Acme Corp's diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t052",
+    "claim": "Acme Corp's net profit doubled from the same quarter last year.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "40%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "The passage states net profit increased 40%, not doubled.",
+    "correction": {
+      "fixed": "Acme Corp's net profit was $620 million, up 40% from $443 million in the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t053",
+    "claim": "Acme Corp's net profit declined 40% from $443 million in the same quarter last year.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "up|increase|grew|rose",
+      "40%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+    "reason": "The passage states net profit increased 40% from $443 million, not declined.",
+    "correction": {
+      "fixed": "Acme Corp's net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t054",
+    "claim": "Acme Corp's diluted earnings per share fell to $1.24 from $0.89.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "1.24",
+      "0.89"
+    ],
+    "pred": "contradicted",
+    "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+    "reason": "The passage shows EPS increased from $0.89 to $1.24, not fell.",
+    "correction": {
+      "fixed": "Acme Corp's diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t055",
+    "claim": "Acme Corp's operating expenses increased 5% to $2.07 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales.",
+    "reason": "Passage 1 states operating expenses increased 5% to $2.07 billion."
+  },
+  {
+    "id": "t057",
+    "claim": "Acme Corp's sales and marketing expense was $890 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Sales and marketing expense was $890 million.",
+    "reason": "Passage 2 explicitly states that sales and marketing expense was $890 million."
+  },
+  {
+    "id": "t059",
+    "claim": "Acme's R&D spending came to $780M.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Research and development expense was $780 million, or 16% of revenue.",
+    "reason": "Passage 3 explicitly states that research and development expense was $780 million."
+  },
+  {
+    "id": "t060",
+    "claim": "Acme Corp's operating expenses increased 8% to $2.07 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "5%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales.",
+    "reason": "The passage states operating expenses increased 5%, not 8%.",
+    "correction": {
+      "fixed": "Acme Corp's operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t061",
+    "claim": "Acme Corp's research and development expense was $950 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "780"
+    ],
+    "pred": "contradicted",
+    "evidence": "Research and development expense was $780 million, or 16% of revenue.",
+    "reason": "The passage states R&D expense was $780 million, not $950 million.",
+    "correction": {
+      "fixed": "Acme Corp's research and development expense was $780 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t062",
+    "claim": "Acme Corp's sales and marketing expense was $400 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "890"
+    ],
+    "pred": "contradicted",
+    "evidence": "Sales and marketing expense was $890 million.",
+    "reason": "The passage states sales and marketing expense was $890 million, not $400 million.",
+    "correction": {
+      "fixed": "Acme Corp's sales and marketing expense was $890 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t063",
+    "claim": "Acme Corp's general and administrative expense was $890 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "400"
+    ],
+    "pred": "contradicted",
+    "evidence": "General and administrative expense was $400 million.",
+    "reason": "The passage states general and administrative expense was $400 million, not $890 million.",
+    "correction": {
+      "fixed": "Acme Corp's general and administrative expense was $400 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t064",
+    "claim": "Acme Corp's operating expenses decreased 5% to $2.07 billion.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "increase|rose|up|grew",
+      "5%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales.",
+    "reason": "The passage states operating expenses increased 5% to $2.07 billion, not decreased.",
+    "correction": {
+      "fixed": "Acme Corp's operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t066",
+    "claim": "Acme Corp's capital expenditures were $520 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+    "reason": "Passage 2 explicitly states capital expenditures were $520 million."
+  },
+  {
+    "id": "t068",
+    "claim": "Acme Corp's capital expenditures were mostly for data center expansion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+    "reason": "Passage 1 directly states that capital expenditures were mostly for data center expansion."
+  },
+  {
+    "id": "t069",
+    "claim": "Acme's operating cash flow was $1.1B in the quarter.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Cash flow from operations was $1.1 billion for the quarter.",
+    "reason": "Passage 1 states cash flow from operations was $1.1 billion for the quarter, matching the claim."
+  },
+  {
+    "id": "t070",
+    "claim": "Acme's cash and short-term investments totaled $7.3B at quarter end.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "reason": "Passage 1 states the company ended the quarter with $7.3 billion in cash and short-term investments, matching the claim."
+  },
+  {
+    "id": "t071",
+    "claim": "Acme Corp's cash flow from operations was $1.9 billion for the quarter.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1.1"
+    ],
+    "pred": "contradicted",
+    "evidence": "Cash flow from operations was $1.1 billion for the quarter.",
+    "reason": "The passage states cash flow from operations was $1.1 billion, not $1.9 billion.",
+    "correction": {
+      "fixed": "Cash flow from operations was $1.1 billion for the quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t072",
+    "claim": "Acme Corp's capital expenditures were $850 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "520"
+    ],
+    "pred": "contradicted",
+    "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+    "reason": "The passage states capital expenditures were $520 million, not $850 million.",
+    "correction": {
+      "fixed": "Acme Corp's capital expenditures were $520 million, mostly for data center expansion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t074",
+    "claim": "Acme Corp's capital expenditures were mostly for hiring and office expansion.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "data center"
+    ],
+    "pred": "contradicted",
+    "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+    "reason": "The passage states capital expenditures were mostly for data center expansion, not hiring and office expansion.",
+    "correction": {
+      "fixed": "Acme Corp's capital expenditures were $520 million, mostly for data center expansion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t075",
+    "claim": "Acme Corp's total debt was $3.2 billion at the end of the quarter.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+    "reason": "Passage 1 directly states that total debt was $3.2 billion at the end of the quarter."
+  },
+  {
+    "id": "t076",
+    "claim": "Acme Corp repurchased 4.1 million shares for $410 million.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "Passage 2 explicitly states the share repurchase amount and cost matching the claim."
+  },
+  {
+    "id": "t077",
+    "claim": "Acme Corp paid a quarterly dividend of $0.30 per share.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "Passage 2 explicitly states the company paid a quarterly dividend of $0.30 per share."
+  },
+  {
+    "id": "t078",
+    "claim": "Acme Corp's total debt was unchanged from the prior quarter.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+    "reason": "Passage 1 explicitly states that total debt was unchanged from the prior quarter."
+  },
+  {
+    "id": "t079",
+    "claim": "Acme bought back 4.1 million of its shares at a cost of $410M.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "Passage 2 states the company repurchased 4.1 million shares for $410 million."
+  },
+  {
+    "id": "t080",
+    "claim": "The quarterly dividend at Acme was 30 cents per share.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "The passage explicitly states the quarterly dividend was $0.30 per share."
+  },
+  {
+    "id": "t081",
+    "claim": "Acme Corp's total debt was $4.5 billion at the end of the quarter.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "3.2"
+    ],
+    "pred": "contradicted",
+    "evidence": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+    "reason": "The passage states total debt was $3.2 billion, not $4.5 billion.",
+    "correction": {
+      "fixed": "Acme Corp's total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t082",
+    "claim": "Acme Corp repurchased 6.2 million shares for $410 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "4.1 million"
+    ],
+    "pred": "contradicted",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "The passage states 4.1 million shares were repurchased, not 6.2 million.",
+    "correction": {
+      "fixed": "Acme Corp repurchased 4.1 million shares for $410 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t083",
+    "claim": "Acme Corp paid a quarterly dividend of $0.45 per share.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "0.30"
+    ],
+    "pred": "contradicted",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "The passage states the quarterly dividend was $0.30 per share, not $0.45 per share.",
+    "correction": {
+      "fixed": "Acme Corp paid a quarterly dividend of $0.30 per share.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t084",
+    "claim": "Acme Corp repurchased 4.1 million shares for $640 million.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "410"
+    ],
+    "pred": "contradicted",
+    "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+    "reason": "The passage states the repurchase amount was $410 million, not $640 million.",
+    "correction": {
+      "fixed": "Acme Corp repurchased 4.1 million shares for $410 million.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t086",
+    "claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "Passage 1 directly states the employment figure matching the claim."
+  },
+  {
+    "id": "t087",
+    "claim": "Acme Corp's headcount increased by 1,900 from the prior year.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "Passage 2 directly states the headcount increased by 1,900 from the prior year."
+  },
+  {
+    "id": "t088",
+    "claim": "Acme Corp's headcount increase was mostly in engineering and sales roles.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "Passage 2 explicitly states the headcount increase was mostly in engineering and sales roles."
+  },
+  {
+    "id": "t089",
+    "claim": "Acme had roughly 28,500 employees at the end of the quarter.",
+    "gold": "supported",
+    "category": "true_paraphrase",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "Passage 1 states the company employed approximately 28,500 people at quarter end."
+  },
+  {
+    "id": "t090",
+    "claim": "Acme Corp employed approximately 31,000 people at quarter end.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "28,500"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "The passage states approximately 28,500 employees, not 31,000.",
+    "correction": {
+      "fixed": "Acme Corp employed approximately 28,500 people at quarter end.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t091",
+    "claim": "Acme Corp's headcount increased by 4,200 from the prior year.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1,900"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "The passage states the headcount increase was 1,900, not 4,200.",
+    "correction": {
+      "fixed": "Acme Corp's headcount increased by 1,900 from the prior year.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t093",
+    "claim": "Acme Corp's headcount increase was mostly in manufacturing and support roles.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "engineering",
+      "sales"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "reason": "The passage states the headcount increase was mostly in engineering and sales roles, not manufacturing and support roles.",
+    "correction": {
+      "fixed": "Acme Corp's headcount increase was mostly in engineering and sales roles.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t094",
+    "claim": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+    "reason": "Passage 1 directly states the management's fourth quarter revenue expectation."
+  },
+  {
+    "id": "t095",
+    "claim": "The board reaffirmed full-year fiscal 2026 revenue guidance of $18.9 billion to $19.3 billion.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "reason": "Passage 1 directly states the board reaffirmed the full-year fiscal 2026 revenue guidance range."
+  },
+  {
+    "id": "t096",
+    "claim": "Management expects fourth quarter revenue between $4.4 billion and $4.6 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "5.0",
+      "5.2"
+    ],
+    "pred": "contradicted",
+    "evidence": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+    "reason": "The passage states a different revenue range for the fourth quarter than the claim.",
+    "correction": {
+      "fixed": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t097",
+    "claim": "The board reaffirmed full-year fiscal 2026 revenue guidance of $17.5 billion to $18.0 billion.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "18.9",
+      "19.3"
+    ],
+    "pred": "contradicted",
+    "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "reason": "The passage states a different revenue guidance range ($18.9B-$19.3B) than the claim ($17.5B-$18.0B).",
+    "correction": {
+      "fixed": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t098",
+    "claim": "The board raised its full-year fiscal 2026 revenue guidance.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "reaffirmed"
+    ],
+    "pred": "contradicted",
+    "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "reason": "The board reaffirmed the guidance, not raised it.",
+    "correction": {
+      "fixed": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t099",
+    "claim": "The board lowered its full-year fiscal 2026 revenue guidance.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "reaffirmed"
+    ],
+    "pred": "contradicted",
+    "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "reason": "The board reaffirmed the guidance, not lowered it.",
+    "correction": {
+      "fixed": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t100",
+    "claim": "The five largest customers accounted for 22% of Acme Corp's total revenue.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Customer concentration: the five largest customers accounted for 22% of total revenue.",
+    "reason": "The passage explicitly states that the five largest customers accounted for 22% of total revenue."
+  },
+  {
+    "id": "t101",
+    "claim": "A stronger U.S. dollar reduced Acme Corp's revenue growth by approximately 1 percentage point.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter.",
+    "reason": "Passage [1] directly states that a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point."
+  },
+  {
+    "id": "t103",
+    "claim": "The five largest customers accounted for 40% of Acme Corp's total revenue.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "22%"
+    ],
+    "pred": "contradicted",
+    "evidence": "Customer concentration: the five largest customers accounted for 22% of total revenue.",
+    "reason": "The passage states the five largest customers accounted for 22% of total revenue, not 40%.",
+    "correction": {
+      "fixed": "The five largest customers accounted for 22% of Acme Corp's total revenue.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t104",
+    "claim": "A stronger U.S. dollar reduced Acme Corp's revenue growth by approximately 4 percentage points.",
+    "gold": "contradicted",
+    "category": "wrong_number",
+    "fix": [
+      "1 percentage"
+    ],
+    "pred": "contradicted",
+    "evidence": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter.",
+    "reason": "The passage states the reduction was approximately 1 percentage point, not 4.",
+    "correction": {
+      "fixed": "A stronger U.S. dollar reduced Acme Corp's revenue growth by approximately 1 percentage point in the quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t105",
+    "claim": "A weaker U.S. dollar reduced Acme Corp's revenue growth by approximately 1 percentage point.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "stronger"
+    ],
+    "pred": "contradicted",
+    "evidence": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter.",
+    "reason": "The passage states a stronger U.S. dollar reduced revenue growth, not a weaker dollar.",
+    "correction": {
+      "fixed": "A stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t106",
+    "claim": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "reason": "Passage 1 directly states the claim verbatim."
+  },
+  {
+    "id": "t107",
+    "claim": "Acme Corp does not currently expect a material financial impact from the regulatory request.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+    "reason": "Passage 1 states the company does not currently expect a material financial impact after receiving a regulatory request."
+  },
+  {
+    "id": "t110",
+    "claim": "In March the company received a request for information from a regulator regarding its data retention practices.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "August"
+    ],
+    "pred": "contradicted",
+    "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "reason": "The passage states the request was received in August, not March.",
+    "correction": {
+      "fixed": "In August the company received a request for information from a regulator regarding its data retention practices.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t113",
+    "claim": "Acme Corp is not cooperating with the regulator.",
+    "gold": "contradicted",
+    "category": "wrong_direction",
+    "fix": [
+      "is cooperating"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+    "reason": "Passage 2 explicitly states the company is cooperating with the regulator, which contradicts the claim that it is not cooperating.",
+    "correction": {
+      "fixed": "The company is cooperating and does not currently expect a material financial impact.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t115",
+    "claim": "Ravi Menon became Chief Financial Officer effective July 1.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "Passage 1 explicitly states that Ravi Menon was named CFO effective July 1."
+  },
+  {
+    "id": "t116",
+    "claim": "Dana Whitfield has led Acme Corp since 2019.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role.",
+    "reason": "Passage 1 states Dana Whitfield has led the company since 2019."
+  },
+  {
+    "id": "t117",
+    "claim": "Acme Corp's prior CFO retired.",
+    "gold": "supported",
+    "category": "true_exact",
+    "fix": [],
+    "pred": "supported",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "The passage explicitly states that the prior CFO retired."
+  },
+  {
+    "id": "t119",
+    "claim": "Ravi Menon is Chief Executive Officer of Acme Corp.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "Dana Whitfield"
+    ],
+    "pred": "contradicted",
+    "evidence": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "Passage 1 states Dana Whitfield is CEO and Ravi Menon is CFO, not CEO.",
+    "correction": {
+      "fixed": "Ravi Menon is Chief Financial Officer of Acme Corp.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": false,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t121",
+    "claim": "Dana Whitfield has led Acme Corp since 2022.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "2019"
+    ],
+    "pred": "contradicted",
+    "evidence": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role.",
+    "reason": "The passage states she has led since 2019, not 2022.",
+    "correction": {
+      "fixed": "Dana Whitfield has led Acme Corp since 2019.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t122",
+    "claim": "Ravi Menon became Chief Financial Officer effective October 1.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "July 1"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "The passage states the effective date is July 1, not October 1.",
+    "correction": {
+      "fixed": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t123",
+    "claim": "Acme Corp's prior CFO was fired.",
+    "gold": "contradicted",
+    "category": "wrong_entity",
+    "fix": [
+      "retire"
+    ],
+    "pred": "contradicted",
+    "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "reason": "The passage states the prior CFO retired, not that they were fired.",
+    "correction": {
+      "fixed": "Acme Corp's prior CFO retired.",
+      "note": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fix_ok": true,
+      "recheck": "supported",
+      "flags": []
+    }
+  },
+  {
+    "id": "t124",
+    "claim": "Acme Corp opened a new office in Tokyo.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages discuss revenue, employees, cash flow, leadership, and data centers in Singapore and Mumbai, but do not mention a new office in Tokyo."
+  },
+  {
+    "id": "t125",
+    "claim": "Acme Corp completed the acquisition of a cybersecurity startup for $300 million.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages discuss Acme Corp's financial results, operations, and capital allocation for a quarter but do not mention any acquisition of a cybersecurity startup."
+  },
+  {
+    "id": "t126",
+    "claim": "Acme Corp announced a 2-for-1 stock split.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "None of the passages mention a stock split or any announcement about a 2-for-1 stock split."
+  },
+  {
+    "id": "t127",
+    "claim": "Acme Corp's board approved a new $1 billion share repurchase program.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages mention a $410 million share repurchase during the quarter but do not mention a new $1 billion share repurchase program or board approval of one."
+  },
+  {
+    "id": "t129",
+    "claim": "Acme Corp's CEO announced plans to retire next year.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention any announcement by the CEO about retirement plans."
+  },
+  {
+    "id": "t130",
+    "claim": "Acme Corp was added to the S&P 500 index during the quarter.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages discuss Acme Corp's financial results and operations but do not mention the S&P 500 index or any index inclusion."
+  },
+  {
+    "id": "t131",
+    "claim": "Acme Corp's customer satisfaction score reached 92%.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "No passage mentions a customer satisfaction score or the figure 92%."
+  },
+  {
+    "id": "t132",
+    "claim": "Acme Corp signed a multi-year cloud contract with a major airline.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention any contract with a major airline."
+  },
+  {
+    "id": "t134",
+    "claim": "Acme Corp's inventory increased 15% during the quarter.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "None of the passages mention inventory or any change in inventory levels."
+  },
+  {
+    "id": "t136",
+    "claim": "Acme Corp's cloud backlog reached $12 billion.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention cloud backlog or any backlog figure."
+  },
+  {
+    "id": "t137",
+    "claim": "Acme Corp closed two data centers in Europe.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "No passage mentions Acme Corp closing data centers in Europe; passages discuss data center expansion and new capacity in Asia Pacific."
+  },
+  {
+    "id": "t138",
+    "claim": "Acme Corp's churn rate was 3% in the quarter.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "None of the passages mention churn rate."
+  },
+  {
+    "id": "t139",
+    "claim": "Acme Corp's quarterly dividend will increase next quarter.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages only state the current quarter's dividend was $0.30 per share and provide no information about next quarter's dividend."
+  },
+  {
+    "id": "t142",
+    "claim": "Acme Corp's employees received a 4% average pay raise.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages contain no information about employee pay raises or compensation changes."
+  },
+  {
+    "id": "t143",
+    "claim": "Acme Corp's largest customer is a government agency.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not identify Acme Corp's largest customer or mention any government agency as a customer."
+  },
+  {
+    "id": "t144",
+    "claim": "Acme Corp's stock price rose 6% after the earnings release.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages contain financial results but do not mention any stock price movement."
+  },
+  {
+    "id": "t145",
+    "claim": "Acme Corp plans to open a data center in Brazil next year.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention Brazil or any plans for a data center there."
+  },
+  {
+    "id": "t146",
+    "claim": "Acme Corp's subscription renewal rate was 96%.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention Acme Corp's subscription renewal rate."
+  },
+  {
+    "id": "t147",
+    "claim": "Acme Corp has a manufacturing plant in Vietnam.",
+    "gold": "not_found",
+    "category": "invented",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages do not mention any manufacturing plant in Vietnam."
+  },
+  {
+    "id": "t149",
+    "claim": "Acme Corp's revenue grew 9% because of strong demand for artificial intelligence products.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+    "reason": "The passages do not mention artificial intelligence products as a driver of revenue growth."
+  },
+  {
+    "id": "t150",
+    "claim": "Acme Corp's cloud services revenue grew 18% thanks to a price increase.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "Passages do not mention a price increase as the cause of cloud services revenue growth."
+  },
+  {
+    "id": "t153",
+    "claim": "Acme Corp's capital expenditures were driven by demand from artificial intelligence customers.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "Passages do not mention artificial intelligence customers or AI demand as a driver for capital expenditures."
+  },
+  {
+    "id": "t154",
+    "claim": "Acme Corp's total debt was unchanged because the company had no refinancing needs.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "The passages state total debt was unchanged but do not mention refinancing needs or any reason for the unchanged debt."
+  },
+  {
+    "id": "t155",
+    "claim": "Acme Corp's headcount grew because of the company's expansion into Asia.",
+    "gold": "not_found",
+    "category": "unsupported_cause",
+    "fix": [],
+    "pred": "not_found",
+    "evidence": "",
+    "reason": "Passages mention headcount growth and Asia expansion separately but do not state a causal relationship."
+  }
+]

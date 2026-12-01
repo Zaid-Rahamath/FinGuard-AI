@@ -1,0 +1,674 @@
+[
+  {
+    "question": "What was total revenue in the third quarter?",
+    "mode": "open_book",
+    "answer": "Total revenue for the third quarter was $4.8 billion, representing a 9% increase compared to the same quarter last year. Cloud services revenue accounted for 60% of total revenue at $2.9 billion, while hardware revenue declined 4% to $1.3 billion. Support and professional services revenue was $0.6 billion, essentially flat year over year.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's total revenue for the third quarter was $4.8 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's total revenue for the third quarter represented a 9% increase compared to the same quarter last year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue accounted for 60% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue was $2.9 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue declined 4%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's support and professional services revenue was $0.6 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's support and professional services revenue was essentially flat year over year.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was total revenue in the third quarter?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's third quarter fiscal 2026 financial results, as Acme Corp appears to be a fictional or placeholder company name rather than a publicly traded entity with reported earnings.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much did cloud services revenue grow?",
+    "mode": "open_book",
+    "answer": "Cloud services revenue grew 18% year over year to $2.9 billion in the third quarter of fiscal 2026. This growth contributed to cloud services accounting for 60% of total revenue, up from the prior year period. The increase reflects the company's continued shift toward subscription-based revenue.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's cloud services revenue grew 18% year over year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue was $2.9 billion in the third quarter of fiscal 2026.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services accounted for 60% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services share of total revenue increased from the prior year period.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's increase in cloud services revenue reflects its continued shift toward subscription-based revenue.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much did cloud services revenue grow?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not publish real financial results. There are no actual Q3 fiscal 2026 earnings or cloud services revenue figures for Acme Corp. If you're referring to a specific real company (such as Microsoft, Amazon, Google, or another cloud provider), please clarify the company name so I can provide accurate data.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company commonly used as a placeholder name.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not publish real financial results.",
+        "flags": []
+      },
+      {
+        "claim": "There are no actual Q3 fiscal 2026 earnings for Acme Corp.",
+        "flags": []
+      },
+      {
+        "claim": "There are no actual cloud services revenue figures for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Why did hardware sales fall?",
+    "mode": "open_book",
+    "answer": "Hardware revenue declined 4% to $1.3 billion because customers delayed refresh cycles.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's hardware revenue declined 4%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue decline was because customers delayed refresh cycles.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Why did hardware sales fall?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's Q3 fiscal 2026 financial results, as Acme Corp is a fictional company commonly used in business examples and case studies rather than a real publicly traded entity with published earnings reports.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was Acme's net income this quarter?",
+    "mode": "open_book",
+    "answer": "Acme's net profit for the third quarter of fiscal 2026 was $620 million, representing a 40% increase from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared to $0.89 a year ago.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 was $620 million.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 increased 40% compared to the same quarter last year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's net profit for the same quarter last year was $443 million.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the third quarter of fiscal 2026 were $1.24.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was Acme's net income this quarter?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not file actual financial reports. Therefore, there are no real Q3 fiscal 2026 results or net income figures to report.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company commonly used as a placeholder name.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not file actual financial reports.",
+        "flags": []
+      },
+      {
+        "claim": "There are no real Q3 fiscal 2026 results or net income figures to report for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was diluted EPS?",
+    "mode": "open_book",
+    "answer": "Diluted earnings per share for the third quarter were $1.24, compared with $0.89 in the same quarter last year. This represents a significant increase year over year.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's diluted earnings per share for the third quarter were $1.24.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share increased significantly year over year.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was diluted EPS?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder in business examples and does not file actual financial reports with the SEC. Therefore, there are no real third quarter fiscal 2026 results or diluted EPS figures for this entity. If you're analyzing a specific real company's earnings, please provide the actual company name or ticker symbol.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is commonly used as a placeholder in business examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not file actual financial reports with the SEC.",
+        "flags": []
+      },
+      {
+        "claim": "There are no real third quarter fiscal 2026 results for Acme Corp.",
+        "flags": []
+      },
+      {
+        "claim": "There are no diluted EPS figures for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How did the Asia Pacific region perform?",
+    "mode": "open_book",
+    "answer": "Asia Pacific revenue grew 12% year over year to $0.8 billion, driven by new data center capacity in Singapore and Mumbai.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's Asia Pacific revenue grew 12% year over year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's Asia Pacific revenue was $0.8 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's Asia Pacific revenue growth was driven by new data center capacity in Singapore and Mumbai.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How did the Asia Pacific region perform?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder in business examples and does not publish actual financial results. Therefore, there are no real Q3 fiscal 2026 Asia Pacific performance figures to report.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is commonly used as a placeholder in business examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not publish actual financial results.",
+        "flags": []
+      },
+      {
+        "claim": "There are no real Q3 fiscal 2026 Asia Pacific performance figures to report for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "open_book",
+    "answer": "During the third quarter, Acme Corp repurchased 4.1 million shares for $410 million. This share buyback was part of the company's capital allocation strategy alongside paying a quarterly dividend of $0.30 per share. The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp repurchased 4.1 million shares during the third quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp spent $410 million on share repurchases during the third quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's share buyback was part of Acme Corp's capital allocation strategy.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp paid a quarterly dividend of $0.30 per share during the third quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp ended the third quarter with $7.3 billion in cash and short-term investments.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not have actual financial results or stock buyback activity for Q3 fiscal 2026 or any other period.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company commonly used as a placeholder name in business examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have actual financial results for Q3 fiscal 2026 or any other period.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have stock buyback activity for Q3 fiscal 2026 or any other period.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How many employees does the company have?",
+    "mode": "open_book",
+    "answer": "According to the Workforce section, the company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's employment increased by 1,900 from the prior year.",
+        "flags": []
+      },
+      {
+        "claim": "The increase was mostly in engineering and sales roles.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How many employees does the company have?",
+    "mode": "closed_book",
+    "answer": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally, representing a 4.2% increase from the prior-year quarter. This headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline. The company also reported 1,150 open requisitions at quarter-end.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's headcount represents a 4.2% increase from the prior-year quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp reported 1,150 open requisitions at quarter-end.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What is the revenue outlook for next quarter?",
+    "mode": "open_book",
+    "answer": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion. The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+        "flags": []
+      },
+      {
+        "claim": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "poolside/laguna-xs-2.1",
+    "error": null
+  },
+  {
+    "question": "What is the revenue outlook for next quarter?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's actual Q3 fiscal 2026 earnings release or their forward guidance, as my training data only extends to April 2024 and I cannot browse live financial filings. For the official revenue outlook, please refer to Acme Corp's Q3 FY2026 earnings press release, 10-Q filing, or the investor relations section of their website where management typically provides specific quarterly guidance.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Who is the CFO?",
+    "mode": "open_book",
+    "answer": "According to the report, the company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp named Ravi Menon as Chief Financial Officer effective July 1.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's prior CFO retired.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Who is the CFO?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not have actual financial results or executives. Therefore, there is no CFO to identify for a Q3 FY2026 earnings report.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is commonly used as a placeholder name.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have actual financial results.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have actual executives.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp has no CFO to identify for a Q3 FY2026 earnings report.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What did the company spend on capital expenditures?",
+    "mode": "open_book",
+    "answer": "The company spent $520 million on capital expenditures during the quarter, primarily for data center expansion.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp spent $520 million on capital expenditures during the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's capital expenditures were primarily for data center expansion.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What did the company spend on capital expenditures?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not have actual financial results or SEC filings. No real Q3 fiscal 2026 capital expenditure figures exist for this entity.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Are there any regulatory investigations?",
+    "mode": "open_book",
+    "answer": "Yes, the company received a request for information from a regulator in August regarding its data retention practices. The company is cooperating with the inquiry and does not currently expect a material financial impact.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp received a request for information from a regulator in August.",
+        "flags": []
+      },
+      {
+        "claim": "The request for information regarded Acme Corp's data retention practices.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is cooperating with the inquiry.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not currently expect a material financial impact.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "Are there any regulatory investigations?",
+    "mode": "closed_book",
+    "answer": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results, with no material legal proceedings reported in its 10-Q filing.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp reported no material legal proceedings in its 10-Q filing.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much cash does Acme have?",
+    "mode": "open_book",
+    "answer": "According to the Liquidity and Capital Resources section, Acme ended the quarter with $7.3 billion in cash and short-term investments.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "How much cash does Acme have?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in examples and does not have actual financial results or cash holdings.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is commonly used as a placeholder name in examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have actual financial results.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not have actual cash holdings.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What share of revenue comes from the biggest customers?",
+    "mode": "open_book",
+    "answer": "The five largest customers accounted for 22% of total revenue, according to the risk factors section. The loss of any of these customers could materially affect the company's results.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "The five largest customers accounted for 22% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "The loss of any of the five largest customers could materially affect Acme Corp's results.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "error": null
+  },
+  {
+    "question": "What share of revenue comes from the biggest customers?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not file actual financial reports. Therefore, no real Q3 fiscal 2026 results or customer concentration data exist for this entity.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company commonly used as a placeholder name in business examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not file actual financial reports.",
+        "flags": []
+      },
+      {
+        "claim": "No real Q3 fiscal 2026 results exist for Acme Corp.",
+        "flags": []
+      },
+      {
+        "claim": "No real customer concentration data exist for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was the gross margin?",
+    "mode": "open_book",
+    "answer": "The gross margin for the third quarter of fiscal 2026 was 61.5%, an improvement from 59.8% in the prior year quarter. This increase reflects a higher share of cloud revenue and lower component costs.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp's gross margin for the third quarter of fiscal 2026 was 61.5%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin for the prior year quarter was 59.8%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin increase reflects a higher share of cloud revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin increase reflects lower component costs.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  },
+  {
+    "question": "What was the gross margin?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not publish actual financial results. There is no real Q3 fiscal 2026 gross margin figure to report.",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "claims": [
+      {
+        "claim": "Acme Corp is a fictional company.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is commonly used as a placeholder name in business examples.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not publish actual financial results.",
+        "flags": []
+      },
+      {
+        "claim": "There is no real Q3 fiscal 2026 gross margin figure for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "extractor_model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "error": null
+  }
+]

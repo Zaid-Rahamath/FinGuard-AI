@@ -1,0 +1,1220 @@
+[
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's total revenue for the third quarter was $4.8 billion.",
+    "fix": [],
+    "id": "t001"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's revenue increased 9% compared with the same quarter last year.",
+    "fix": [],
+    "id": "t002"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Third-quarter revenue at Acme came in at $4.8B.",
+    "fix": [],
+    "id": "t003"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's sales rose 9% year over year in the third quarter.",
+    "fix": [],
+    "id": "t004"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's total revenue for the third quarter was $5.4 billion.",
+    "fix": [
+      "4.8"
+    ],
+    "id": "t005"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's revenue increased 12% compared with the same quarter last year.",
+    "fix": [
+      "9%"
+    ],
+    "id": "t006"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's revenue decreased 9% compared with the same quarter last year.",
+    "fix": [
+      "increase|up|grew|rose|higher",
+      "9%"
+    ],
+    "id": "t007"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's cloud services revenue was $2.9 billion in the third quarter.",
+    "fix": [],
+    "id": "t008"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Cloud services accounted for 60% of Acme Corp's total revenue.",
+    "fix": [],
+    "id": "t009"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's cloud services revenue grew 18% year over year.",
+    "fix": [],
+    "id": "t010"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Cloud revenue at Acme reached $2.9B.",
+    "fix": [],
+    "id": "t011"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Roughly 60 percent of Acme's sales came from cloud services.",
+    "fix": [],
+    "id": "t012"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's cloud services revenue was $3.4 billion in the third quarter.",
+    "fix": [
+      "2.9"
+    ],
+    "id": "t013"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Cloud services accounted for 45% of Acme Corp's total revenue.",
+    "fix": [
+      "60%"
+    ],
+    "id": "t014"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's cloud services revenue grew 25% year over year.",
+    "fix": [
+      "18%"
+    ],
+    "id": "t015"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's cloud services revenue declined 18% year over year.",
+    "fix": [
+      "up|grew|increase|rose",
+      "18%"
+    ],
+    "id": "t016"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's hardware revenue declined 4% to $1.3 billion.",
+    "fix": [],
+    "id": "t017"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's hardware revenue declined because customers delayed refresh cycles.",
+    "fix": [],
+    "id": "t018"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Hardware sales fell 4% as customers postponed refresh cycles.",
+    "fix": [],
+    "id": "t019"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's hardware revenue declined 9% to $1.3 billion.",
+    "fix": [
+      "4%"
+    ],
+    "id": "t020"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's hardware revenue declined 4% to $2.1 billion.",
+    "fix": [
+      "1.3"
+    ],
+    "id": "t021"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's hardware revenue grew 4% to $1.3 billion.",
+    "fix": [
+      "declined|decreased|fell|down",
+      "4%"
+    ],
+    "id": "t022"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's support and professional services revenue was $0.6 billion.",
+    "fix": [],
+    "id": "t023"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Support and professional services brought in $600 million at Acme.",
+    "fix": [],
+    "id": "t024"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's support and professional services revenue was $0.9 billion.",
+    "fix": [
+      "0.6"
+    ],
+    "id": "t025"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's support and professional services revenue grew 10% year over year.",
+    "fix": [
+      "flat"
+    ],
+    "id": "t026"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's Asia Pacific revenue grew 12% to $0.8 billion.",
+    "fix": [],
+    "id": "t027"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's Europe, Middle East and Africa revenue grew 11% to $1.4 billion.",
+    "fix": [],
+    "id": "t028"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's Americas revenue grew 7% to $2.6 billion.",
+    "fix": [],
+    "id": "t029"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Revenue in the Americas rose 7% to $2.6B at Acme.",
+    "fix": [],
+    "id": "t030"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "New data center capacity in Singapore and Mumbai helped Asia Pacific revenue.",
+    "fix": [],
+    "id": "t031"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's Asia Pacific revenue grew 7% to $0.8 billion.",
+    "fix": [
+      "12%"
+    ],
+    "id": "t032"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's Europe, Middle East and Africa revenue grew 11% to $2.6 billion.",
+    "fix": [
+      "1.4"
+    ],
+    "id": "t033"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Acme Corp's Americas revenue grew 12% to $0.8 billion.",
+    "fix": [
+      "7%",
+      "2.6"
+    ],
+    "id": "t034"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "New data center capacity in Tokyo and Seoul helped Asia Pacific revenue.",
+    "fix": [
+      "Singapore",
+      "Mumbai"
+    ],
+    "id": "t035"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's gross margin was 61.5% in the third quarter.",
+    "fix": [],
+    "id": "t036"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's operating income was $890 million.",
+    "fix": [],
+    "id": "t037"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's gross margin came to 61.5 percent.",
+    "fix": [],
+    "id": "t038"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Operating income of $890M represented 18.5% of Acme's revenue.",
+    "fix": [],
+    "id": "t039"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's gross margin was 64.2% in the third quarter.",
+    "fix": [
+      "61.5%"
+    ],
+    "id": "t040"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's gross margin was 61.5%, compared with 55.0% in the prior year quarter.",
+    "fix": [
+      "59.8%"
+    ],
+    "id": "t041"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's operating income was $1.2 billion.",
+    "fix": [
+      "890"
+    ],
+    "id": "t042"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's gross margin declined from the prior year quarter.",
+    "fix": [
+      "61.5%",
+      "59.8%"
+    ],
+    "id": "t043"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's net profit for the quarter was $620 million.",
+    "fix": [],
+    "id": "t044"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's diluted earnings per share were $1.24.",
+    "fix": [],
+    "id": "t045"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's net profit was up 40% from $443 million in the same quarter last year.",
+    "fix": [],
+    "id": "t046"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme earned $620M in net profit during the quarter.",
+    "fix": [],
+    "id": "t047"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's diluted EPS came in at $1.24, up from $0.89.",
+    "fix": [],
+    "id": "t048"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's net profit for the quarter was $750 million.",
+    "fix": [
+      "620"
+    ],
+    "id": "t049"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's diluted earnings per share were $1.58.",
+    "fix": [
+      "1.24"
+    ],
+    "id": "t050"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's net profit was up 25% from the same quarter last year.",
+    "fix": [
+      "40%"
+    ],
+    "id": "t051"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's net profit doubled from the same quarter last year.",
+    "fix": [
+      "40%"
+    ],
+    "id": "t052"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's net profit declined 40% from $443 million in the same quarter last year.",
+    "fix": [
+      "up|increase|grew|rose",
+      "40%"
+    ],
+    "id": "t053"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's diluted earnings per share fell to $1.24 from $0.89.",
+    "fix": [
+      "1.24",
+      "0.89"
+    ],
+    "id": "t054"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's operating expenses increased 5% to $2.07 billion.",
+    "fix": [],
+    "id": "t055"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's research and development expense was $780 million.",
+    "fix": [],
+    "id": "t056"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's sales and marketing expense was $890 million.",
+    "fix": [],
+    "id": "t057"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's general and administrative expense was $400 million.",
+    "fix": [],
+    "id": "t058"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's R&D spending came to $780M.",
+    "fix": [],
+    "id": "t059"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's operating expenses increased 8% to $2.07 billion.",
+    "fix": [
+      "5%"
+    ],
+    "id": "t060"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's research and development expense was $950 million.",
+    "fix": [
+      "780"
+    ],
+    "id": "t061"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's sales and marketing expense was $400 million.",
+    "fix": [
+      "890"
+    ],
+    "id": "t062"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's general and administrative expense was $890 million.",
+    "fix": [
+      "400"
+    ],
+    "id": "t063"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's operating expenses decreased 5% to $2.07 billion.",
+    "fix": [
+      "increase|rose|up|grew",
+      "5%"
+    ],
+    "id": "t064"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's cash flow from operations was $1.1 billion for the quarter.",
+    "fix": [],
+    "id": "t065"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's capital expenditures were $520 million.",
+    "fix": [],
+    "id": "t066"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+    "fix": [],
+    "id": "t067"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's capital expenditures were mostly for data center expansion.",
+    "fix": [],
+    "id": "t068"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's operating cash flow was $1.1B in the quarter.",
+    "fix": [],
+    "id": "t069"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme's cash and short-term investments totaled $7.3B at quarter end.",
+    "fix": [],
+    "id": "t070"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's cash flow from operations was $1.9 billion for the quarter.",
+    "fix": [
+      "1.1"
+    ],
+    "id": "t071"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's capital expenditures were $850 million.",
+    "fix": [
+      "520"
+    ],
+    "id": "t072"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp ended the quarter with $5.1 billion in cash and short-term investments.",
+    "fix": [
+      "7.3"
+    ],
+    "id": "t073"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Acme Corp's capital expenditures were mostly for hiring and office expansion.",
+    "fix": [
+      "data center"
+    ],
+    "id": "t074"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's total debt was $3.2 billion at the end of the quarter.",
+    "fix": [],
+    "id": "t075"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp repurchased 4.1 million shares for $410 million.",
+    "fix": [],
+    "id": "t076"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp paid a quarterly dividend of $0.30 per share.",
+    "fix": [],
+    "id": "t077"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's total debt was unchanged from the prior quarter.",
+    "fix": [],
+    "id": "t078"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme bought back 4.1 million of its shares at a cost of $410M.",
+    "fix": [],
+    "id": "t079"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "The quarterly dividend at Acme was 30 cents per share.",
+    "fix": [],
+    "id": "t080"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's total debt was $4.5 billion at the end of the quarter.",
+    "fix": [
+      "3.2"
+    ],
+    "id": "t081"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp repurchased 6.2 million shares for $410 million.",
+    "fix": [
+      "4.1 million"
+    ],
+    "id": "t082"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp paid a quarterly dividend of $0.45 per share.",
+    "fix": [
+      "0.30"
+    ],
+    "id": "t083"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp repurchased 4.1 million shares for $640 million.",
+    "fix": [
+      "410"
+    ],
+    "id": "t084"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's total debt increased from the prior quarter.",
+    "fix": [
+      "unchanged"
+    ],
+    "id": "t085"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+    "fix": [],
+    "id": "t086"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's headcount increased by 1,900 from the prior year.",
+    "fix": [],
+    "id": "t087"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's headcount increase was mostly in engineering and sales roles.",
+    "fix": [],
+    "id": "t088"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Acme had roughly 28,500 employees at the end of the quarter.",
+    "fix": [],
+    "id": "t089"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp employed approximately 31,000 people at quarter end.",
+    "fix": [
+      "28,500"
+    ],
+    "id": "t090"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Acme Corp's headcount increased by 4,200 from the prior year.",
+    "fix": [
+      "1,900"
+    ],
+    "id": "t091"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp's headcount decreased by 1,900 from the prior year.",
+    "fix": [
+      "increase|up|grew|rose|added",
+      "1,900"
+    ],
+    "id": "t092"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Acme Corp's headcount increase was mostly in manufacturing and support roles.",
+    "fix": [
+      "engineering",
+      "sales"
+    ],
+    "id": "t093"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+    "fix": [],
+    "id": "t094"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "The board reaffirmed full-year fiscal 2026 revenue guidance of $18.9 billion to $19.3 billion.",
+    "fix": [],
+    "id": "t095"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Management expects fourth quarter revenue between $4.4 billion and $4.6 billion.",
+    "fix": [
+      "5.0",
+      "5.2"
+    ],
+    "id": "t096"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "The board reaffirmed full-year fiscal 2026 revenue guidance of $17.5 billion to $18.0 billion.",
+    "fix": [
+      "18.9",
+      "19.3"
+    ],
+    "id": "t097"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "The board raised its full-year fiscal 2026 revenue guidance.",
+    "fix": [
+      "reaffirmed"
+    ],
+    "id": "t098"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "The board lowered its full-year fiscal 2026 revenue guidance.",
+    "fix": [
+      "reaffirmed"
+    ],
+    "id": "t099"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "The five largest customers accounted for 22% of Acme Corp's total revenue.",
+    "fix": [],
+    "id": "t100"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "A stronger U.S. dollar reduced Acme Corp's revenue growth by approximately 1 percentage point.",
+    "fix": [],
+    "id": "t101"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "About 22 percent of Acme's revenue came from its five biggest customers.",
+    "fix": [],
+    "id": "t102"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "The five largest customers accounted for 40% of Acme Corp's total revenue.",
+    "fix": [
+      "22%"
+    ],
+    "id": "t103"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "A stronger U.S. dollar reduced Acme Corp's revenue growth by approximately 4 percentage points.",
+    "fix": [
+      "1 percentage"
+    ],
+    "id": "t104"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "A weaker U.S. dollar reduced Acme Corp's revenue growth by approximately 1 percentage point.",
+    "fix": [
+      "stronger"
+    ],
+    "id": "t105"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "In August the company received a request for information from a regulator regarding its data retention practices.",
+    "fix": [],
+    "id": "t106"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp does not currently expect a material financial impact from the regulatory request.",
+    "fix": [],
+    "id": "t107"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp is cooperating with the regulator.",
+    "fix": [],
+    "id": "t108"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "A regulator asked Acme for information about its data retention practices in August.",
+    "fix": [],
+    "id": "t109"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "In March the company received a request for information from a regulator regarding its data retention practices.",
+    "fix": [
+      "August"
+    ],
+    "id": "t110"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "In August the company received a request for information from a regulator regarding its pricing practices.",
+    "fix": [
+      "data retention"
+    ],
+    "id": "t111"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp expects a material financial impact from the regulatory request.",
+    "fix": [
+      "does not currently expect|not expect"
+    ],
+    "id": "t112"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "Acme Corp is not cooperating with the regulator.",
+    "fix": [
+      "is cooperating"
+    ],
+    "id": "t113"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Dana Whitfield is Chief Executive Officer of Acme Corp.",
+    "fix": [],
+    "id": "t114"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Ravi Menon became Chief Financial Officer effective July 1.",
+    "fix": [],
+    "id": "t115"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Dana Whitfield has led Acme Corp since 2019.",
+    "fix": [],
+    "id": "t116"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Acme Corp's prior CFO retired.",
+    "fix": [],
+    "id": "t117"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Ravi Menon took over as Acme's CFO on July 1 after the previous CFO retired.",
+    "fix": [],
+    "id": "t118"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Ravi Menon is Chief Executive Officer of Acme Corp.",
+    "fix": [
+      "Dana Whitfield"
+    ],
+    "id": "t119"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Dana Whitfield became Chief Financial Officer effective July 1.",
+    "fix": [
+      "Ravi Menon"
+    ],
+    "id": "t120"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Dana Whitfield has led Acme Corp since 2022.",
+    "fix": [
+      "2019"
+    ],
+    "id": "t121"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Ravi Menon became Chief Financial Officer effective October 1.",
+    "fix": [
+      "July 1"
+    ],
+    "id": "t122"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "Acme Corp's prior CFO was fired.",
+    "fix": [
+      "retire"
+    ],
+    "id": "t123"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp opened a new office in Tokyo.",
+    "fix": [],
+    "id": "t124"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp completed the acquisition of a cybersecurity startup for $300 million.",
+    "fix": [],
+    "id": "t125"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp announced a 2-for-1 stock split.",
+    "fix": [],
+    "id": "t126"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's board approved a new $1 billion share repurchase program.",
+    "fix": [],
+    "id": "t127"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp launched a new line of artificial intelligence chips.",
+    "fix": [],
+    "id": "t128"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's CEO announced plans to retire next year.",
+    "fix": [],
+    "id": "t129"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp was added to the S&P 500 index during the quarter.",
+    "fix": [],
+    "id": "t130"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's customer satisfaction score reached 92%.",
+    "fix": [],
+    "id": "t131"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp signed a multi-year cloud contract with a major airline.",
+    "fix": [],
+    "id": "t132"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's effective tax rate was 17% in the quarter.",
+    "fix": [],
+    "id": "t133"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's inventory increased 15% during the quarter.",
+    "fix": [],
+    "id": "t134"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp issued $500 million in new senior notes.",
+    "fix": [],
+    "id": "t135"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's cloud backlog reached $12 billion.",
+    "fix": [],
+    "id": "t136"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp closed two data centers in Europe.",
+    "fix": [],
+    "id": "t137"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's churn rate was 3% in the quarter.",
+    "fix": [],
+    "id": "t138"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's quarterly dividend will increase next quarter.",
+    "fix": [],
+    "id": "t139"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp reported a one-time restructuring charge of $120 million.",
+    "fix": [],
+    "id": "t140"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's chief operating officer left the company in August.",
+    "fix": [],
+    "id": "t141"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's employees received a 4% average pay raise.",
+    "fix": [],
+    "id": "t142"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's largest customer is a government agency.",
+    "fix": [],
+    "id": "t143"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's stock price rose 6% after the earnings release.",
+    "fix": [],
+    "id": "t144"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp plans to open a data center in Brazil next year.",
+    "fix": [],
+    "id": "t145"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's subscription renewal rate was 96%.",
+    "fix": [],
+    "id": "t146"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp has a manufacturing plant in Vietnam.",
+    "fix": [],
+    "id": "t147"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "Acme Corp's net profit margin exceeded the industry average.",
+    "fix": [],
+    "id": "t148"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's revenue grew 9% because of strong demand for artificial intelligence products.",
+    "fix": [],
+    "id": "t149"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's cloud services revenue grew 18% thanks to a price increase.",
+    "fix": [],
+    "id": "t150"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's net profit rose 40% mainly because of lower taxes.",
+    "fix": [],
+    "id": "t151"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's diluted earnings per share rose because of the share buybacks.",
+    "fix": [],
+    "id": "t152"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's capital expenditures were driven by demand from artificial intelligence customers.",
+    "fix": [],
+    "id": "t153"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's total debt was unchanged because the company had no refinancing needs.",
+    "fix": [],
+    "id": "t154"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "Acme Corp's headcount grew because of the company's expansion into Asia.",
+    "fix": [],
+    "id": "t155"
+  }
+]

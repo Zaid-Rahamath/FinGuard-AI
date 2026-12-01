@@ -1,0 +1,942 @@
+[
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Data Center revenue was $89.0 billion in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n001"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Data Center revenue was up 117% from a year ago.",
+    "fix": [],
+    "id": "n002"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Data Center revenue was up 18% sequentially.",
+    "fix": [],
+    "id": "n003"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Hyperscale revenue increased 13% sequentially.",
+    "fix": [],
+    "id": "n004"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's ACIE revenue increased 138% from a year ago.",
+    "fix": [],
+    "id": "n005"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Edge Computing revenue was $7.2 billion.",
+    "fix": [],
+    "id": "n006"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Edge Computing revenue was up 27% from a year ago.",
+    "fix": [],
+    "id": "n007"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's operating expenses were up 55% from a year ago.",
+    "fix": [],
+    "id": "n008"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's gross margin increased to 75.0% for the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n009"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's gross margin was 72.4% in the second quarter of fiscal year 2026.",
+    "fix": [],
+    "id": "n010"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's income tax expense was $11.8 billion for the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n011"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's income tax as a percentage of income before income tax was 16.5% for the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n012"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA had $56.6 billion in cash, cash equivalents, and marketable debt securities as of July 26, 2026.",
+    "fix": [],
+    "id": "n013"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA had $42.8 billion of marketable equity securities as of July 26, 2026.",
+    "fix": [],
+    "id": "n014"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "One direct customer represented 16% of NVIDIA's total revenue in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n015"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "Revenue from customers headquartered outside the United States was 38% of NVIDIA's total revenue for the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n016"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's remaining performance obligations from contracts greater than one year in length were $3.2 billion as of July 26, 2026.",
+    "fix": [],
+    "id": "n017"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA repurchased 94 million shares of its common stock for $19.7 billion in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n018"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's Board of Directors approved an additional $80.0 billion in share repurchase authorization on May 18, 2026.",
+    "fix": [],
+    "id": "n019"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA increased its quarterly cash dividend from $0.01 per share to $0.25 per share.",
+    "fix": [],
+    "id": "n020"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA increased its supply commitments from $119 billion last quarter to $279 billion as of July 26, 2026.",
+    "fix": [],
+    "id": "n021"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA had a $25.0 billion commercial paper program with no commercial paper outstanding as of July 26, 2026.",
+    "fix": [],
+    "id": "n022"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA had $33.5 billion aggregate principal amount of senior notes outstanding as of July 26, 2026.",
+    "fix": [],
+    "id": "n023"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's provisions for inventory and excess inventory purchase obligations totaled $985 million for the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n024"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA paid cash dividends to its shareholders of $6.0 billion during the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n025"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's guarantees to SB Energy Corp. are capped at a total of $105 billion.",
+    "fix": [],
+    "id": "n026"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's equity method investments in infrastructure financiers were $3.3 billion as of July 26, 2026.",
+    "fix": [],
+    "id": "n027"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations in the first half of fiscal year 2027.",
+    "fix": [],
+    "id": "n028"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's operating leases had a weighted average remaining lease term of 10.9 years as of July 26, 2026.",
+    "fix": [],
+    "id": "n029"
+  },
+  {
+    "category": "true_exact",
+    "gold": "supported",
+    "claim": "NVIDIA's unrecognized tax benefits were $5.0 billion as of July 26, 2026.",
+    "fix": [],
+    "id": "n030"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Data Center sales at NVIDIA reached about $89 billion in the quarter.",
+    "fix": [],
+    "id": "n031"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's Hyperscale revenue more than doubled compared with a year earlier.",
+    "fix": [],
+    "id": "n032"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's gross margin rose to 75 percent in the second quarter of fiscal 2027.",
+    "fix": [],
+    "id": "n033"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "About 16 percent of NVIDIA's revenue in the quarter came from a single direct customer.",
+    "fix": [],
+    "id": "n034"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA bought back 94 million of its shares for $19.7 billion in the second quarter of fiscal 2027.",
+    "fix": [],
+    "id": "n035"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's quarterly dividend went from one cent to 25 cents per share.",
+    "fix": [],
+    "id": "n036"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's supply commitments grew from $119 billion in the prior quarter to $279 billion.",
+    "fix": [],
+    "id": "n037"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "More than a third of NVIDIA's revenue in the second quarter came from customers outside the United States.",
+    "fix": [],
+    "id": "n038"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA held roughly $56.6 billion in cash and marketable debt securities at the end of July 2026.",
+    "fix": [],
+    "id": "n039"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "Income tax expense at NVIDIA came to $11.8B in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n040"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's Edge Computing revenue grew about 27 percent year over year.",
+    "fix": [],
+    "id": "n041"
+  },
+  {
+    "category": "true_paraphrase",
+    "gold": "supported",
+    "claim": "NVIDIA's operating expenses rose 10 percent from the previous quarter.",
+    "fix": [],
+    "id": "n042"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Data Center revenue was $79.0 billion in the second quarter of fiscal year 2027.",
+    "fix": [
+      "89.0"
+    ],
+    "id": "n043"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Data Center revenue was up 71% from a year ago.",
+    "fix": [
+      "117%"
+    ],
+    "id": "n044"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Data Center revenue was up 8% sequentially.",
+    "fix": [
+      "18%"
+    ],
+    "id": "n045"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Hyperscale revenue increased 31% sequentially.",
+    "fix": [
+      "13%"
+    ],
+    "id": "n046"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's ACIE revenue increased 183% from a year ago.",
+    "fix": [
+      "138%"
+    ],
+    "id": "n047"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Edge Computing revenue was $2.7 billion.",
+    "fix": [
+      "7.2"
+    ],
+    "id": "n048"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Edge Computing revenue was up 72% from a year ago.",
+    "fix": [
+      "27%"
+    ],
+    "id": "n049"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's operating expenses were up 35% from a year ago.",
+    "fix": [
+      "55%"
+    ],
+    "id": "n050"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's gross margin increased to 57.0% for the second quarter of fiscal year 2027.",
+    "fix": [
+      "75.0%"
+    ],
+    "id": "n051"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's gross margin was 62.4% in the second quarter of fiscal year 2026.",
+    "fix": [
+      "72.4%"
+    ],
+    "id": "n052"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's income tax expense was $18.1 billion for the second quarter of fiscal year 2027.",
+    "fix": [
+      "11.8"
+    ],
+    "id": "n053"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's income tax as a percentage of income before income tax was 25.6% for the second quarter of fiscal year 2027.",
+    "fix": [
+      "16.5%"
+    ],
+    "id": "n054"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA had $65.6 billion in cash, cash equivalents, and marketable debt securities as of July 26, 2026.",
+    "fix": [
+      "56.6"
+    ],
+    "id": "n055"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA had $24.8 billion of marketable equity securities as of July 26, 2026.",
+    "fix": [
+      "42.8"
+    ],
+    "id": "n056"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "One direct customer represented 26% of NVIDIA's total revenue in the second quarter of fiscal year 2027.",
+    "fix": [
+      "16%"
+    ],
+    "id": "n057"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "Revenue from customers headquartered outside the United States was 18% of NVIDIA's total revenue for the second quarter of fiscal year 2027.",
+    "fix": [
+      "38%"
+    ],
+    "id": "n058"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's remaining performance obligations from contracts greater than one year in length were $5.2 billion as of July 26, 2026.",
+    "fix": [
+      "3.2"
+    ],
+    "id": "n059"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA repurchased 49 million shares of its common stock for $19.7 billion in the second quarter of fiscal year 2027.",
+    "fix": [
+      "94 million"
+    ],
+    "id": "n060"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Board of Directors approved an additional $50.0 billion in share repurchase authorization on May 18, 2026.",
+    "fix": [
+      "80.0"
+    ],
+    "id": "n061"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA increased its quarterly cash dividend from $0.01 per share to $0.52 per share.",
+    "fix": [
+      "0.25"
+    ],
+    "id": "n062"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA increased its supply commitments from $119 billion last quarter to $197 billion as of July 26, 2026.",
+    "fix": [
+      "279"
+    ],
+    "id": "n063"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA had a $52.0 billion commercial paper program with no commercial paper outstanding as of July 26, 2026.",
+    "fix": [
+      "25.0"
+    ],
+    "id": "n064"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA had $13.5 billion aggregate principal amount of senior notes outstanding as of July 26, 2026.",
+    "fix": [
+      "33.5"
+    ],
+    "id": "n065"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's provisions for inventory and excess inventory purchase obligations totaled $598 million for the second quarter of fiscal year 2027.",
+    "fix": [
+      "985"
+    ],
+    "id": "n066"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA paid cash dividends to its shareholders of $2.0 billion during the second quarter of fiscal year 2027.",
+    "fix": [
+      "6.0"
+    ],
+    "id": "n067"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's guarantees to SB Energy Corp. are capped at a total of $150 billion.",
+    "fix": [
+      "105"
+    ],
+    "id": "n068"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's equity method investments in infrastructure financiers were $8.3 billion as of July 26, 2026.",
+    "fix": [
+      "3.3"
+    ],
+    "id": "n069"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA incurred a $4.0 billion charge associated with H200 for excess inventory and purchase obligations in the first half of fiscal year 2027.",
+    "fix": [
+      "0.4"
+    ],
+    "id": "n070"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's operating leases had a weighted average remaining lease term of 19.0 years as of July 26, 2026.",
+    "fix": [
+      "10.9"
+    ],
+    "id": "n071"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "NVIDIA's unrecognized tax benefits were $15.0 billion as of July 26, 2026.",
+    "fix": [
+      "5.0"
+    ],
+    "id": "n072"
+  },
+  {
+    "category": "wrong_number",
+    "gold": "contradicted",
+    "claim": "H200 shipments under the new licensing program account for more than 10% of NVIDIA's Data Center revenue.",
+    "fix": [
+      "less than 1%"
+    ],
+    "id": "n073"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Data Center revenue was down 117% from a year ago.",
+    "fix": [
+      "up|increase|grew|rose",
+      "117%"
+    ],
+    "id": "n074"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's gross margin decreased to 75.0% for the second quarter of fiscal year 2027 from 72.4% a year earlier.",
+    "fix": [
+      "increase|rose|improved|up",
+      "75.0%"
+    ],
+    "id": "n075"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's operating expenses were down 55% from a year ago.",
+    "fix": [
+      "up|increase|grew|rose",
+      "55%"
+    ],
+    "id": "n076"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Edge Computing revenue declined 27% from a year ago.",
+    "fix": [
+      "up|increase|grew|rose",
+      "27%"
+    ],
+    "id": "n077"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA decreased its quarterly cash dividend from $0.25 per share to $0.01 per share.",
+    "fix": [
+      "increase",
+      "0.25"
+    ],
+    "id": "n078"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA decreased its supply commitments from $279 billion last quarter to $119 billion as of July 26, 2026.",
+    "fix": [
+      "increas",
+      "279"
+    ],
+    "id": "n079"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Board of Directors reduced the share repurchase authorization by $80.0 billion on May 18, 2026.",
+    "fix": [
+      "additional|increase",
+      "80.0"
+    ],
+    "id": "n080"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's income tax rate for the second quarter of fiscal year 2027 was lower than a year earlier, at 16.5% compared with 15.3%.",
+    "fix": [
+      "16.5%",
+      "15.3%"
+    ],
+    "id": "n081"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's revenue from customers headquartered outside the United States decreased to 38% in the second quarter of fiscal year 2027 from 30% a year earlier.",
+    "fix": [
+      "38%",
+      "30%"
+    ],
+    "id": "n082"
+  },
+  {
+    "category": "wrong_direction",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Hyperscale revenue declined 13% sequentially.",
+    "fix": [
+      "up|increase|rose|grew",
+      "13%"
+    ],
+    "id": "n083"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Edge Computing revenue was $89.0 billion.",
+    "fix": [
+      "7.2"
+    ],
+    "id": "n084"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Data Center revenue was $7.2 billion in the second quarter of fiscal year 2027.",
+    "fix": [
+      "89.0"
+    ],
+    "id": "n085"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's ACIE revenue increased 13% sequentially.",
+    "fix": [
+      "25%"
+    ],
+    "id": "n086"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Edge Computing growth was driven by strong sales of Blackwell Ultra infrastructure.",
+    "fix": [
+      "workstations"
+    ],
+    "id": "n087"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's income tax expense was $4.8 billion for the second quarter of fiscal year 2027.",
+    "fix": [
+      "11.8"
+    ],
+    "id": "n088"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's gross margin was 72.4% in the second quarter of fiscal year 2027.",
+    "fix": [
+      "75.0%"
+    ],
+    "id": "n089"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "SB Energy's campus is located in Pike County, Texas.",
+    "fix": [
+      "Ohio"
+    ],
+    "id": "n090"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA entered into guarantees with SB Energy Corp. in May 2026.",
+    "fix": [
+      "August"
+    ],
+    "id": "n091"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA's Board of Directors approved the additional share repurchase authorization on August 18, 2026.",
+    "fix": [
+      "May 18"
+    ],
+    "id": "n092"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA recorded the $4.5 billion H20 charge in the second quarter of fiscal year 2026.",
+    "fix": [
+      "first quarter"
+    ],
+    "id": "n093"
+  },
+  {
+    "category": "wrong_entity",
+    "gold": "contradicted",
+    "claim": "NVIDIA was granted licenses to ship H200 products to China-based customers beginning in February 2025.",
+    "fix": [
+      "February 2026"
+    ],
+    "id": "n094"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA announced a new manufacturing facility in Arizona during the second quarter.",
+    "fix": [],
+    "id": "n095"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA completed the acquisition of a robotics startup for $2 billion in the second quarter.",
+    "fix": [],
+    "id": "n096"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's Chief Financial Officer announced her retirement in the second quarter.",
+    "fix": [],
+    "id": "n097"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA announced a 10-for-1 stock split in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n098"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's gaming revenue reached $6.5 billion in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n099"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA opened a new office in Bengaluru, India during the quarter.",
+    "fix": [],
+    "id": "n100"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's automotive revenue grew 40% year over year.",
+    "fix": [],
+    "id": "n101"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's workforce was approximately 45,000 employees as of July 26, 2026.",
+    "fix": [],
+    "id": "n102"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA reached a one-time settlement with the Internal Revenue Service in the second quarter.",
+    "fix": [],
+    "id": "n103"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA signed a multi-year memory supply agreement with Samsung.",
+    "fix": [],
+    "id": "n104"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's board approved a plan to spin off its Graphics segment.",
+    "fix": [],
+    "id": "n105"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA recorded a goodwill impairment charge of $1.2 billion in the second quarter.",
+    "fix": [],
+    "id": "n106"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA issued $10.0 billion of new senior notes in the second quarter of fiscal year 2027.",
+    "fix": [],
+    "id": "n107"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's data center power consumption fell 12% from a year ago.",
+    "fix": [],
+    "id": "n108"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA expects third quarter revenue to be $96 billion.",
+    "fix": [],
+    "id": "n109"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's largest direct customer was Microsoft.",
+    "fix": [],
+    "id": "n110"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA's research and development headcount grew 15% from a year ago.",
+    "fix": [],
+    "id": "n111"
+  },
+  {
+    "category": "invented",
+    "gold": "not_found",
+    "claim": "NVIDIA closed its operations in Brazil during the second quarter.",
+    "fix": [],
+    "id": "n112"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's income tax expense rose because of a one-time change in tax law.",
+    "fix": [],
+    "id": "n113"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's operating lease costs increased because of new office buildings.",
+    "fix": [],
+    "id": "n114"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's cash dividend increase was driven by pressure from activist shareholders.",
+    "fix": [],
+    "id": "n115"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's inventory provisions were higher because of delays at a third-party foundry.",
+    "fix": [],
+    "id": "n116"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's share repurchases increased because management believed the stock was undervalued.",
+    "fix": [],
+    "id": "n117"
+  },
+  {
+    "category": "unsupported_cause",
+    "gold": "not_found",
+    "claim": "NVIDIA's unrecognized tax benefits increased because of an audit in Germany.",
+    "fix": [],
+    "id": "n118"
+  }
+]

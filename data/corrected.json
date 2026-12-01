@@ -1,0 +1,156 @@
+[
+  {
+    "question": "What was diluted EPS?",
+    "mode": "closed_book",
+    "original_answer": "Acme Corp is a fictional company commonly used as a placeholder in business examples and does not file actual financial reports with the SEC. Therefore, there are no real third quarter fiscal 2026 results or diluted EPS figures for this entity. If you're analyzing a specific real company's earnings, please provide the actual company name or ticker symbol.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "actions": [
+      {
+        "action": "corrected",
+        "claim": "There are no diluted EPS figures for Acme Corp.",
+        "new_claim": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "flags": []
+      }
+    ],
+    "corrected_answer": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+    "status": "CORRECTED"
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "open_book",
+    "original_answer": "During the third quarter, Acme Corp repurchased 4.1 million shares for $410 million. This share buyback was part of the company's capital allocation strategy alongside paying a quarterly dividend of $0.30 per share. The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "label": "PARTLY UNSUPPORTED",
+    "score": 0.87,
+    "actions": [
+      {
+        "action": "kept",
+        "claim": "Acme Corp repurchased 4.1 million shares during the third quarter."
+      },
+      {
+        "action": "kept",
+        "claim": "Acme Corp spent $410 million on share repurchases during the third quarter."
+      },
+      {
+        "action": "removed",
+        "claim": "Acme Corp's share buyback was part of Acme Corp's capital allocation strategy.",
+        "why": "not found in the report"
+      },
+      {
+        "action": "kept",
+        "claim": "Acme Corp paid a quarterly dividend of $0.30 per share during the third quarter."
+      },
+      {
+        "action": "kept",
+        "claim": "Acme Corp ended the third quarter with $7.3 billion in cash and short-term investments."
+      }
+    ],
+    "corrected_answer": "Acme Corp repurchased 4.1 million shares during the third quarter. Acme Corp spent $410 million on share repurchases during the third quarter. Acme Corp paid a quarterly dividend of $0.30 per share during the third quarter. Acme Corp ended the third quarter with $7.3 billion in cash and short-term investments.",
+    "status": "CORRECTED"
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "closed_book",
+    "original_answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not have actual financial results or stock buyback activity for Q3 fiscal 2026 or any other period.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "actions": [
+      {
+        "action": "corrected",
+        "claim": "Acme Corp does not have stock buyback activity for Q3 fiscal 2026 or any other period.",
+        "new_claim": "During the quarter the company repurchased 4.1 million shares for $410 million.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+        "flags": []
+      }
+    ],
+    "corrected_answer": "During the quarter the company repurchased 4.1 million shares for $410 million.",
+    "status": "CORRECTED"
+  },
+  {
+    "question": "How many employees does the company have?",
+    "mode": "closed_book",
+    "original_answer": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally, representing a 4.2% increase from the prior-year quarter. This headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline. The company also reported 1,150 open requisitions at quarter-end.",
+    "label": "UNRELIABLE",
+    "score": 0.17,
+    "actions": [
+      {
+        "action": "corrected",
+        "claim": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally.",
+        "new_claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "flags": []
+      },
+      {
+        "action": "corrected",
+        "claim": "Acme Corp's headcount represents a 4.2% increase from the prior-year quarter.",
+        "new_claim": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "flags": []
+      },
+      {
+        "action": "removed",
+        "claim": "Acme Corp's headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline.",
+        "why": "not found in the report"
+      },
+      {
+        "action": "removed",
+        "claim": "Acme Corp reported 1,150 open requisitions at quarter-end.",
+        "why": "not found in the report"
+      },
+      {
+        "action": "merged",
+        "claim": "Acme Corp employed approximately 28,500 people at quarter end."
+      }
+    ],
+    "corrected_answer": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "status": "CORRECTED"
+  },
+  {
+    "question": "Who is the CFO?",
+    "mode": "closed_book",
+    "original_answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not have actual financial results or executives. Therefore, there is no CFO to identify for a Q3 FY2026 earnings report.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "actions": [
+      {
+        "action": "corrected",
+        "claim": "Acme Corp has no CFO to identify for a Q3 FY2026 earnings report.",
+        "new_claim": "Acme Corp named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+        "flags": []
+      }
+    ],
+    "corrected_answer": "Acme Corp named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "status": "CORRECTED"
+  },
+  {
+    "question": "Are there any regulatory investigations?",
+    "mode": "closed_book",
+    "original_answer": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results, with no material legal proceedings reported in its 10-Q filing.",
+    "label": "UNRELIABLE",
+    "score": 0.17,
+    "actions": [
+      {
+        "action": "corrected",
+        "claim": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results.",
+        "new_claim": "In August Acme Corp received a request for information from a regulator regarding its data retention practices.",
+        "recheck_verdict": "supported",
+        "recheck_evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+        "flags": []
+      },
+      {
+        "action": "removed",
+        "claim": "Acme Corp reported no material legal proceedings in its 10-Q filing.",
+        "why": "not found in the report"
+      }
+    ],
+    "corrected_answer": "In August Acme Corp received a request for information from a regulator regarding its data retention practices.",
+    "status": "CORRECTED"
+  }
+]

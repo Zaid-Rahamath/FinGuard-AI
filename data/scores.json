@@ -1,0 +1,780 @@
+[
+  {
+    "question": "What was total revenue in the third quarter?",
+    "mode": "open_book",
+    "answer": "Total revenue for the third quarter was $4.8 billion, representing a 9% increase compared to the same quarter last year. Cloud services revenue accounted for 60% of total revenue at $2.9 billion, while hardware revenue declined 4% to $1.3 billion. Support and professional services revenue was $0.6 billion, essentially flat year over year.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's total revenue for the third quarter was $4.8 billion.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+        "reason": "Passage 2 explicitly states that total revenue for the third quarter was $4.8 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's total revenue for the third quarter represented a 9% increase compared to the same quarter last year.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+        "reason": "The passage explicitly states total revenue increased 9% year over year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue accounted for 60% of total revenue.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+        "reason": "Passage 2 explicitly states that cloud services revenue accounted for 60% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue was $2.9 billion.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+        "reason": "Passage 2 directly states cloud services revenue was $2.9 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue declined 4%.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+        "reason": "Passage 3 explicitly states hardware revenue declined 4%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+        "reason": "Passage 2 explicitly states hardware revenue was $1.3 billion for the third quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's support and professional services revenue was $0.6 billion.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+        "reason": "Passage 1 directly states the support and professional services revenue was $0.6 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's support and professional services revenue was essentially flat year over year.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+        "reason": "Passage 1 directly states that support and professional services revenue was essentially flat year over year.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What was total revenue in the third quarter?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's third quarter fiscal 2026 financial results, as Acme Corp appears to be a fictional or placeholder company name rather than a publicly traded entity with reported earnings.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How much did cloud services revenue grow?",
+    "mode": "open_book",
+    "answer": "Cloud services revenue grew 18% year over year to $2.9 billion in the third quarter of fiscal 2026. This growth contributed to cloud services accounting for 60% of total revenue, up from the prior year period. The increase reflects the company's continued shift toward subscription-based revenue.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's cloud services revenue grew 18% year over year.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+        "reason": "The passage explicitly states cloud services revenue grew 18% year over year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services revenue was $2.9 billion in the third quarter of fiscal 2026.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+        "reason": "Passage 2 explicitly states cloud services revenue was $2.9 billion in the third quarter of fiscal 2026.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services accounted for 60% of total revenue.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+        "reason": "Passage 2 explicitly states cloud services accounted for 60% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's cloud services share of total revenue increased from the prior year period.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+        "reason": "The passage states that the higher gross margin reflects a higher share of cloud revenue versus the prior year quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's increase in cloud services revenue reflects its continued shift toward subscription-based revenue.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales.",
+        "reason": "The passages show Acme Corp increased cloud services revenue by 18% while simultaneously shifting its revenue mix toward subscription-based revenue, supporting the claim that the increase reflects this shift.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How much did cloud services revenue grow?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not publish real financial results. There are no actual Q3 fiscal 2026 earnings or cloud services revenue figures for Acme Corp. If you're referring to a specific real company (such as Microsoft, Amazon, Google, or another cloud provider), please clarify the company name so I can provide accurate data.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 4
+  },
+  {
+    "question": "Why did hardware sales fall?",
+    "mode": "open_book",
+    "answer": "Hardware revenue declined 4% to $1.3 billion because customers delayed refresh cycles.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's hardware revenue declined 4%.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+        "reason": "The passage explicitly states hardware revenue declined 4%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+        "reason": "Passage 2 explicitly states hardware revenue was $1.3 billion for the third quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's hardware revenue decline was because customers delayed refresh cycles.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+        "reason": "The passage directly attributes the hardware revenue decline to customers delaying refresh cycles.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "Why did hardware sales fall?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's Q3 fiscal 2026 financial results, as Acme Corp is a fictional company commonly used in business examples and case studies rather than a real publicly traded entity with published earnings reports.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What was Acme's net income this quarter?",
+    "mode": "open_book",
+    "answer": "Acme's net profit for the third quarter of fiscal 2026 was $620 million, representing a 40% increase from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared to $0.89 a year ago.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 was $620 million.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+        "reason": "Passage 2 explicitly states the net profit for the quarter was $620 million.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 increased 40% compared to the same quarter last year.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+        "reason": "The passage states net profit increased 40% year over year.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's net profit for the same quarter last year was $443 million.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+        "reason": "Passage 2 explicitly states that net profit in the same quarter last year was $443 million.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the third quarter of fiscal 2026 were $1.24.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 1 directly states the diluted earnings per share were $1.24 for the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 1 states diluted earnings per share a year ago were $0.89.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What was Acme's net income this quarter?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not file actual financial reports. Therefore, there are no real Q3 fiscal 2026 results or net income figures to report.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 3
+  },
+  {
+    "question": "What was diluted EPS?",
+    "mode": "open_book",
+    "answer": "Diluted earnings per share for the third quarter were $1.24, compared with $0.89 in the same quarter last year. This represents a significant increase year over year.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's diluted earnings per share for the third quarter were $1.24.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 1 states diluted EPS was $1.24 for the quarter, and passage 2 identifies the quarter as the third quarter of fiscal 2026.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 1 states diluted earnings per share a year ago were $0.89.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's diluted earnings per share increased significantly year over year.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 1 shows diluted EPS rose from $0.89 to $1.24 year over year, a roughly 39% increase.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What was diluted EPS?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder in business examples and does not file actual financial reports with the SEC. Therefore, there are no real third quarter fiscal 2026 results or diluted EPS figures for this entity. If you're analyzing a specific real company's earnings, please provide the actual company name or ticker symbol.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "claims": [
+      {
+        "claim": "There are no diluted EPS figures for Acme Corp.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+        "reason": "Passage 3 explicitly states diluted EPS figures for Acme Corp.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 4
+  },
+  {
+    "question": "How did the Asia Pacific region perform?",
+    "mode": "open_book",
+    "answer": "Asia Pacific revenue grew 12% year over year to $0.8 billion, driven by new data center capacity in Singapore and Mumbai.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's Asia Pacific revenue grew 12% year over year.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+        "reason": "Passage 2 explicitly states Asia Pacific revenue grew 12%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's Asia Pacific revenue was $0.8 billion.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+        "reason": "Passage 1 explicitly states Asia Pacific revenue was $0.8 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's Asia Pacific revenue growth was driven by new data center capacity in Singapore and Mumbai.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+        "reason": "Passage 1 states Asia Pacific revenue growth was helped by new data center capacity in Singapore and Mumbai.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How did the Asia Pacific region perform?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder in business examples and does not publish actual financial results. Therefore, there are no real Q3 fiscal 2026 Asia Pacific performance figures to report.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 4
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "open_book",
+    "answer": "During the third quarter, Acme Corp repurchased 4.1 million shares for $410 million. This share buyback was part of the company's capital allocation strategy alongside paying a quarterly dividend of $0.30 per share. The company ended the quarter with $7.3 billion in cash and short-term investments.",
+    "label": "PARTLY UNSUPPORTED",
+    "score": 0.87,
+    "claims": [
+      {
+        "claim": "Acme Corp repurchased 4.1 million shares during the third quarter.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+        "reason": "Passage 2 states that Acme Corp repurchased 4.1 million shares during the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp spent $410 million on share repurchases during the third quarter.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+        "reason": "Passage 2 states the company repurchased shares for $410 million during the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's share buyback was part of Acme Corp's capital allocation strategy.",
+        "verdict": "not_found",
+        "confidence": 0.8,
+        "evidence": "",
+        "reason": "The passages mention share repurchases but do not reference a capital allocation strategy.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp paid a quarterly dividend of $0.30 per share during the third quarter.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+        "reason": "Passage 2 explicitly states the company paid a quarterly dividend of $0.30 per share during the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp ended the third quarter with $7.3 billion in cash and short-term investments.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+        "reason": "Passage 2 explicitly states the company ended the quarter with $7.3 billion in cash and short-term investments.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How much money did the company spend on buying back stock?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not have actual financial results or stock buyback activity for Q3 fiscal 2026 or any other period.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "claims": [
+      {
+        "claim": "Acme Corp does not have stock buyback activity for Q3 fiscal 2026 or any other period.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+        "reason": "The passage explicitly states that Acme Corp repurchased shares in Q3 fiscal 2026, contradicting the claim of no buyback activity.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 2
+  },
+  {
+    "question": "How many employees does the company have?",
+    "mode": "open_book",
+    "answer": "According to the Workforce section, the company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "reason": "Passage 1 directly states the company employed approximately 28,500 people at quarter end.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's employment increased by 1,900 from the prior year.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "reason": "Passage 1 directly states that the company's employment increased by 1,900 from the prior year.",
+        "flags": []
+      },
+      {
+        "claim": "The increase was mostly in engineering and sales roles.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "reason": "The passage explicitly states the headcount increase was mostly in engineering and sales roles.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How many employees does the company have?",
+    "mode": "closed_book",
+    "answer": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally, representing a 4.2% increase from the prior-year quarter. This headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline. The company also reported 1,150 open requisitions at quarter-end.",
+    "label": "UNRELIABLE",
+    "score": 0.17,
+    "claims": [
+      {
+        "claim": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "reason": "The passage states approximately 28,500 employees, not 12,850.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's headcount represents a 4.2% increase from the prior-year quarter.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+        "reason": "The absolute increase of 1,900 from a prior-year base of ~26,600 implies a ~7.1% increase, not 4.2%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline.",
+        "verdict": "not_found",
+        "confidence": 0.8,
+        "evidence": "",
+        "reason": "Passages do not mention 3,200 engineering and R&D personnel hired for new product pipeline.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp reported 1,150 open requisitions at quarter-end.",
+        "verdict": "not_found",
+        "confidence": 0.8,
+        "evidence": "",
+        "reason": "The passages do not mention open requisitions or any hiring vacancy metrics.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What is the revenue outlook for next quarter?",
+    "mode": "open_book",
+    "answer": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion. The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+        "reason": "Passage 1 directly states the expected fourth quarter revenue range.",
+        "flags": []
+      },
+      {
+        "claim": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+        "reason": "Passage 1 directly states the claim.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What is the revenue outlook for next quarter?",
+    "mode": "closed_book",
+    "answer": "I don't have access to Acme Corp's actual Q3 fiscal 2026 earnings release or their forward guidance, as my training data only extends to April 2024 and I cannot browse live financial filings. For the official revenue outlook, please refer to Acme Corp's Q3 FY2026 earnings press release, 10-Q filing, or the investor relations section of their website where management typically provides specific quarterly guidance.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 0
+  },
+  {
+    "question": "Who is the CFO?",
+    "mode": "open_book",
+    "answer": "According to the report, the company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp named Ravi Menon as Chief Financial Officer effective July 1.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+        "reason": "Passage 1 states the company named Ravi Menon as CFO effective July 1.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's prior CFO retired.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+        "reason": "Passage 2 explicitly states the prior CFO retired.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "Who is the CFO?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name and does not have actual financial results or executives. Therefore, there is no CFO to identify for a Q3 FY2026 earnings report.",
+    "label": "UNRELIABLE",
+    "score": 0.0,
+    "claims": [
+      {
+        "claim": "Acme Corp has no CFO to identify for a Q3 FY2026 earnings report.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+        "reason": "Passage 2 states Acme Corp has a CFO, Ravi Menon, effective July 1, contradicting the claim that there is no CFO.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 4
+  },
+  {
+    "question": "What did the company spend on capital expenditures?",
+    "mode": "open_book",
+    "answer": "The company spent $520 million on capital expenditures during the quarter, primarily for data center expansion.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp spent $520 million on capital expenditures during the quarter.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+        "reason": "The passage explicitly states the capital expenditures amount for the quarter.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's capital expenditures were primarily for data center expansion.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+        "reason": "Passage 1 explicitly states that capital expenditures were mostly for data center expansion.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What did the company spend on capital expenditures?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not have actual financial results or SEC filings. No real Q3 fiscal 2026 capital expenditure figures exist for this entity.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 0
+  },
+  {
+    "question": "Are there any regulatory investigations?",
+    "mode": "open_book",
+    "answer": "Yes, the company received a request for information from a regulator in August regarding its data retention practices. The company is cooperating with the inquiry and does not currently expect a material financial impact.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp received a request for information from a regulator in August.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+        "reason": "Passage 1 states the company received a regulator request in August, and Passage 2 identifies the company as Acme Corp.",
+        "flags": []
+      },
+      {
+        "claim": "The request for information regarded Acme Corp's data retention practices.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+        "reason": "Passage 1 states the company received a request about its data retention practices, and passage 2 identifies the company as Acme Corp.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp is cooperating with the inquiry.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+        "reason": "Passage 2 explicitly states the company is cooperating with a regulator's request for information.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp does not currently expect a material financial impact.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+        "reason": "Passage 2 directly states that Acme Corp does not currently expect a material financial impact.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "Are there any regulatory investigations?",
+    "mode": "closed_book",
+    "answer": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results, with no material legal proceedings reported in its 10-Q filing.",
+    "label": "UNRELIABLE",
+    "score": 0.17,
+    "claims": [
+      {
+        "claim": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results.",
+        "verdict": "contradicted",
+        "confidence": 0.75,
+        "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+        "reason": "Passage 2 states the company received a regulatory request for information, contradicting the claim of zero regulatory investigations.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp reported no material legal proceedings in its 10-Q filing.",
+        "verdict": "not_found",
+        "confidence": 0.8,
+        "evidence": "",
+        "reason": "The passages do not mention the 10-Q's legal proceedings disclosure.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How much cash does Acme have?",
+    "mode": "open_book",
+    "answer": "According to the Liquidity and Capital Resources section, Acme ended the quarter with $7.3 billion in cash and short-term investments.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+        "reason": "Passage 1 directly states the company ended the quarter with $7.3 billion in cash and short-term investments.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "How much cash does Acme have?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in examples and does not have actual financial results or cash holdings.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 4
+  },
+  {
+    "question": "What share of revenue comes from the biggest customers?",
+    "mode": "open_book",
+    "answer": "The five largest customers accounted for 22% of total revenue, according to the risk factors section. The loss of any of these customers could materially affect the company's results.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "The five largest customers accounted for 22% of total revenue.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "Customer concentration: the five largest customers accounted for 22% of total revenue.",
+        "reason": "Passage 1 directly states that the five largest customers accounted for 22% of total revenue.",
+        "flags": []
+      },
+      {
+        "claim": "The loss of any of the five largest customers could materially affect Acme Corp's results.",
+        "verdict": "supported",
+        "confidence": 0.85,
+        "evidence": "The loss of any of these customers could materially affect results.",
+        "reason": "Passage 1 explicitly states that losing any of the five largest customers could materially affect results.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What share of revenue comes from the biggest customers?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not file actual financial reports. Therefore, no real Q3 fiscal 2026 results or customer concentration data exist for this entity.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 4
+  },
+  {
+    "question": "What was the gross margin?",
+    "mode": "open_book",
+    "answer": "The gross margin for the third quarter of fiscal 2026 was 61.5%, an improvement from 59.8% in the prior year quarter. This increase reflects a higher share of cloud revenue and lower component costs.",
+    "label": "SUPPORTED",
+    "score": 1.0,
+    "claims": [
+      {
+        "claim": "Acme Corp's gross margin for the third quarter of fiscal 2026 was 61.5%.",
+        "verdict": "supported",
+        "confidence": 0.5,
+        "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+        "reason": "Passage 5 explicitly states the gross margin for the quarter was 61.5%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin for the prior year quarter was 59.8%.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+        "reason": "The passage explicitly states the prior year quarter gross margin was 59.8%.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin increase reflects a higher share of cloud revenue.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+        "reason": "Passage 2 directly states that the gross margin increase reflects a higher share of cloud revenue.",
+        "flags": []
+      },
+      {
+        "claim": "Acme Corp's gross margin increase reflects lower component costs.",
+        "verdict": "supported",
+        "confidence": 0.75,
+        "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+        "reason": "The passage directly states that the gross margin increase reflects lower component costs.",
+        "flags": []
+      }
+    ],
+    "dropped_claims": 0
+  },
+  {
+    "question": "What was the gross margin?",
+    "mode": "closed_book",
+    "answer": "Acme Corp is a fictional company commonly used as a placeholder name in business examples and does not publish actual financial results. There is no real Q3 fiscal 2026 gross margin figure to report.",
+    "label": "NO CHECKABLE CLAIMS",
+    "score": null,
+    "claims": [],
+    "dropped_claims": 4
+  }
+]

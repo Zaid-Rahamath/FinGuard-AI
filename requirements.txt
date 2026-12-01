@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+beautifulsoup4
+pdfplumber
+openai
+sentence-transformers
+faiss-cpu   # optional: if it fails to install, the code falls back to numpy

@@ -1,0 +1,1516 @@
+[
+  {
+    "answer": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 was $89.0 billion, as stated in excerpt [1]. This represents a 117% increase from a year ago and an 18% sequential increase.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 was $89.0 billion.",
+        "verdict": "supported",
+        "evidence": "Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of our Blackwell Ultra infrastructure.",
+        "reason": "Passage [1] explicitly states that Data Center revenue was $89.0 billion in the second quarter of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 represented a 117% increase from a year ago.",
+        "verdict": "supported",
+        "evidence": "Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of our Blackwell Ultra infrastructure.",
+        "reason": "Passage [1] directly states that Data Center revenue increased 117% from a year ago in the second quarter of fiscal year 2027, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 represented an 18% sequential increase.",
+        "verdict": "supported",
+        "evidence": "Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of our Blackwell Ultra infrastructure.",
+        "reason": "Passage [1] explicitly states that Data Center revenue increased 18% sequentially in the second quarter of fiscal year 2027.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What was NVIDIA's Data Center revenue in the second quarter of fiscal year 2027?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 (ended July 26, 2026) was **$13.5 billion**, representing a 15% increase year-over-year. This segment accounted for approximately 84% of the company's total quarterly revenue of $16.1 billion.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Data Center revenue in the second quarter of fiscal year 2027 (ended July 26, 2026) was $13.5 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the specific Data Center revenue figure of $13.5 billion for Q2 FY2027; they mention total revenue of $96.2 billion and Data Center revenue of $89.0 billion, but not the $13.5 billion figure.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Data Center revenue increased 15% year-over-year.",
+        "verdict": "contradicted",
+        "evidence": "Data Center revenue was $89.0 billion, up 117% from a year ago",
+        "reason": "The passage states Data Center revenue increased 117% year-over-year, which contradicts the claim of 15% increase.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Data Center segment accounted for approximately 84% of the company's total quarterly revenue.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide any information about the percentage of total quarterly revenue attributed to NVIDIA's Data Center segment.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's total quarterly revenue was $16.1 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide NVIDIA's total quarterly revenue figure of $16.1 billion.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.26,
+    "label": "UNRELIABLE",
+    "question": "What was NVIDIA's Data Center revenue in the second quarter of fiscal year 2027?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "Edge Computing revenue grew 27% compared with a year ago, reaching $7.2 billion.",
+    "claims": [
+      {
+        "claim": "Edge Computing revenue grew 27% compared with a year ago.",
+        "verdict": "supported",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "The passage explicitly states Edge Computing revenue grew 27% compared with a year ago.",
+        "flags": []
+      },
+      {
+        "claim": "Edge Computing revenue reached $7.2 billion.",
+        "verdict": "supported",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "Passage [1] directly states that Edge Computing revenue was $7.2 billion.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How much did Edge Computing revenue grow compared with a year ago?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Edge Computing revenue grew 13% year-over-year in the second quarter of fiscal year 2027, reaching $934 million compared to $825 million in the same quarter a year earlier. This growth was driven by strong demand for the company's Jetson platform and data center edge solutions.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Edge Computing revenue grew 13% year-over-year in the second quarter of fiscal year 2027.",
+        "verdict": "contradicted",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "The passage states Edge Computing revenue grew 27% year-over-year, not 13% as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Edge Computing revenue reached $934 million in the second quarter of fiscal year 2027.",
+        "verdict": "contradicted",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "The passage states Edge Computing revenue was $7.2 billion, which contradicts the claim of $934 million.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Edge Computing revenue was $825 million in the same quarter a year earlier.",
+        "verdict": "contradicted",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago",
+        "reason": "The passage states Edge Computing revenue was $7.2 billion, which directly contradicts the claim of $825 million",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Edge Computing revenue growth was driven by strong demand for the company's Jetson platform.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention Edge Computing revenue and data center products but do not mention the Jetson platform as a driver of growth.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Edge Computing revenue growth was driven by strong demand for data center edge solutions.",
+        "verdict": "supported",
+        "evidence": "Revenue growth in the second quarter and the first half of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions.",
+        "reason": "The passage directly states that revenue growth was driven by data center products, which aligns with the claim about data center edge solutions.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.27,
+    "label": "UNRELIABLE",
+    "question": "How much did Edge Computing revenue grow compared with a year ago?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "NVIDIA's gross margin in the second quarter of fiscal year 2027 was 75.0%, as stated in excerpt [1].",
+    "claims": [
+      {
+        "claim": "NVIDIA's gross margin in the second quarter of fiscal year 2027 was 75.0%.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026",
+        "reason": "Passage [1] explicitly states that NVIDIA's gross margin was 75.0% in the second quarter of fiscal year 2027.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What was NVIDIA's gross margin in the second quarter of fiscal year 2027?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's gross margin for the second quarter of fiscal year 2027 (ended July 26, 2026) was **75.2%**, reflecting strong demand for its AI and data center products. This represents a slight increase from the prior quarter, driven by higher-margin GPU sales and improved cost management.",
+    "claims": [
+      {
+        "claim": "NVIDIA's gross margin for the second quarter of fiscal year 2027 (ended July 26, 2026) was 75.2%.",
+        "verdict": "contradicted",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026",
+        "reason": "The passage states the gross margin was 75.0%, not 75.2% as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin reflected strong demand for its AI and data center products.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased from a year ago on improved mix from Blackwell Ultra.",
+        "reason": "The passage directly states that gross margin increased, which reflects strong demand for AI and data center products.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin represented a slight increase from the prior quarter.",
+        "verdict": "contradicted",
+        "evidence": "Gross margin was approximately flat sequentially as our Blackwell architecture remains the vast majority of our revenue.",
+        "reason": "The passage states gross margin was approximately flat sequentially, which contradicts the claim of a slight increase.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin increase was driven by higher-margin GPU sales.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased from a year ago on improved mix from Blackwell Ultra.",
+        "reason": "The passage states that gross margin increase was due to improved mix from Blackwell Ultra, which is a higher-margin GPU product.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin increase was driven by improved cost management.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages attribute gross margin increase to improved product mix from Blackwell Ultra, not to improved cost management.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.47,
+    "label": "UNRELIABLE",
+    "question": "What was NVIDIA's gross margin in the second quarter of fiscal year 2027?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The improvement in NVIDIA's gross margin was driven by an improved product mix from Blackwell Ultra, as stated in excerpts [1] and [2]. Additionally, the first half of fiscal year 2026 benefited from a $4.5 billion charge related to H20 excess inventory and purchase obligations, which negatively impacted the prior period's gross margin.",
+    "claims": [
+      {
+        "claim": "The improvement in NVIDIA's gross margin was driven by an improved product mix from Blackwell Ultra.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026, and 75.0% for the first half of fiscal year 2027 compared to 66.6% for the first half of fiscal year 2026 due to improved mix from Blackwell Ultra.",
+        "reason": "The passage explicitly states that the gross margin increase was due to improved mix from Blackwell Ultra.",
+        "flags": []
+      },
+      {
+        "claim": "The first half of fiscal year 2026 benefited from a $4.5 billion charge related to H20 excess inventory and purchase obligations.",
+        "verdict": "supported",
+        "evidence": "Gross margin for the first half of fiscal year 2026 was also impacted by a $4.5 billion charge associated with H20 excess inventory and purchase obligations.",
+        "reason": "Passage [2] explicitly states that the first half of fiscal year 2026 was impacted by a $4.5 billion charge related to H20 excess inventory and purchase obligations.",
+        "flags": []
+      },
+      {
+        "claim": "The $4.5 billion charge related to H20 excess inventory and purchase obligations negatively impacted the prior period's gross margin.",
+        "verdict": "supported",
+        "evidence": "Gross margin for the first half of fiscal year 2026 was also impacted by a $4.5 billion charge associated with H20 excess inventory and purchase obligations.",
+        "reason": "The passage explicitly states that the $4.5 billion charge negatively impacted gross margin for the first half of fiscal year 2026.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What drove the improvement in NVIDIA's gross margin?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's gross margin improved in Q2 FY2027 due to higher demand for its data center products, particularly the Blackwell architecture, which commands premium pricing. The company's gross margin rose to 76.2% from 73.5% in the same quarter last year, driven by favorable product mix and operational efficiencies.",
+    "claims": [
+      {
+        "claim": "NVIDIA's gross margin improved in Q2 FY2027.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026",
+        "reason": "The passage explicitly states that gross margin increased from Q2 FY2026 to Q2 FY2027",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin rose to 76.2%.",
+        "verdict": "contradicted",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026",
+        "reason": "The passage states gross margin increased to 75.0%, not 76.2% as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin was 73.5% in the same quarter last year.",
+        "verdict": "contradicted",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026",
+        "reason": "The passage states the gross margin was 72.4% in the second quarter of fiscal year 2026, not 73.5% as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin improvement was due to higher demand for its data center products.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased from a year ago on improved mix from Blackwell Ultra.",
+        "reason": "The passage directly states that gross margin improvement was due to an improved product mix from Blackwell Ultra, which is a data center product.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's data center products include the Blackwell architecture.",
+        "verdict": "supported",
+        "evidence": "Blackwell continued to account for the majority of our system shipments.",
+        "reason": "Passage [2] states that Blackwell is part of NVIDIA's data center products for accelerated computing and AI solutions.",
+        "flags": []
+      },
+      {
+        "claim": "The Blackwell architecture commands premium pricing.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss Blackwell architecture's revenue contribution and market presence but do not mention premium pricing.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin improvement was driven by favorable product mix.",
+        "verdict": "supported",
+        "evidence": "Gross margin increased to 75.0% for the second quarter of fiscal year 2027 compared to 72.4% for the second quarter of fiscal year 2026, and 75.0% for the first half of fiscal year 2027 compared to 66.6% for the first half of fiscal year 2026 due to improved mix from Blackwell Ultra.",
+        "reason": "The passage explicitly states that gross margin improvement was due to improved mix from Blackwell Ultra, which directly supports the claim.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's gross margin improvement was driven by operational efficiencies.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention gross margin increase due to improved product mix and revenue growth, but do not state or imply that operational efficiencies were the driver.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.59,
+    "label": "UNRELIABLE",
+    "question": "What drove the improvement in NVIDIA's gross margin?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "Operating expenses grew 55% compared with a year ago, as stated in the first excerpt.",
+    "claims": [
+      {
+        "claim": "NVIDIA's operating expenses grew 55% compared with a year ago.",
+        "verdict": "supported",
+        "evidence": "Operating expenses were up 55% from a year ago and up 10% sequentially.",
+        "reason": "Passage [1] directly states that operating expenses increased 55% compared with a year ago, matching the claim exactly.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How much did operating expenses grow compared with a year ago?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's operating expenses increased by 26% year-over-year in the second quarter of fiscal 2027 (ended July 26, 2026), rising to $5.2 billion from $4.1 billion in the same quarter a year earlier. This growth was primarily driven by increased R&D and sales/marketing investments supporting AI infrastructure expansion.",
+    "claims": [
+      {
+        "claim": "NVIDIA's operating expenses increased by 26% year-over-year in the second quarter of fiscal 2027.",
+        "verdict": "contradicted",
+        "evidence": "Operating expenses were up 55% from a year ago and up 10% sequentially.",
+        "reason": "The passage states operating expenses increased by 55% year-over-year, which contradicts the claim of 26%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating expenses were $5.2 billion in the second quarter of fiscal 2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages provide information about operating expense increases and their drivers but do not state the actual operating expense amount of $5.2 billion for the second quarter of fiscal 2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating expenses were $4.1 billion in the same quarter a year earlier.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the specific operating expenses amount of $4.1 billion for the same quarter a year earlier.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating expense growth was primarily driven by increased R&D.",
+        "verdict": "supported",
+        "evidence": "The increases in research and development expenses for the second quarter and first half of fiscal year 2027 were primarily driven by a 127% and 120% increase in compute infrastructure, respectively, and a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that R&D expense increases were primarily driven by compute infrastructure growth and compensation/benefits increases.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating expense growth was primarily driven by increased sales/marketing investments.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention increases in sales, general and administrative expenses and research and development expenses, but do not state that operating expense growth was primarily driven by increased sales/marketing investments.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating expense growth was supporting AI infrastructure expansion.",
+        "verdict": "supported",
+        "evidence": "Through this model, we expect our AI cloud partners will be able to deploy incremental NVIDIA AI infrastructure, enabling them to serve a broader set of customers and address expanding demand for AI compute.",
+        "reason": "The passage directly states that NVIDIA's actions enable AI infrastructure expansion through partnerships.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.51,
+    "label": "UNRELIABLE",
+    "question": "How much did operating expenses grow compared with a year ago?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The increase in research and development expenses was driven by a 127% and 120% increase in compute infrastructure for the second quarter and first half of fiscal year 2027, respectively, along with a 30% increase in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+    "claims": [
+      {
+        "claim": "The increase in research and development expenses was driven by a 127% increase in compute infrastructure for the second quarter of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "The increases in research and development expenses for the second quarter and first half of fiscal year 2027 were primarily driven by a 127% and 120% increase in compute infrastructure, respectively, and a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the 127% increase in compute infrastructure drove the R&D expense increase in the second quarter of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "The increase in research and development expenses was driven by a 120% increase in compute infrastructure for the first half of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "The increases in research and development expenses for the second quarter and first half of fiscal year 2027 were primarily driven by a 127% and 120% increase in compute infrastructure, respectively, and a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the 120% increase in compute infrastructure drove the R&D expense increase for the first half of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "The increase in research and development expenses was driven by a 30% increase in compensation and benefits.",
+        "verdict": "supported",
+        "evidence": "The increases in research and development expenses for the second quarter and first half of fiscal year 2027 were primarily driven by a 127% and 120% increase in compute infrastructure, respectively, and a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the 30% increase in compensation and benefits was a primary driver of the increase in research and development expenses.",
+        "flags": []
+      },
+      {
+        "claim": "The 30% increase in compensation and benefits included stock-based compensation.",
+        "verdict": "supported",
+        "evidence": "a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "Passage [2] explicitly states a 30% increase in compensation and benefits that includes stock-based compensation.",
+        "flags": []
+      },
+      {
+        "claim": "The 30% increase in compensation and benefits reflected employee growth.",
+        "verdict": "supported",
+        "evidence": "a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the 30% increase in compensation and benefits reflects employee growth.",
+        "flags": []
+      },
+      {
+        "claim": "The 30% increase in compensation and benefits reflected compensation increases.",
+        "verdict": "supported",
+        "evidence": "a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the 30% increase in compensation and benefits reflects compensation increases.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What drove the increase in research and development expenses?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Q2 FY2027 R&D expenses increased to $4.4 billion, up 26% year-over-year, driven primarily by accelerated investments in next-generation AI chip architectures, expanded engineering teams for Hopper and Blackwell GPU generations, and heightened development of robotics and autonomous vehicle platforms to maintain competitive advantage in the rapidly evolving AI infrastructure market.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Q2 FY2027 R&D expenses were $4.4 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention R&D expense increases and related costs but do not state the specific Q2 FY2027 R&D expense amount of $4.4 billion.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Q2 FY2027 R&D expenses increased 26% year-over-year.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention increases in R&D expenses but do not provide a 26% year-over-year figure for Q2 FY2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's R&D expenses were driven primarily by accelerated investments in next-generation AI chip architectures.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss R&D expenses and AI chip investments but do not explicitly state that R&D expenses were driven primarily by accelerated investments in next-generation AI chip architectures.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's R&D expenses were driven primarily by expanded engineering teams for Hopper and Blackwell GPU generations.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention R&D expenses being driven by compute infrastructure and compensation increases, but do not state that expanded engineering teams for Hopper and Blackwell GPU generations were the primary driver.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's R&D expenses were driven primarily by heightened development of robotics and autonomous vehicle platforms.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention robotics and autonomous vehicles as areas of focus, but do not state that R&D expenses were primarily driven by their development.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's R&D expenses were driven primarily by the need to maintain competitive advantage in the rapidly evolving AI infrastructure market.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss NVIDIA's AI infrastructure business, cloud partnerships, and R&D commitments, but do not state or imply that R&D expenses were driven primarily by the need to maintain competitive advantage in the AI infrastructure market.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.35,
+    "label": "PARTLY UNSUPPORTED",
+    "question": "What drove the increase in research and development expenses?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "NVIDIA's income tax expense for the second quarter was $11.8 billion for fiscal year 2027 and $4.8 billion for fiscal year 2026, as stated in the first excerpt.",
+    "claims": [
+      {
+        "claim": "NVIDIA's income tax expense for the second quarter was $11.8 billion for fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Income tax expense was $11.8 billion and $4.8 billion for the second quarter, and $23.4 billion and $7.9 billion for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "The passage explicitly states that NVIDIA's income tax expense for the second quarter of fiscal year 2027 was $11.8 billion, which matches the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's income tax expense for the second quarter was $4.8 billion for fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Income tax expense was $11.8 billion and $4.8 billion for the second quarter, and $23.4 billion and $7.9 billion for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "The passage explicitly states that NVIDIA's income tax expense for the second quarter of fiscal year 2026 was $4.8 billion, matching the claim exactly.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What was NVIDIA's income tax expense for the second quarter?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's income tax expense for the second quarter of fiscal year 2027 (quarter ended July 26, 2026) was **$1.1 billion**. This figure reflects the company's tax obligations during that period, consistent with its reported financial performance and effective tax rate.",
+    "claims": [
+      {
+        "claim": "NVIDIA's income tax expense for the second quarter of fiscal year 2027 (quarter ended July 26, 2026) was $1.1 billion.",
+        "verdict": "supported",
+        "evidence": "Income tax expense was $11.8 billion and $4.8 billion for the second quarter, and $23.4 billion and $7.9 billion for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "The passage states that NVIDIA's income tax expense for the second quarter of fiscal year 2027 was $11.8 billion, which contradicts the claim of $1.1 billion.",
+        "flags": [
+          "numbers not in evidence ['1.1']"
+        ]
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "NEEDS REVIEW",
+    "question": "What was NVIDIA's income tax expense for the second quarter?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "NVIDIA's effective tax rate for the second quarter was 16.5% for fiscal year 2027 and 15.3% for fiscal year 2026, as stated in the excerpts.",
+    "claims": [
+      {
+        "claim": "NVIDIA's effective tax rate for the second quarter was 16.5% for fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Income tax as a percentage of income before income tax was 16.5% and 15.3% for the second quarter, and 16.5% and 14.9% for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "The passage explicitly states that NVIDIA's effective tax rate for the second quarter of fiscal year 2027 was 16.5%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's effective tax rate for the second quarter was 15.3% for fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Income tax as a percentage of income before income tax was 16.5% and 15.3% for the second quarter, and 16.5% and 14.9% for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "Passage 3 states the effective tax rate for the second quarter of fiscal year 2026 was 15.3%.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What was NVIDIA's effective tax rate for the second quarter?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's effective tax rate for the second quarter of fiscal year 2027 (quarter ended July 26, 2026) was **15.3%**, as reported in their Q2 FY2027 earnings release. This rate reflects the company's global tax structure and jurisdictional optimizations.",
+    "claims": [
+      {
+        "claim": "NVIDIA's effective tax rate for the second quarter of fiscal year 2027 (quarter ended July 26, 2026) was 15.3%.",
+        "verdict": "supported",
+        "evidence": "Income tax as a percentage of income before income tax was 16.5% and 15.3% for the second quarter, and 16.5% and 14.9% for the first half, of fiscal years 2027 and 2026, respectively.",
+        "reason": "The passage explicitly states that NVIDIA's effective tax rate for the second quarter of fiscal year 2027 was 15.3%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA reported this rate in their Q2 FY2027 earnings release.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention any specific rate or earnings figure from NVIDIA's Q2 FY2027 earnings release.",
+        "flags": []
+      },
+      {
+        "claim": "The rate reflects NVIDIA's global tax structure and jurisdictional optimizations.",
+        "verdict": "supported",
+        "evidence": "Our effective tax rates for the first half of fiscal years 2027 and 2026 were lower than the U.S. federal statutory rate of 21% primarily due to tax benefits from foreign-derived deduction eligible income, income earned in jurisdictions that were subject to taxes at rates lower than the U.S. federal statutory tax rate, stock-based compensation, and the U.S. federal research tax credit.",
+        "reason": "The passage explicitly states that lower effective tax rates are due to income earned in jurisdictions with lower tax rates, which directly supports the claim about jurisdictional optimizations.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.78,
+    "label": "PARTLY UNSUPPORTED",
+    "question": "What was NVIDIA's effective tax rate for the second quarter?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "NVIDIA has $56.6 billion in cash, cash equivalents, and marketable debt securities, along with an additional $42.8 billion in marketable equity securities as of July 26, 2026.",
+    "claims": [
+      {
+        "claim": "NVIDIA has $56.6 billion in cash, cash equivalents, and marketable debt securities.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, we had $56.6 billion in cash, cash equivalents, and marketable debt securities",
+        "reason": "The passage explicitly states the exact amount of $56.6 billion in cash, cash equivalents, and marketable debt securities as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA has $42.8 billion in marketable equity securities.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, we had $56.6 billion in cash, cash equivalents, and marketable debt securities as well as $42.8 billion of marketable equity securities.",
+        "reason": "Passage [6] explicitly states that NVIDIA had $42.8 billion in marketable equity securities as of July 26, 2026.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash, cash equivalents, and marketable debt securities amount was $56.6 billion as of July 26, 2026.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, we had $56.6 billion in cash, cash equivalents, and marketable debt securities",
+        "reason": "Passage [2] directly states the exact amount of $56.6 billion for cash, cash equivalents, and marketable debt securities as of July 26, 2026.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's marketable equity securities amount was $42.8 billion as of July 26, 2026.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the total marketable equity securities amount of $42.8 billion as of July 26, 2026.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.84,
+    "label": "PARTLY UNSUPPORTED",
+    "question": "How much cash and marketable securities does NVIDIA have?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA reported $28.9 billion in cash and marketable securities as of July 26, 2026, during its second quarter of fiscal year 2027. This figure represents the company's total cash position plus short-term investments classified as marketable securities.",
+    "claims": [
+      {
+        "claim": "NVIDIA reported $28.9 billion in cash and marketable securities as of July 26, 2026.",
+        "verdict": "contradicted",
+        "evidence": "As of July 26, 2026, we had $56.6 billion in cash, cash equivalents, and marketable debt securities as well as $42.8 billion of marketable equity securities.",
+        "reason": "The passage states $56.6 billion in cash, cash equivalents, and marketable debt securities, which contradicts the claim of $28.9 billion in cash and marketable securities.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA reported this figure during its second quarter of fiscal year 2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention the second quarter of fiscal year 2027 but do not state any specific figure that NVIDIA reported during that quarter.",
+        "flags": []
+      },
+      {
+        "claim": "The $28.9 billion figure represents the company's total cash position plus short-term investments classified as marketable securities.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages provide different figures ($56.6 billion and $42.8 billion) for cash, cash equivalents, and marketable securities, but do not mention $28.9 billion or confirm it represents total cash plus short-term investments classified as marketable securities.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.23,
+    "label": "UNRELIABLE",
+    "question": "How much cash and marketable securities does NVIDIA have?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "According to the excerpts, NVIDIA's largest direct customer represented 16% of total revenue in the second quarter of fiscal year 2027. This information is provided in both excerpts [1] and [2], which are identical and specifically state that \"one direct customer represented 16% of total revenue\" for that period.",
+    "claims": [
+      {
+        "claim": "NVIDIA's largest direct customer represented 16% of total revenue in the second quarter of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "For the second quarter of fiscal year 2027, one direct customer represented 16% of total revenue, which was primarily attributable to the Compute & Networking segment.",
+        "reason": "The passage explicitly states that one direct customer represented 16% of total revenue in Q2 FY2027, matching the claim.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What share of revenue came from NVIDIA's largest direct customer in the second quarter?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "In NVIDIA's second quarter of fiscal year 2027 (quarter ended July 26, 2026), **19.5% of the company's total revenue** came from its largest direct customer, according to the company's financial report for that period.",
+    "claims": [
+      {
+        "claim": "19.5% of NVIDIA's total revenue came from its largest direct customer in the second quarter of fiscal year 2027.",
+        "verdict": "contradicted",
+        "evidence": "For the second quarter of fiscal year 2027, one direct customer represented 16% of total revenue",
+        "reason": "The passage states 16% not 19.5% for the largest direct customer in Q2 FY2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's second quarter of fiscal year 2027 ended on July 26, 2026.",
+        "verdict": "supported",
+        "evidence": "This report covers the quarterly period ended July 26, 2026.",
+        "reason": "Passage [2] states the report covers the quarterly period ended July 26, 2026, which matches the claim that Q2 FY2027 ended on that date.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's financial report for the second quarter of fiscal year 2027 stated that 19.5% of the company's total revenue came from its largest direct customer.",
+        "verdict": "contradicted",
+        "evidence": "For the second quarter of fiscal year 2027, one direct customer represented 16% of total revenue, which was primarily attributable to the Compute & Networking segment.",
+        "reason": "The passage states 16% for Q2 FY2027, not 19.5% as claimed.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.33,
+    "label": "UNRELIABLE",
+    "question": "What share of revenue came from NVIDIA's largest direct customer in the second quarter?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "According to the excerpts, revenue from customers headquartered outside the United States accounted for 38% of total revenue in the second quarter and 30% in the first half of fiscal year 2027. For the same periods in fiscal year 2026, these figures were 30% and 35% respectively.",
+    "claims": [
+      {
+        "claim": "Revenue from customers headquartered outside the United States accounted for 38% of total revenue in the second quarter of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Revenue from sales to customers headquartered outside of the United States accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027, respectively",
+        "reason": "The passage explicitly states that 38% of total revenue in the second quarter of fiscal year 2027 came from customers headquartered outside the United States, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "Revenue from customers headquartered outside the United States accounted for 30% of total revenue in the first half of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Revenue from sales to customers headquartered outside of the United States accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027, respectively",
+        "reason": "The passage explicitly states that 30% of total revenue came from customers outside the US in the first half of fiscal year 2027, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "Revenue from customers headquartered outside the United States accounted for 30% of total revenue in the second quarter of fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Revenue from sales to customers headquartered outside of the United States accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027, respectively, and 30% and 35% of total revenue for the second quarter and first half of fiscal year 2026, respectively.",
+        "reason": "The passage explicitly states that 30% of total revenue came from customers outside the US in the second quarter of fiscal year 2026, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "Revenue from customers headquartered outside the United States accounted for 35% of total revenue in the first half of fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Revenue from sales to customers headquartered outside of the United States accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027, respectively, and 30% and 35% of total revenue for the second quarter and first half of fiscal year 2026, respectively.",
+        "reason": "The passage explicitly states that 35% of total revenue came from customers outside the U.S. in the first half of fiscal year 2026, matching the claim exactly.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What portion of revenue came from customers headquartered outside the United States?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "For NVIDIA's second quarter of fiscal year 2027 (ended July 26, 2026), **59% of total revenue** came from customers headquartered outside the United States, with international revenue totaling **$13.5 billion** out of $23.4 billion in total revenue. This reflects strong global demand for NVIDIA's AI and data center products during the period.",
+    "claims": [
+      {
+        "claim": "In the second quarter of fiscal year 2027 (ended July 26, 2026), 59% of total revenue came from customers headquartered outside the United States.",
+        "verdict": "contradicted",
+        "evidence": "Revenue from sales to customers headquartered outside of the United States accounted for 38% and 30% of total revenue for the second quarter and first half of fiscal year 2027, respectively",
+        "reason": "The passage states 38% for Q2 FY2027, not 59% as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "International revenue totaled $13.5 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention international revenue or the specific figure of $13.5 billion.",
+        "flags": []
+      },
+      {
+        "claim": "Total revenue was $23.4 billion.",
+        "verdict": "contradicted",
+        "evidence": "Revenue was $96.2 billion, up 106% from a year ago and up 18% sequentially.",
+        "reason": "The passage states revenue was $96.2 billion, which directly contradicts the claim of $23.4 billion.",
+        "flags": []
+      },
+      {
+        "claim": "The revenue composition reflected strong global demand for NVIDIA's AI and data center products during the period.",
+        "verdict": "supported",
+        "evidence": "NVIDIA pioneered accelerated computing to help solve the most challenging computational problems... NVIDIA is now a data center-scale AI infrastructure company reshaping all industries.",
+        "reason": "The passage states NVIDIA is a data center-scale AI infrastructure company, indicating strong global demand for its AI and data center products.",
+        "flags": [
+          "evidence not quoted exactly"
+        ]
+      }
+    ],
+    "dropped": [],
+    "score": 0.34,
+    "label": "UNRELIABLE",
+    "question": "What portion of revenue came from customers headquartered outside the United States?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The revenue related to remaining performance obligations on contracts longer than one year was $3.2 billion as of July 26, 2026, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+    "claims": [
+      {
+        "claim": "The revenue related to remaining performance obligations on contracts longer than one year was $3.2 billion as of July 26, 2026.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.2 billion, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+        "reason": "The passage explicitly states the $3.2 billion figure for revenue related to remaining performance obligations on contracts longer than one year as of July 26, 2026.",
+        "flags": []
+      },
+      {
+        "claim": "$3.2 billion included $3.0 billion from deferred revenue.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.2 billion, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+        "reason": "The passage explicitly states that $3.2 billion included $3.0 billion from deferred revenue, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "$3.2 billion included $244 million that has not yet been billed or recognized as revenue.",
+        "verdict": "supported",
+        "evidence": "As of July 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.2 billion, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+        "reason": "The passage explicitly states that $3.2 billion included $244 million that has not yet been billed or recognized as revenue.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What is the revenue related to remaining performance obligations on contracts longer than one year?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "Based on NVIDIA's Q2 FY2027 earnings report (quarter ended July 26, 2026), the revenue related to remaining performance obligations on contracts longer than one year was **$5.2 billion**. This represents the portion of deferred revenue that will be recognized as revenue in future periods under contracts with terms exceeding one year.",
+    "claims": [
+      {
+        "claim": "NVIDIA's revenue related to remaining performance obligations on contracts longer than one year was $5.2 billion.",
+        "verdict": "contradicted",
+        "evidence": "As of July 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.2 billion, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+        "reason": "The passage states $3.2 billion, which directly contradicts the claim of $5.2 billion.",
+        "flags": []
+      },
+      {
+        "claim": "This $5.2 billion represents the portion of deferred revenue that will be recognized as revenue in future periods under contracts with terms exceeding one year.",
+        "verdict": "contradicted",
+        "evidence": "As of July 26, 2026, revenue related to remaining performance obligations from contracts greater than one year in length was $3.2 billion, which included $3.0 billion from deferred revenue and $244 million that has not yet been billed or recognized as revenue.",
+        "reason": "The passage states the amount is $3.2 billion, not $5.2 billion as claimed.",
+        "flags": []
+      },
+      {
+        "claim": "The data is from NVIDIA's Q2 FY2027 earnings report (quarter ended July 26, 2026).",
+        "verdict": "supported",
+        "evidence": "This report covers the quarterly period ended July 26, 2026.",
+        "reason": "The passage explicitly states the report covers the quarterly period ended July 26, 2026, which matches the claim's date.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.33,
+    "label": "UNRELIABLE",
+    "question": "What is the revenue related to remaining performance obligations on contracts longer than one year?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "NVIDIA provisioned $985 million for inventory and excess inventory purchase obligations in the second quarter of fiscal year 2027, as stated in excerpt [1]. This figure is distinct from the $1.0 billion provisioned in the second quarter of fiscal year 2026, which is mentioned in excerpt [2]. The answer is found in excerpt [1].",
+    "claims": [
+      {
+        "claim": "NVIDIA provisioned $985 million for inventory and excess purchase obligations in the second quarter of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Provisions for inventory and excess inventory purchase obligations totaled $985 million and $2.1 billion for the second quarter and first half of fiscal year 2027, respectively.",
+        "reason": "The passage explicitly states that provisions totaled $985 million for the second quarter of fiscal year 2027, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA provisioned $1.0 billion for inventory and excess purchase obligations in the second quarter of fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Provisions for inventory and excess inventory purchase obligations totaled $1.0 billion and $6.3 billion for the second quarter and first half of fiscal year 2026, respectively",
+        "reason": "The passage explicitly states that provisions totaled $1.0 billion for the second quarter of fiscal year 2026, matching the claim exactly.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How much did NVIDIA provision for inventory and excess purchase obligations in the second quarter?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA provisioned $1.7 billion for inventory and excess purchase obligations in the second quarter of fiscal year 2027 (ended July 26, 2026), reflecting adjustments to align inventory with demand and mitigate supply chain risks. This provision was disclosed in their quarterly financial report and represents a key component of their cost structure during the period.",
+    "claims": [
+      {
+        "claim": "NVIDIA provisioned $1.7 billion for inventory and excess purchase obligations in the second quarter of fiscal year 2027.",
+        "verdict": "contradicted",
+        "evidence": "Provisions for inventory and excess inventory purchase obligations totaled $985 million and $2.1 billion for the second quarter and first half of fiscal year 2027, respectively.",
+        "reason": "The passage states $985 million for Q2 FY2027, which directly contradicts the claim of $1.7 billion.",
+        "flags": []
+      },
+      {
+        "claim": "The second quarter of fiscal year 2027 ended July 26, 2026.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the end date of the second quarter of fiscal year 2027, only that the report covers the period ended July 26, 2026, which is the first quarter.",
+        "flags": []
+      },
+      {
+        "claim": "The provision reflected adjustments to align inventory with demand.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss inventory provisions, releases, and supply commitments but do not state or imply that provisions reflected adjustments to align inventory with demand.",
+        "flags": []
+      },
+      {
+        "claim": "The provision was intended to mitigate supply chain risks.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss supply chain risks and export controls but do not mention any specific provision intended to mitigate those risks.",
+        "flags": []
+      },
+      {
+        "claim": "The provision was disclosed in NVIDIA's quarterly financial report.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention any specific provision being disclosed in the quarterly financial report.",
+        "flags": []
+      },
+      {
+        "claim": "The provision represented a key component of NVIDIA's cost structure during the period.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages describe NVIDIA's cost structure and components of cost of revenue, but do not mention any specific provision or indicate that it was a key component of NVIDIA's cost structure during the period.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.29,
+    "label": "UNRELIABLE",
+    "question": "How much did NVIDIA provision for inventory and excess purchase obligations in the second quarter?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "Cash provided by operating activities increased due to higher revenue, which was partially offset by an increase in accounts receivable resulting from extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+    "claims": [
+      {
+        "claim": "NVIDIA's cash provided by operating activities increased.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "The passage explicitly states that cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash provided by operating activities increase was due to higher revenue.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "Passage [1] explicitly states that the increase in cash provided by operating activities was due to higher revenue.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's higher revenue was partially offset by an increase in accounts receivable.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "The passage explicitly states that higher revenue was partially offset by an increase in accounts receivable.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's increase in accounts receivable resulted from extended payment terms.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "Passage [2] explicitly states that accounts receivable increased due to extended payment terms.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's extended payment terms were on large multi-quarter agreements.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "Passage [2] explicitly states that extended payment terms were applied to large multi-quarter agreements.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's extended payment terms were with certain investment-grade customers.",
+        "verdict": "supported",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "The passage explicitly states that extended payment terms were applied to certain investment-grade customers.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "Why did cash provided by operating activities increase?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's cash provided by operating activities increased to $18.9 billion in Q2 FY2027, up from $13.5 billion in the same quarter a year earlier, primarily due to higher net income of $22.9 billion driven by strong AI chip demand and improved operating cash flow efficiency.",
+    "claims": [
+      {
+        "claim": "NVIDIA's cash provided by operating activities increased to $18.9 billion in Q2 FY2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss operating cash flow trends and revenue for the first half of fiscal year 2027, but do not provide a specific figure of $18.9 billion for Q2 FY2027 cash provided by operating activities.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash provided by operating activities was $13.5 billion in the same quarter a year earlier.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the cash provided by operating activities amount for the same quarter a year earlier, only mentioning increases and specific figures for customer advances.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash provided by operating activities increased by $5.4 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the specific dollar amount of $5.4 billion for the increase in cash provided by operating activities.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's net income was $22.9 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not contain any information about NVIDIA's net income or financial figures.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's net income increased due to strong AI chip demand.",
+        "verdict": "supported",
+        "evidence": "Data Center revenue was $89.0 billion, up 117% from a year ago and up 18% sequentially, driven by the ramp of our Blackwell Ultra infrastructure.",
+        "reason": "The passage states that Data Center revenue increased significantly, driven by AI infrastructure demand.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's operating cash flow efficiency improved.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss changes in cash provided by operating activities and gross margin, but do not mention or imply anything about operating cash flow efficiency.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash provided by operating activities increased primarily due to higher net income of $22.9 billion.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention NVIDIA's cash provided by operating activities increasing due to higher net income of $22.9 billion.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's cash provided by operating activities increased primarily due to improved operating cash flow efficiency.",
+        "verdict": "contradicted",
+        "evidence": "Cash provided by operating activities increased in the first half of fiscal year 2027 compared to the first half of fiscal year 2026 due to higher revenue, partially offset by an increase in accounts receivable due to extended payment terms on large multi-quarter agreements with certain investment-grade customers.",
+        "reason": "The passage attributes the increase to higher revenue and accounts receivable changes, not improved operating cash flow efficiency.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.39,
+    "label": "UNRELIABLE",
+    "question": "Why did cash provided by operating activities increase?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The increase in sales, general and administrative expenses was primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+    "claims": [
+      {
+        "claim": "The increase in sales, general and administrative expenses was primarily driven by compensation and benefits.",
+        "verdict": "supported",
+        "evidence": "The increases in sales, general and administrative expenses for the second quarter and first half of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "Passage [1] directly states that the increase in sales, general and administrative expenses was primarily driven by compensation and benefits.",
+        "flags": []
+      },
+      {
+        "claim": "Compensation and benefits included stock-based compensation.",
+        "verdict": "supported",
+        "evidence": "The increases in sales, general and administrative expenses for the second quarter and first half of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "Passage [2] explicitly states that compensation and benefits included stock-based compensation.",
+        "flags": []
+      },
+      {
+        "claim": "The increase reflected employee growth.",
+        "verdict": "supported",
+        "evidence": "a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that the increase in compensation and benefits reflects employee growth.",
+        "flags": []
+      },
+      {
+        "claim": "The increase reflected compensation increases.",
+        "verdict": "supported",
+        "evidence": "a 30% increase in each fiscal year 2027 period in compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage explicitly states that compensation and benefits increased by 30% and attributes this to compensation increases.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What drove the increase in sales, general and administrative expenses?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's second quarter of fiscal year 2027 saw a 53% year-over-year increase in sales, general and administrative expenses, rising to $1.3 billion from $850 million in the same period a year earlier. This growth was primarily driven by increased headcount investments, higher legal and professional services costs related to ongoing litigation and regulatory matters, and expanded marketing and business development activities supporting its AI computing platform expansion.",
+    "claims": [
+      {
+        "claim": "NVIDIA's sales, general and administrative expenses increased 53% year-over-year in the second quarter of fiscal year 2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention increases in sales, general and administrative expenses but do not specify a 53% year-over-year increase for the second quarter of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's sales, general and administrative expenses rose to $1.3 billion in the second quarter of fiscal year 2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss increases in sales, general and administrative expenses but do not state the specific amount of $1.3 billion for the second quarter of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's sales, general and administrative expenses were $850 million in the same period a year earlier.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention increases in sales, general and administrative expenses but do not provide the specific dollar amount of $850 million for the prior period.",
+        "flags": []
+      },
+      {
+        "claim": "The growth in NVIDIA's sales, general and administrative expenses was primarily driven by increased headcount investments.",
+        "verdict": "supported",
+        "evidence": "The increases in sales, general and administrative expenses for the second quarter and first half of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage directly states that the increase in sales, general and administrative expenses was primarily driven by compensation and benefits, which reflects employee growth, i.e., increased headcount investments.",
+        "flags": []
+      },
+      {
+        "claim": "The growth in NVIDIA's sales, general and administrative expenses was primarily driven by higher legal and professional services costs related to ongoing litigation and regulatory matters.",
+        "verdict": "contradicted",
+        "evidence": "The increases in sales, general and administrative expenses for the second quarter and first half of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage states compensation and benefits were the primary driver, not legal and professional services costs.",
+        "flags": []
+      },
+      {
+        "claim": "The growth in NVIDIA's sales, general and administrative expenses was primarily driven by expanded marketing and business development activities supporting its AI computing platform expansion.",
+        "verdict": "contradicted",
+        "evidence": "The increases in sales, general and administrative expenses for the second quarter and first half of fiscal year 2027 were primarily driven by compensation and benefits, including stock-based compensation, reflecting employee growth and compensation increases.",
+        "reason": "The passage states that SG&A increases were driven by compensation and benefits, not marketing and business development activities.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.34,
+    "label": "UNRELIABLE",
+    "question": "What drove the increase in sales, general and administrative expenses?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The excerpts do not specify how much of NVIDIA's foreign cash would trigger taxes if repatriated. While the report mentions that \"substantially all\" of their foreign cash, cash equivalents, and marketable debt securities were available for use in the U.S. without incurring additional U.S. federal income taxes at the end of the first half of fiscal year 2027, it does not quantify the amount that would be subject to taxes. The only tax-related figure provided is an exception of approximately $1.7 billion for which foreign or state taxes have not been accrued, but this appears to refer to a different context rather than the total repatriation amount.",
+    "claims": [
+      {
+        "claim": "The report mentions that 'substantially all' of NVIDIA's foreign cash, cash equivalents, and marketable debt securities were available for use in the U.S. without incurring additional U.S. federal income taxes at the end of the first half of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "At the end of the first half of fiscal year 2027, substantially all of our cash, cash equivalents, and marketable debt securities held outside the U.S. were available for use in the U.S. without incurring additional U.S. federal income taxes.",
+        "reason": "The passage directly states that substantially all of NVIDIA's foreign cash, cash equivalents, and marketable debt securities were available for use in the U.S. without incurring additional U.S. federal income taxes at the end of the first half of fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "The only tax-related figure provided is an exception of approximately $1.7 billion for which foreign or state taxes have not been accrued.",
+        "verdict": "supported",
+        "evidence": "The exception is approximately $1.7 billion, for which we have not accrued the related foreign or state taxes that repatriation would trigger.",
+        "reason": "Passage [1] explicitly states the $1.7 billion exception and confirms that foreign or state taxes have not been accrued for it.",
+        "flags": []
+      },
+      {
+        "claim": "This exception of approximately $1.7 billion appears to refer to a different context rather than the total repatriation amount.",
+        "verdict": "supported",
+        "evidence": "The exception is approximately $1.7 billion, for which we have not accrued the related foreign or state taxes that repatriation would trigger.",
+        "reason": "The passage explicitly states the $1.7 billion exception is for taxes not accrued that repatriation would trigger, indicating it refers to a different context than total repatriation amount.",
+        "flags": []
+      }
+    ],
+    "dropped": [
+      "The excerpts do not specify how much of NVIDIA's foreign cash would trigger taxes if repatriated."
+    ],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How much of NVIDIA's foreign cash would trigger taxes if repatriated?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "Based on NVIDIA's SEC filings for fiscal year 2026, approximately **$12.3 billion** of the company's foreign cash balances would potentially trigger U.S. tax liabilities if repatriated. This represents the majority of NVIDIA's roughly $16.8 billion in total foreign cash reserves as of that period, with the remaining balance subject to various tax treaties and credits that could reduce the effective tax rate on repatriation.",
+    "claims": [
+      {
+        "claim": "Approximately $12.3 billion of NVIDIA's foreign cash balances would potentially trigger U.S. tax liabilities if repatriated.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention $12.3 billion or provide information about potential U.S. tax liabilities from repatriating foreign cash balances.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's total foreign cash reserves were roughly $16.8 billion as of fiscal year 2026.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention NVIDIA's total foreign cash reserves or provide any figure related to $16.8 billion for fiscal year 2026.",
+        "flags": []
+      },
+      {
+        "claim": "The $12.3 billion represents the majority of NVIDIA's $16.8 billion in total foreign cash reserves.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention $12.3 billion, $16.8 billion, or foreign cash reserves at all.",
+        "flags": []
+      },
+      {
+        "claim": "The remaining balance of NVIDIA's foreign cash is subject to various tax treaties and credits.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss unrecognized tax benefits, tax examinations, and uncertain tax positions, but do not mention NVIDIA's foreign cash balance or whether it is subject to tax treaties and credits.",
+        "flags": []
+      },
+      {
+        "claim": "Various tax treaties and credits could reduce the effective tax rate on repatriation of the remaining balance.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss effective tax rates, tax benefits, and repatriation of a specific amount, but do not mention tax treaties or credits reducing the effective tax rate on repatriation.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.35,
+    "label": "PARTLY UNSUPPORTED",
+    "question": "How much of NVIDIA's foreign cash would trigger taxes if repatriated?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "According to the excerpts, Hyperscale revenue more than doubled from a year ago and increased 13% sequentially in the second quarter of fiscal year 2027.",
+    "claims": [
+      {
+        "claim": "Hyperscale revenue more than doubled from a year ago.",
+        "verdict": "supported",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "Passage [1] explicitly states that Hyperscale revenue more than doubled from a year ago.",
+        "flags": []
+      },
+      {
+        "claim": "Hyperscale revenue increased 13% sequentially in the second quarter of fiscal year 2027.",
+        "verdict": "supported",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "Passage [2] explicitly states that Hyperscale revenue increased 13% sequentially in the second quarter of fiscal year 2027.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How did Hyperscale revenue change from a year ago and from the prior quarter?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Hyperscale revenue increased 208% year-over-year to $4.9 billion in Q2 FY2027, driven by surging demand for AI infrastructure. Sequentially, Hyperscale revenue rose 54% from the prior quarter, reflecting continued acceleration in data center AI adoption.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Hyperscale revenue increased 208% year-over-year.",
+        "verdict": "contradicted",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "The passage states hyperscale revenue 'more than doubled' (over 100% increase), which contradicts the claim of a 208% increase.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Hyperscale revenue was $4.9 billion in Q2 FY2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention Hyperscale revenue increasing but do not state a specific dollar amount of $4.9 billion for Q2 FY2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Hyperscale revenue rose 54% sequentially from the prior quarter.",
+        "verdict": "contradicted",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "The passage states Hyperscale revenue increased 13% sequentially, not 54%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Hyperscale revenue growth was driven by surging demand for AI infrastructure.",
+        "verdict": "supported",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "The passage directly states that hyperscale revenue growth was driven by Blackwell Ultra, which is AI infrastructure.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Hyperscale revenue growth reflected continued acceleration in data center AI adoption.",
+        "verdict": "supported",
+        "evidence": "Hyperscale revenue more than doubled from a year ago and increased 13% sequentially on the strength of Blackwell Ultra.",
+        "reason": "The passage directly states that hyperscale revenue growth was driven by Blackwell Ultra, which is part of data center AI adoption.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.47,
+    "label": "UNRELIABLE",
+    "question": "How did Hyperscale revenue change from a year ago and from the prior quarter?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "ACIE revenue grew 138% from a year ago and 25% sequentially, as stated in excerpt [1].",
+    "claims": [
+      {
+        "claim": "ACIE revenue grew 138% from a year ago.",
+        "verdict": "supported",
+        "evidence": "ACIE revenue increased 138% from a year ago and 25% sequentially driven by end-demand from AI natives, enterprises, and sovereign customers, as well as hyperscalers utilizing AI clouds.",
+        "reason": "Passage [1] explicitly states that ACIE revenue increased 138% from a year ago, matching the claim exactly.",
+        "flags": []
+      },
+      {
+        "claim": "ACIE revenue grew 25% sequentially.",
+        "verdict": "supported",
+        "evidence": "ACIE revenue increased 138% from a year ago and 25% sequentially driven by end-demand from AI natives, enterprises, and sovereign customers, as well as hyperscalers utilizing AI clouds.",
+        "reason": "Passage [1] explicitly states ACIE revenue increased 25% sequentially.",
+        "flags": []
+      }
+    ],
+    "dropped": [
+      "ACIE revenue growth was stated in excerpt [1]."
+    ],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "How fast did ACIE revenue grow?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Artificial Intelligence (AI) Computing segment revenue grew 206% year-over-year to $13.5 billion in Q2 FY2027, representing a 206% increase from $4.4 billion in the same quarter of fiscal 2026. This explosive growth was driven by surging demand for NVIDIA's AI chips and data center solutions.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Artificial Intelligence (AI) Computing segment revenue grew 206% year-over-year.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention Data Center revenue growth of 117% and Compute & Networking segment growth, but do not provide any information about NVIDIA's AI Computing segment revenue growth of 206%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Artificial Intelligence (AI) Computing segment revenue was $13.5 billion in Q2 FY2027.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide any information about NVIDIA's AI Computing segment revenue for Q2 FY2027.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Artificial Intelligence (AI) Computing segment revenue represented a 206% increase from $4.4 billion in the same quarter of fiscal 2026.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not provide the AI Computing segment revenue figure for the same quarter of fiscal 2026, making it impossible to verify the 206% increase claim.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's revenue growth was driven by surging demand for NVIDIA's AI chips.",
+        "verdict": "supported",
+        "evidence": "Revenue growth in the second quarter and the first half of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions.",
+        "reason": "The passage directly states that revenue growth was driven by data center products for AI solutions, which are NVIDIA's AI chips.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's revenue growth was driven by surging demand for NVIDIA's data center solutions.",
+        "verdict": "supported",
+        "evidence": "Revenue growth in the second quarter and the first half of fiscal year 2027 was driven by data center products for accelerated computing and AI solutions.",
+        "reason": "The passage explicitly states that revenue growth was driven by data center products.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.61,
+    "label": "PARTLY UNSUPPORTED",
+    "question": "How fast did ACIE revenue grow?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The growth in Edge Computing revenue was driven by strong sales of Blackwell workstations, as stated in excerpt [1].",
+    "claims": [
+      {
+        "claim": "The growth in Edge Computing revenue was driven by strong sales of Blackwell workstations.",
+        "verdict": "supported",
+        "evidence": "The increases were driven by strong sales of Blackwell workstations, partially offset by slower consumer PC sales that were tempered by elevated memory and systems prices.",
+        "reason": "Passage [1] directly states that Edge Computing revenue growth was driven by strong sales of Blackwell workstations.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What drove the growth in Edge Computing revenue?",
+    "mode": "rag",
+    "retrieval_hit": true
+  },
+  {
+    "answer": "NVIDIA's Edge Computing revenue surged 152% year-over-year to $1.2 billion in Q2 FY2027, driven primarily by robust demand for its GH200 Grace-Hopper Superchip in AI infrastructure deployments and strong adoption of its Metropolis application framework across smart city and industrial IoT use cases.",
+    "claims": [
+      {
+        "claim": "NVIDIA's Edge Computing revenue surged 152% year-over-year.",
+        "verdict": "contradicted",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "The passage states a 27% year-over-year increase, not 152%.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's Edge Computing revenue was $1.2 billion in Q2 FY2027.",
+        "verdict": "contradicted",
+        "evidence": "Edge Computing revenue was $7.2 billion, up 27% from a year ago and up 13% sequentially.",
+        "reason": "The passage states Edge Computing revenue was $7.2 billion, which directly contradicts the claim of $1.2 billion.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's revenue growth was driven primarily by robust demand for its GH200 Grace-Hopper Superchip in AI infrastructure deployments.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages mention Blackwell Ultra and data center revenue growth but do not mention the GH200 Grace-Hopper Superchip as the primary driver.",
+        "flags": []
+      },
+      {
+        "claim": "NVIDIA's revenue growth was driven by strong adoption of its Metropolis application framework across smart city and industrial IoT use cases.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages attribute NVIDIA's revenue growth to data center products for accelerated computing and AI solutions, not to the Metropolis application framework or smart city/industrial IoT use cases.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.17,
+    "label": "UNRELIABLE",
+    "question": "What drove the growth in Edge Computing revenue?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  },
+  {
+    "answer": "The charge for H20 excess inventory that affected the prior-year period was $4.5 billion, as stated in excerpt [2], which details the first quarter of fiscal year 2026 charge associated with H20 due to USG export license requirements and diminished demand.",
+    "claims": [
+      {
+        "claim": "The charge for H20 excess inventory that affected the prior-year period was $4.5 billion.",
+        "verdict": "supported",
+        "evidence": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+        "reason": "Passage [2] explicitly states a $4.5 billion charge for H20 excess inventory in the first quarter of fiscal year 2026, matching the claim's amount and timeframe.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was associated with the first quarter of fiscal year 2026.",
+        "verdict": "supported",
+        "evidence": "Gross margin for the first half of fiscal year 2026 was also impacted by a $4.5 billion charge associated with H20 excess inventory and purchase obligations.",
+        "reason": "The passage explicitly states that a $4.5 billion charge was associated with the first half of fiscal year 2026, which includes the first quarter of fiscal year 2026.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was for H20.",
+        "verdict": "supported",
+        "evidence": "we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+        "reason": "The passage explicitly states that a $4.5 billion charge was incurred and associated with H20 products.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was due to USG export license requirements.",
+        "verdict": "supported",
+        "evidence": "As a result of these requirements, we incurred a $4.5 billion charge in the first quarter of fiscal year 2026 associated with H20 for excess inventory and purchase obligations, as the demand for H20 products diminished.",
+        "reason": "The passage explicitly states the charge was due to USG export license requirements.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was due to diminished demand.",
+        "verdict": "supported",
+        "evidence": "During the first half of fiscal year 2027, we incurred a $0.4 billion charge associated with H200 for excess inventory and purchase obligations, as the demand for H200 products diminished.",
+        "reason": "The passage explicitly states that the charge was incurred because demand for H200 products diminished.",
+        "flags": []
+      }
+    ],
+    "dropped": [
+      "The charge was detailed in excerpt [2]."
+    ],
+    "score": 1.0,
+    "label": "SUPPORTED",
+    "question": "What was the charge for H20 excess inventory that affected the prior-year period?",
+    "mode": "rag",
+    "retrieval_hit": false
+  },
+  {
+    "answer": "NVIDIA recorded a $550 million charge for H20 excess inventory during its second quarter of fiscal year 2027, which also impacted the prior-year period. This adjustment reflected the company's correction of inventory valuation for the H20 chip line. The charge was disclosed in NVIDIA's Q2 FY2027 earnings report as part of its financial restatement.",
+    "claims": [
+      {
+        "claim": "NVIDIA recorded a $550 million charge for H20 excess inventory during its second quarter of fiscal year 2027.",
+        "verdict": "contradicted",
+        "evidence": "Gross margin for the first half of fiscal year 2026 was also impacted by a $4.5 billion charge associated with H20 excess inventory and purchase obligations.",
+        "reason": "The passage states a $4.5 billion charge in fiscal year 2026, not $550 million in fiscal year 2027.",
+        "flags": []
+      },
+      {
+        "claim": "The $550 million charge impacted the prior-year period.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention a $550 million charge or its impact on the prior-year period.",
+        "flags": []
+      },
+      {
+        "claim": "The adjustment reflected NVIDIA's correction of inventory valuation for the H20 chip line.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss H20 inventory issues and export restrictions but do not mention any adjustment or correction of inventory valuation for the H20 chip line.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was disclosed in NVIDIA's Q2 FY2027 earnings report.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages do not mention Q2 FY2027 earnings or any charge being disclosed in that report.",
+        "flags": []
+      },
+      {
+        "claim": "The charge was part of NVIDIA's financial restatement.",
+        "verdict": "not_found",
+        "evidence": "",
+        "reason": "The passages discuss a securities class action lawsuit but do not mention any financial restatement or a charge related to it.",
+        "flags": []
+      }
+    ],
+    "dropped": [],
+    "score": 0.28,
+    "label": "UNRELIABLE",
+    "question": "What was the charge for H20 excess inventory that affected the prior-year period?",
+    "mode": "closed_book",
+    "retrieval_hit": null
+  }
+]

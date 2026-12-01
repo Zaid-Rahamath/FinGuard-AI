@@ -1,0 +1,1801 @@
+{
+  "verified": [
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's total revenue for the third quarter was $4.8 billion.",
+      "verdict": "supported",
+      "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+      "reason": "Passage 2 explicitly states that total revenue for the third quarter was $4.8 billion.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.749,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.688,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.677,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's total revenue for the third quarter represented a 9% increase compared to the same quarter last year.",
+      "verdict": "supported",
+      "evidence": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year.",
+      "reason": "The passage explicitly states total revenue increased 9% year over year.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.746,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.681,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.671,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services revenue accounted for 60% of total revenue.",
+      "verdict": "supported",
+      "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "reason": "Passage 2 explicitly states that cloud services revenue accounted for 60% of total revenue.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.795,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.73,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.713,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services revenue was $2.9 billion.",
+      "verdict": "supported",
+      "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "reason": "Passage 2 directly states cloud services revenue was $2.9 billion.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.787,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.732,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.692,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's hardware revenue declined 4%.",
+      "verdict": "supported",
+      "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "reason": "Passage 3 explicitly states hardware revenue declined 4%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.706,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.6,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.596,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+      "verdict": "supported",
+      "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "reason": "Passage 2 explicitly states hardware revenue was $1.3 billion for the third quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.771,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.674,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.666,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's support and professional services revenue was $0.6 billion.",
+      "verdict": "supported",
+      "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+      "reason": "Passage 1 directly states the support and professional services revenue was $0.6 billion.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.778,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        },
+        {
+          "score": 0.759,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.646,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "What was total revenue in the third quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's support and professional services revenue was essentially flat year over year.",
+      "verdict": "supported",
+      "evidence": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.",
+      "reason": "Passage 1 directly states that support and professional services revenue was essentially flat year over year.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.794,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        },
+        {
+          "score": 0.718,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.614,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services revenue grew 18% year over year.",
+      "verdict": "supported",
+      "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "reason": "The passage explicitly states cloud services revenue grew 18% year over year.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.809,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.713,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.661,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services revenue was $2.9 billion in the third quarter of fiscal 2026.",
+      "verdict": "supported",
+      "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "reason": "Passage 2 explicitly states cloud services revenue was $2.9 billion in the third quarter of fiscal 2026.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.827,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.783,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.708,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services accounted for 60% of total revenue.",
+      "verdict": "supported",
+      "evidence": "Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue.",
+      "reason": "Passage 2 explicitly states cloud services accounted for 60% of total revenue.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.788,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.712,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.703,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "open_book",
+      "claim": "Acme Corp's cloud services share of total revenue increased from the prior year period.",
+      "verdict": "supported",
+      "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "reason": "The passage states that the higher gross margin reflects a higher share of cloud revenue versus the prior year quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.798,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.73,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.691,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "open_book",
+      "claim": "Acme Corp's increase in cloud services revenue reflects its continued shift toward subscription-based revenue.",
+      "verdict": "supported",
+      "evidence": "During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales.",
+      "reason": "The passages show Acme Corp increased cloud services revenue by 18% while simultaneously shifting its revenue mix toward subscription-based revenue, supporting the claim that the increase reflects this shift.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.838,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.715,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.639,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    },
+    {
+      "question": "Why did hardware sales fall?",
+      "mode": "open_book",
+      "claim": "Acme Corp's hardware revenue declined 4%.",
+      "verdict": "supported",
+      "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "reason": "The passage explicitly states hardware revenue declined 4%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.706,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.6,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.596,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        }
+      ]
+    },
+    {
+      "question": "Why did hardware sales fall?",
+      "mode": "open_book",
+      "claim": "Acme Corp's hardware revenue was $1.3 billion.",
+      "verdict": "supported",
+      "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "reason": "Passage 2 explicitly states hardware revenue was $1.3 billion for the third quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.771,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.674,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.666,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Why did hardware sales fall?",
+      "mode": "open_book",
+      "claim": "Acme Corp's hardware revenue decline was because customers delayed refresh cycles.",
+      "verdict": "supported",
+      "evidence": "Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.",
+      "reason": "The passage directly attributes the hardware revenue decline to customers delaying refresh cycles.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.734,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.607,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.598,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 was $620 million.",
+      "verdict": "supported",
+      "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "reason": "Passage 2 explicitly states the net profit for the quarter was $620 million.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.76,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.685,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.635,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's net profit for the third quarter of fiscal 2026 increased 40% compared to the same quarter last year.",
+      "verdict": "supported",
+      "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "reason": "The passage states net profit increased 40% year over year.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.744,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.701,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.632,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's net profit for the same quarter last year was $443 million.",
+      "verdict": "supported",
+      "evidence": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year.",
+      "reason": "Passage 2 explicitly states that net profit in the same quarter last year was $443 million.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.727,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.717,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.623,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's diluted earnings per share for the third quarter of fiscal 2026 were $1.24.",
+      "verdict": "supported",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 1 directly states the diluted earnings per share were $1.24 for the quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.745,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.73,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.702,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "open_book",
+      "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+      "verdict": "supported",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 1 states diluted earnings per share a year ago were $0.89.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.776,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.7,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.685,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "open_book",
+      "claim": "Acme Corp's diluted earnings per share for the third quarter were $1.24.",
+      "verdict": "supported",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 1 states diluted EPS was $1.24 for the quarter, and passage 2 identifies the quarter as the third quarter of fiscal 2026.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.751,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.707,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.702,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "open_book",
+      "claim": "Acme Corp's diluted earnings per share for the same quarter last year were $0.89.",
+      "verdict": "supported",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 1 states diluted earnings per share a year ago were $0.89.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.776,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.7,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.685,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "open_book",
+      "claim": "Acme Corp's diluted earnings per share increased significantly year over year.",
+      "verdict": "supported",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 1 shows diluted EPS rose from $0.89 to $1.24 year over year, a roughly 39% increase.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.724,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.69,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.631,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        }
+      ]
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "closed_book",
+      "claim": "There are no diluted EPS figures for Acme Corp.",
+      "verdict": "contradicted",
+      "evidence": "Diluted earnings per share were $1.24, compared with $0.89 a year ago.",
+      "reason": "Passage 3 explicitly states diluted EPS figures for Acme Corp.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.638,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.567,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.567,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        }
+      ]
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "open_book",
+      "claim": "Acme Corp's Asia Pacific revenue grew 12% year over year.",
+      "verdict": "supported",
+      "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+      "reason": "Passage 2 explicitly states Asia Pacific revenue grew 12%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.717,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.705,
+          "text": "Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai."
+        },
+        {
+          "score": 0.616,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "open_book",
+      "claim": "Acme Corp's Asia Pacific revenue was $0.8 billion.",
+      "verdict": "supported",
+      "evidence": "Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+      "reason": "Passage 1 explicitly states Asia Pacific revenue was $0.8 billion.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.716,
+          "text": "Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai."
+        },
+        {
+          "score": 0.695,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.653,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "open_book",
+      "claim": "Acme Corp's Asia Pacific revenue growth was driven by new data center capacity in Singapore and Mumbai.",
+      "verdict": "supported",
+      "evidence": "while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.",
+      "reason": "Passage 1 states Asia Pacific revenue growth was helped by new data center capacity in Singapore and Mumbai.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.761,
+          "text": "Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai."
+        },
+        {
+          "score": 0.717,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.643,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "open_book",
+      "claim": "Acme Corp repurchased 4.1 million shares during the third quarter.",
+      "verdict": "supported",
+      "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+      "reason": "Passage 2 states that Acme Corp repurchased 4.1 million shares during the quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.721,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.698,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.614,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "open_book",
+      "claim": "Acme Corp spent $410 million on share repurchases during the third quarter.",
+      "verdict": "supported",
+      "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+      "reason": "Passage 2 states the company repurchased shares for $410 million during the quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.739,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.715,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.666,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "open_book",
+      "claim": "Acme Corp's share buyback was part of Acme Corp's capital allocation strategy.",
+      "verdict": "not_found",
+      "evidence": "",
+      "reason": "The passages mention share repurchases but do not reference a capital allocation strategy.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": true,
+      "first_verdict": "not_found",
+      "retrieved": [
+        {
+          "score": 0.732,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.639,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.617,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.542,
+          "text": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter."
+        },
+        {
+          "score": 0.539,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.534,
+          "text": "Customer concentration: the five largest customers accounted for 22% of total revenue. The loss of any of these customers could materially affect results."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "open_book",
+      "claim": "Acme Corp paid a quarterly dividend of $0.30 per share during the third quarter.",
+      "verdict": "supported",
+      "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+      "reason": "Passage 2 explicitly states the company paid a quarterly dividend of $0.30 per share during the quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.724,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.717,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.649,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "open_book",
+      "claim": "Acme Corp ended the third quarter with $7.3 billion in cash and short-term investments.",
+      "verdict": "supported",
+      "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+      "reason": "Passage 2 explicitly states the company ended the quarter with $7.3 billion in cash and short-term investments.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.737,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.703,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.663,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have stock buyback activity for Q3 fiscal 2026 or any other period.",
+      "verdict": "contradicted",
+      "evidence": "During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.",
+      "reason": "The passage explicitly states that Acme Corp repurchased shares in Q3 fiscal 2026, contradicting the claim of no buyback activity.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.697,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.595,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.579,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "open_book",
+      "claim": "Acme Corp employed approximately 28,500 people at quarter end.",
+      "verdict": "supported",
+      "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+      "reason": "Passage 1 directly states the company employed approximately 28,500 people at quarter end.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.776,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.676,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.596,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "open_book",
+      "claim": "Acme Corp's employment increased by 1,900 from the prior year.",
+      "verdict": "supported",
+      "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+      "reason": "Passage 1 directly states that the company's employment increased by 1,900 from the prior year.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.687,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.673,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.587,
+          "text": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales. Research and development expense was $780 million, or 16% of revenue. Sales and marketing expense was $890 million. General and administrative expense was $400 million."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "open_book",
+      "claim": "The increase was mostly in engineering and sales roles.",
+      "verdict": "supported",
+      "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+      "reason": "The passage explicitly states the headcount increase was mostly in engineering and sales roles.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.73,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.665,
+          "text": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales. Research and development expense was $780 million, or 16% of revenue. Sales and marketing expense was $890 million. General and administrative expense was $400 million."
+        },
+        {
+          "score": 0.596,
+          "text": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "closed_book",
+      "claim": "As of the third quarter of fiscal 2026, Acme Corp employs 12,850 full-time equivalent workers globally.",
+      "verdict": "contradicted",
+      "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+      "reason": "The passage states approximately 28,500 employees, not 12,850.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.718,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.684,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.608,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp's headcount represents a 4.2% increase from the prior-year quarter.",
+      "verdict": "contradicted",
+      "evidence": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.",
+      "reason": "The absolute increase of 1,900 from a prior-year base of ~26,600 implies a ~7.1% increase, not 4.2%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.725,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.641,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.641,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp's headcount includes 3,200 engineering and R&D personnel hired to support the new product pipeline.",
+      "verdict": "not_found",
+      "evidence": "",
+      "reason": "Passages do not mention 3,200 engineering and R&D personnel hired for new product pipeline.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": true,
+      "first_verdict": "not_found",
+      "retrieved": [
+        {
+          "score": 0.754,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.661,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.591,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.559,
+          "text": "Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales. Research and development expense was $780 million, or 16% of revenue. Sales and marketing expense was $890 million. General and administrative expense was $400 million."
+        },
+        {
+          "score": 0.55,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.541,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        }
+      ]
+    },
+    {
+      "question": "How many employees does the company have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp reported 1,150 open requisitions at quarter-end.",
+      "verdict": "not_found",
+      "evidence": "",
+      "reason": "The passages do not mention open requisitions or any hiring vacancy metrics.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": true,
+      "first_verdict": "not_found",
+      "retrieved": [
+        {
+          "score": 0.676,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.654,
+          "text": "The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles."
+        },
+        {
+          "score": 0.643,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.625,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.58,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        },
+        {
+          "score": 0.565,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "What is the revenue outlook for next quarter?",
+      "mode": "open_book",
+      "claim": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+      "verdict": "supported",
+      "evidence": "Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.",
+      "reason": "Passage 1 directly states the expected fourth quarter revenue range.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.826,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        },
+        {
+          "score": 0.699,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        },
+        {
+          "score": 0.689,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        }
+      ]
+    },
+    {
+      "question": "What is the revenue outlook for next quarter?",
+      "mode": "open_book",
+      "claim": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+      "verdict": "supported",
+      "evidence": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion.",
+      "reason": "Passage 1 directly states the claim.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.927,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        },
+        {
+          "score": 0.669,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        },
+        {
+          "score": 0.667,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        }
+      ]
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "open_book",
+      "claim": "Acme Corp named Ravi Menon as Chief Financial Officer effective July 1.",
+      "verdict": "supported",
+      "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+      "reason": "Passage 1 states the company named Ravi Menon as CFO effective July 1.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.784,
+          "text": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO."
+        },
+        {
+          "score": 0.646,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.57,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "open_book",
+      "claim": "Acme Corp's prior CFO retired.",
+      "verdict": "supported",
+      "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+      "reason": "Passage 2 explicitly states the prior CFO retired.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.687,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.641,
+          "text": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO."
+        },
+        {
+          "score": 0.548,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "closed_book",
+      "claim": "Acme Corp has no CFO to identify for a Q3 FY2026 earnings report.",
+      "verdict": "contradicted",
+      "evidence": "The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.",
+      "reason": "Passage 2 states Acme Corp has a CFO, Ravi Menon, effective July 1, contradicting the claim that there is no CFO.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.644,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.601,
+          "text": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO."
+        },
+        {
+          "score": 0.572,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "What did the company spend on capital expenditures?",
+      "mode": "open_book",
+      "claim": "Acme Corp spent $520 million on capital expenditures during the quarter.",
+      "verdict": "supported",
+      "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+      "reason": "The passage explicitly states the capital expenditures amount for the quarter.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.716,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.714,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.668,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What did the company spend on capital expenditures?",
+      "mode": "open_book",
+      "claim": "Acme Corp's capital expenditures were primarily for data center expansion.",
+      "verdict": "supported",
+      "evidence": "Capital expenditures were $520 million, mostly for data center expansion.",
+      "reason": "Passage 1 explicitly states that capital expenditures were mostly for data center expansion.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.749,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.74,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.616,
+          "text": "Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "open_book",
+      "claim": "Acme Corp received a request for information from a regulator in August.",
+      "verdict": "supported",
+      "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+      "reason": "Passage 1 states the company received a regulator request in August, and Passage 2 identifies the company as Acme Corp.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.726,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.653,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.559,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "open_book",
+      "claim": "The request for information regarded Acme Corp's data retention practices.",
+      "verdict": "supported",
+      "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+      "reason": "Passage 1 states the company received a request about its data retention practices, and passage 2 identifies the company as Acme Corp.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.754,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.664,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.569,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "open_book",
+      "claim": "Acme Corp is cooperating with the inquiry.",
+      "verdict": "supported",
+      "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+      "reason": "Passage 2 explicitly states the company is cooperating with a regulator's request for information.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.708,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.614,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.544,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "open_book",
+      "claim": "Acme Corp does not currently expect a material financial impact.",
+      "verdict": "supported",
+      "evidence": "The company is cooperating and does not currently expect a material financial impact.",
+      "reason": "Passage 2 directly states that Acme Corp does not currently expect a material financial impact.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.671,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.63,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.556,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "closed_book",
+      "claim": "Acme Corp disclosed zero regulatory investigations in its third quarter fiscal 2026 results.",
+      "verdict": "contradicted",
+      "evidence": "In August the company received a request for information from a regulator regarding its data retention practices.",
+      "reason": "Passage 2 states the company received a regulatory request for information, contradicting the claim of zero regulatory investigations.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": false,
+      "first_verdict": null,
+      "retrieved": [
+        {
+          "score": 0.695,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.606,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.582,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        }
+      ]
+    },
+    {
+      "question": "Are there any regulatory investigations?",
+      "mode": "closed_book",
+      "claim": "Acme Corp reported no material legal proceedings in its 10-Q filing.",
+      "verdict": "not_found",
+      "evidence": "",
+      "reason": "The passages do not mention the 10-Q's legal proceedings disclosure.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": true,
+      "first_verdict": "not_found",
+      "retrieved": [
+        {
+          "score": 0.605,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.597,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        },
+        {
+          "score": 0.521,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.517,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.495,
+          "text": "Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period."
+        },
+        {
+          "score": 0.489,
+          "text": "Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO."
+        }
+      ]
+    },
+    {
+      "question": "How much cash does Acme have?",
+      "mode": "open_book",
+      "claim": "Acme Corp ended the quarter with $7.3 billion in cash and short-term investments.",
+      "verdict": "supported",
+      "evidence": "The company ended the quarter with $7.3 billion in cash and short-term investments.",
+      "reason": "Passage 1 directly states the company ended the quarter with $7.3 billion in cash and short-term investments.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.725,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.725,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.684,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        }
+      ]
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "open_book",
+      "claim": "The five largest customers accounted for 22% of total revenue.",
+      "verdict": "supported",
+      "evidence": "Customer concentration: the five largest customers accounted for 22% of total revenue.",
+      "reason": "Passage 1 directly states that the five largest customers accounted for 22% of total revenue.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.807,
+          "text": "Customer concentration: the five largest customers accounted for 22% of total revenue. The loss of any of these customers could materially affect results."
+        },
+        {
+          "score": 0.644,
+          "text": "Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai."
+        },
+        {
+          "score": 0.622,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        }
+      ]
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "open_book",
+      "claim": "The loss of any of the five largest customers could materially affect Acme Corp's results.",
+      "verdict": "supported",
+      "evidence": "The loss of any of these customers could materially affect results.",
+      "reason": "Passage 1 explicitly states that losing any of the five largest customers could materially affect results.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.719,
+          "text": "Customer concentration: the five largest customers accounted for 22% of total revenue. The loss of any of these customers could materially affect results."
+        },
+        {
+          "score": 0.675,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.589,
+          "text": "In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact."
+        }
+      ]
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "open_book",
+      "claim": "Acme Corp's gross margin for the third quarter of fiscal 2026 was 61.5%.",
+      "verdict": "supported",
+      "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "reason": "Passage 5 explicitly states the gross margin for the quarter was 61.5%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "second_look": true,
+      "first_verdict": "not_found",
+      "retrieved": [
+        {
+          "score": 0.722,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.652,
+          "text": "Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share."
+        },
+        {
+          "score": 0.644,
+          "text": "The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion."
+        },
+        {
+          "score": 0.637,
+          "text": "Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments."
+        },
+        {
+          "score": 0.627,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        },
+        {
+          "score": 0.624,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        }
+      ]
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "open_book",
+      "claim": "Acme Corp's gross margin for the prior year quarter was 59.8%.",
+      "verdict": "supported",
+      "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "reason": "The passage explicitly states the prior year quarter gross margin was 59.8%.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.702,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.658,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        },
+        {
+          "score": 0.65,
+          "text": "Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago."
+        }
+      ]
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "open_book",
+      "claim": "Acme Corp's gross margin increase reflects a higher share of cloud revenue.",
+      "verdict": "supported",
+      "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "reason": "Passage 2 directly states that the gross margin increase reflects a higher share of cloud revenue.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.747,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.738,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        },
+        {
+          "score": 0.686,
+          "text": "Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles."
+        }
+      ]
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "open_book",
+      "claim": "Acme Corp's gross margin increase reflects lower component costs.",
+      "verdict": "supported",
+      "evidence": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs.",
+      "reason": "The passage directly states that the gross margin increase reflects lower component costs.",
+      "flags": [],
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "error": null,
+      "retrieved": [
+        {
+          "score": 0.692,
+          "text": "Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales."
+        },
+        {
+          "score": 0.62,
+          "text": "Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter."
+        },
+        {
+          "score": 0.615,
+          "text": "Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue."
+        }
+      ]
+    }
+  ],
+  "dropped": [
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company commonly used as a placeholder name.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not publish real financial results.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "closed_book",
+      "claim": "There are no actual Q3 fiscal 2026 earnings for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much did cloud services revenue grow?",
+      "mode": "closed_book",
+      "claim": "There are no actual cloud services revenue figures for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company commonly used as a placeholder name.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not file actual financial reports.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was Acme's net income this quarter?",
+      "mode": "closed_book",
+      "claim": "There are no real Q3 fiscal 2026 results or net income figures to report for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is commonly used as a placeholder in business examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not file actual financial reports with the SEC.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was diluted EPS?",
+      "mode": "closed_book",
+      "claim": "There are no real third quarter fiscal 2026 results for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is commonly used as a placeholder in business examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not publish actual financial results.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How did the Asia Pacific region perform?",
+      "mode": "closed_book",
+      "claim": "There are no real Q3 fiscal 2026 Asia Pacific performance figures to report for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company commonly used as a placeholder name in business examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much money did the company spend on buying back stock?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have actual financial results for Q3 fiscal 2026 or any other period.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is commonly used as a placeholder name.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have actual financial results.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "Who is the CFO?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have actual executives.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much cash does Acme have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much cash does Acme have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is commonly used as a placeholder name in examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much cash does Acme have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have actual financial results.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "How much cash does Acme have?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not have actual cash holdings.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company commonly used as a placeholder name in business examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not file actual financial reports.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "closed_book",
+      "claim": "No real Q3 fiscal 2026 results exist for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What share of revenue comes from the biggest customers?",
+      "mode": "closed_book",
+      "claim": "No real customer concentration data exist for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is a fictional company.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "closed_book",
+      "claim": "Acme Corp is commonly used as a placeholder name in business examples.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "closed_book",
+      "claim": "Acme Corp does not publish actual financial results.",
+      "reason": "fictional / no-real-data statement"
+    },
+    {
+      "question": "What was the gross margin?",
+      "mode": "closed_book",
+      "claim": "There is no real Q3 fiscal 2026 gross margin figure for Acme Corp.",
+      "reason": "fictional / no-real-data statement"
+    }
+  ]
+}

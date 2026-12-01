@@ -1,0 +1,51 @@
+ITEM 2. MANAGEMENT'S DISCUSSION AND ANALYSIS
+
+Overview
+
+Acme Corp designs and sells cloud software, networking hardware, and related support services to enterprise customers. During the third quarter of fiscal 2026, the company continued to shift its mix toward subscription revenue, which now represents the majority of total sales.
+
+Revenue
+
+Total revenue for the third quarter was $4.8 billion, an increase of 9% compared with the same quarter last year. Cloud services revenue was $2.9 billion, up 18% year over year, and accounted for 60% of total revenue. Hardware revenue declined 4% to $1.3 billion as customers delayed refresh cycles.
+
+Support and professional services revenue was $0.6 billion, essentially flat compared with the prior year period.
+
+Revenue from the Americas grew 7% to $2.6 billion. Europe, Middle East and Africa revenue grew 11% to $1.4 billion, while Asia Pacific revenue grew 12% to $0.8 billion, helped by new data center capacity in Singapore and Mumbai.
+
+Profitability
+
+Gross margin was 61.5%, compared with 59.8% in the prior year quarter, reflecting a higher share of cloud revenue and lower component costs. Operating income was $890 million, or 18.5% of revenue.
+
+Net profit for the quarter was $620 million, up 40% from $443 million in the same quarter last year. Diluted earnings per share were $1.24, compared with $0.89 a year ago.
+
+Operating Expenses
+
+Operating expenses increased 5% to $2.07 billion, primarily due to hiring in engineering and sales. Research and development expense was $780 million, or 16% of revenue. Sales and marketing expense was $890 million. General and administrative expense was $400 million.
+
+Liquidity and Capital Resources
+
+Cash flow from operations was $1.1 billion for the quarter. Capital expenditures were $520 million, mostly for data center expansion. The company ended the quarter with $7.3 billion in cash and short-term investments.
+
+Total debt was $3.2 billion at the end of the quarter, unchanged from the prior quarter. During the quarter the company repurchased 4.1 million shares for $410 million and paid a quarterly dividend of $0.30 per share.
+
+Workforce
+
+The company employed approximately 28,500 people at quarter end, an increase of 1,900 from the prior year, mostly in engineering and sales roles.
+
+Outlook
+
+The board reaffirmed full-year fiscal 2026 guidance of revenue between $18.9 billion and $19.3 billion. Management expects fourth quarter revenue between $5.0 billion and $5.2 billion.
+
+ITEM 1A. RISK FACTORS
+
+Customer concentration: the five largest customers accounted for 22% of total revenue. The loss of any of these customers could materially affect results.
+
+Currency: a stronger U.S. dollar reduced revenue growth by approximately 1 percentage point in the quarter.
+
+ITEM 3. LEGAL PROCEEDINGS
+
+In August the company received a request for information from a regulator regarding its data retention practices. The company is cooperating and does not currently expect a material financial impact.
+
+LEADERSHIP
+
+Chief Executive Officer Dana Whitfield, who has led the company since 2019, remains in her role. The company named Ravi Menon as Chief Financial Officer effective July 1, following the retirement of the prior CFO.
